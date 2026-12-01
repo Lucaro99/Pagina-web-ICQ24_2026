@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Cierre_Analitica</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<style>
+  .op { display:grid; grid-template-columns:48px 1fr auto; align-items:center; gap:14px; padding:11px 0; border-bottom:2px solid #f1f5f9; font-size:19px; font-weight:700; }
+  .op:last-child { border-bottom:0; }
+  .op i { width:48px; height:48px; border-radius:50%; background:var(--blue-light); color:var(--blue); display:flex; align-items:center; justify-content:center; font-size:20px; }
+  .op b { font-weight:800; font-size:18px; color:#1f7a45; }
+  .chip2 { display:flex; align-items:center; gap:18px; padding:16px 20px 16px 16px; font-weight:700; font-size:25px; border-radius:999px; white-space:nowrap; }
+  .chip2 .check { margin-left:auto; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1110px">
+  <svg class="abs" style="left:0;top:0;z-index:1" width="1400" height="1110" fill="none" stroke="#3b8bf5" stroke-width="3"><path d="M1205 285 V380" /><path d="M1205 640 V700" /></svg>
+  <img class="person" src="../fotos/recortes/cierre_analitica.png" style="left:250px;top:-60px;width:900px;--fade-start:66%;--fade-end:92%" alt="" />
+  <div class="node" style="left:1110px;top:95px;width:190px;height:190px;font-size:76px"><i class="fa-solid fa-chart-line"></i></div>
+  <div class="card chip2" style="left:20px;top:380px;width:465px"><div class="ico md" style=""><i class="fa-solid fa-face-smile"></i></div>Sentimiento<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:505px;width:465px"><div class="ico md" style=""><i class="fa-solid fa-magnifying-glass-chart"></i></div>Motivos de contacto<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:630px;width:465px"><div class="ico md" style=""><i class="fa-solid fa-calendar-days"></i></div>Fuerza laboral<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:755px;width:465px"><div class="ico md" style=""><i class="fa-solid fa-award"></i></div>Calidad<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card" style="left:960px;top:380px;width:420px;padding:28px 30px 30px;border-radius:32px"><div style="display:flex;align-items:center;gap:16px;margin-bottom:12px"><div class="ico md" style=""><i class="fa-solid fa-headset"></i></div><div><div class="t-title" style="font-size:24px">Demo personalizada</div><div class="t-sub" style="font-size:17px">Con un especialista ICQ24</div></div></div><span class="tag"><i class="fa-solid fa-calendar"></i> Agenda tu sesión</span></div>
+  <div class="card" style="left:960px;top:700px;width:420px;padding:26px 30px;border-radius:32px"><div class="t-title" style="font-size:24px;margin-bottom:6px">Oportunidades de mejora</div><div class="op"><i class="fa-solid fa-user-clock"></i>Productividad<b>▲</b></div><div class="op"><i class="fa-solid fa-face-smile"></i>Experiencia<b>▲</b></div><div class="op"><i class="fa-solid fa-coins"></i>Costos<b>▼</b></div></div>
+</div>
+</body>
+</html>

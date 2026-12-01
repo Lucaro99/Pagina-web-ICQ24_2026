@@ -1,0 +1,75 @@
+/* Five9 · Flujos operativos (Agent Assist, AQM, CRM, Omnicanal, WFM, WFO)
+   Complementa base.css + slides.css + flujo.css. Lienzo 1400x1100, se muestra a ~520 px. */
+
+/* Lista genérica de ítems con icono */
+.li { display: grid; grid-template-columns: 60px 1fr auto; gap: 20px; align-items: center; padding: 16px 0; border-bottom: 2px solid #f1f5f9; }
+.li:last-child { border-bottom: 0; padding-bottom: 0; }
+.li .i { width: 56px; height: 56px; border-radius: 50%; background: var(--blue-light); color: var(--blue); border: 2px solid #cfe0fb; display: flex; align-items: center; justify-content: center; font-size: 23px; }
+.li .i.g { background: var(--green-bg); color: #1f7a45; border-color: #c4e6d2; }
+.li .i.y { background: #fef6e4; color: #b27c06; border-color: #f7e2b0; }
+.li .i.r { background: #fdecea; color: #c2321f; border-color: #f8c9c3; }
+.li b { display: block; font-size: 25px; font-weight: 700; color: var(--text); }
+.li small { display: block; font-size: 19px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+.li .v { font-size: 24px; font-weight: 800; text-align: right; white-space: nowrap; }
+
+/* Burbujas de transcripción */
+.tr-line { display: flex; gap: 16px; align-items: flex-start; margin-top: 16px; }
+.tr-line .who2 { flex-shrink: 0; width: 120px; font-size: 18px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); padding-top: 6px; }
+.tr-line .who2.ag { color: var(--blue); }
+.tr-line p { font-size: 24px; font-weight: 500; line-height: 1.4; color: var(--text); }
+mark { background: #fff3cd; color: #8a5a00; border-radius: 8px; padding: 0 6px; font-weight: 700; }
+mark.b { background: #dbeafe; color: #0b4fb3; }
+mark.r { background: #fdecea; color: #c2321f; }
+
+/* Campos tipo formulario / ficha CRM */
+.fields { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { padding: 16px 20px; border-radius: 20px; background: #f8fbff; border: 2px solid #e3ecfb; }
+.field small { display: block; font-size: 17px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--soft); }
+.field b { display: block; font-size: 25px; font-weight: 700; margin-top: 4px; color: var(--text); }
+.field.full { grid-column: 1 / -1; }
+
+/* Gantt de turnos (anim.js anima .gantt .tr span) */
+.gantt { display: flex; flex-direction: column; gap: 14px; }
+.gantt .tr { display: grid; grid-template-columns: 190px 1fr; gap: 18px; align-items: center; }
+.gantt .nm { font-size: 22px; font-weight: 700; color: var(--text); display: flex; align-items: center; gap: 12px; }
+.gantt .tl { position: relative; height: 40px; border-radius: 12px; background: #f5f8fc; }
+.gantt .tl span { position: absolute; top: 0; height: 100%; border-radius: 12px; background: var(--blue); }
+.gantt .tl span.b { background: #f0ad0f; }
+.gantt .tl span.l { background: #8ab4f8; }
+.gantt .hrs { display: grid; grid-template-columns: 190px 1fr; gap: 18px; }
+.gantt .hrs div { display: flex; justify-content: space-between; font-size: 17px; font-weight: 700; color: var(--soft); }
+.mini-av { width: 40px; height: 40px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 16px; font-weight: 800; color: #fff; flex-shrink: 0; }
+
+/* Estado de agente */
+.st { display: inline-flex; align-items: center; gap: 8px; padding: 7px 14px; border-radius: 99px; font-size: 17px; font-weight: 700; white-space: nowrap; }
+.st i { width: 11px; height: 11px; border-radius: 50%; display: inline-block; }
+.st.g { background: var(--green-bg); color: #1f7a45; } .st.g i { background: var(--green); }
+.st.b { background: var(--blue-light); color: var(--blue); } .st.b i { background: var(--blue); }
+.st.y { background: #fef6e4; color: #b27c06; } .st.y i { background: var(--yellow); }
+.st.r { background: #fdecea; color: #c2321f; } .st.r i { background: var(--red); }
+
+/* Flecha / conector simple */
+.arrow-d { display: flex; justify-content: center; color: var(--blue-soft); font-size: 30px; margin: 6px 0; }
+
+/* Botones de softphone */
+.sp-btns { display: flex; gap: 14px; margin-top: 18px; }
+.sp-btns span { width: 64px; height: 64px; border-radius: 50%; background: var(--blue-light); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 24px; border: 2px solid #cfe0fb; }
+.sp-btns span.end { background: var(--red); color: #fff; border-color: var(--red); }
+
+/* Línea de tiempo vertical */
+.tline { position: relative; padding-left: 0; }
+.tline::before { content: ""; position: absolute; left: 27px; top: 30px; bottom: 30px; width: 3px; background: repeating-linear-gradient(180deg, #8ab4f8 0 10px, transparent 10px 18px); }
+.tline .li .i { position: relative; z-index: 1; background: #fff; }
+
+/* Puntuación */
+.score { font-size: 24px; font-weight: 800; padding: 8px 16px; border-radius: 14px; min-width: 76px; text-align: center; }
+.score.r { background: #fdecea; color: #c2321f; }
+.score.y { background: #fef6e4; color: #b27c06; }
+.score.g { background: var(--green-bg); color: #1f7a45; }
+.score.b { background: var(--blue-light); color: var(--blue); }
+
+/* Caja resaltada */
+.hl { padding: 20px 24px; border-radius: 24px; background: #f5f9ff; border: 2px solid #e3ecfb; }
+.hl.g { background: #f1faf5; border-color: #c4e6d2; }
+.hl.y { background: #fffaf0; border-color: #f7e2b0; }
+.hl.r { background: #fdf2f1; border-color: #f8d3ce; }

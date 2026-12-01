@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>IA Analiza</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white", "bg-light");</script>
+<style>
+  .tp { grid-template-columns: 330px 1fr 76px; padding: 15px 0; border-bottom: 2px solid #f1f5f9; font-size: 23px; }
+  .tp:last-of-type { border-bottom: 0; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Patrones -->
+  <div class="win" style="left:60px;top:170px;width:960px">
+    <div class="win-h" style="margin-bottom:16px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-chart-line"></i></div><h3>Patrones detectados<small>Motivos de contacto · últimos 30 días</small></h3></div>
+    </div>
+    <div class="row tp">Cambio de fecha de pago<div class="bar-track"><div class="bar-fill" style="width:84%"></div></div><b>28%</b></div>
+    <div class="row tp">Estado de pedido<div class="bar-track"><div class="bar-fill" style="width:66%;background:#3b8bf5"></div></div><b>22%</b></div>
+    <div class="row tp">Cobros y facturación<div class="bar-track"><div class="bar-fill" style="width:54%;background:#5b9bf3"></div></div><b>18%</b></div>
+    <div class="row tp">Soporte técnico<div class="bar-track"><div class="bar-fill" style="width:42%;background:#8ab4f8"></div></div><b>14%</b></div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:26px">
+      <div style="font-size:24px;font-weight:700">Resolución del agente virtual</div>
+      <div style="font-size:28px;font-weight:800;color:#1f7a45">52% → 68%</div>
+    </div>
+    <svg width="872" height="150" viewBox="0 0 872 150" style="margin-top:10px">
+      <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22a35a" stop-opacity=".2"/><stop offset="1" stop-color="#22a35a" stop-opacity="0"/></linearGradient></defs>
+      <g stroke="#eef2f7" stroke-width="2"><line x1="0" y1="20" x2="872" y2="20"/><line x1="0" y1="75" x2="872" y2="75"/><line x1="0" y1="130" x2="872" y2="130"/></g>
+      <path d="M0 122 C90 116 150 104 230 100 S380 84 450 76 S620 52 700 44 S810 26 858 22 V150 H0Z" fill="url(#ga)"/>
+      <path d="M0 122 C90 116 150 104 230 100 S380 84 450 76 S620 52 700 44 S810 26 858 22" stroke="#22a35a" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="858" cy="22" r="10" fill="#fff" stroke="#22a35a" stroke-width="6"/>
+    </svg>
+  </div>
+
+  <!-- Sentimiento -->
+  <div class="card fl" style="left:930px;top:40px;width:440px;display:flex;align-items:center;gap:24px">
+    <svg width="150" height="150" viewBox="0 0 150 150" style="flex-shrink:0">
+      <circle cx="75" cy="75" r="60" stroke="#e8eef8" stroke-width="18" fill="none"/>
+      <circle cx="75" cy="75" r="60" stroke="#22a35a" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="271 377" transform="rotate(-90 75 75)"/>
+      <text x="75" y="86" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0f172a">72%</text>
+    </svg>
+    <div>
+      <div class="t-title" style="line-height:1.2">Sentimiento<br/>positivo</div>
+    </div>
+  </div>
+
+  <!-- Oportunidad -->
+  <div class="card fl" style="left:860px;top:780px;width:510px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:#f0ad0f"><i class="fa-solid fa-lightbulb"></i></div>
+    <div>
+      <div class="t-sub">Oportunidad detectada</div>
+      <div class="t-title" style="margin-top:4px">Automatizar “Estado de pedido”</div>
+      <div class="t-sub" style="font-size:19px;margin-top:6px">22% de los contactos</div>
+    </div>
+  </div>
+
+  <!-- Aprendizaje -->
+  <div class="card fl" style="left:30px;top:950px;width:520px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-brain"></i></div>
+    <div>
+      <div class="t-title">Aprendizaje continuo</div>
+      <div class="t-sub">Precisión del modelo +8%</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

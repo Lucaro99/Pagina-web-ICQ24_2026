@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Hero_Analitica</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .op { display:grid; grid-template-columns:48px 1fr auto; align-items:center; gap:14px; padding:11px 0; border-bottom:2px solid #f1f5f9; font-size:19px; font-weight:700; }
+  .op:last-child { border-bottom:0; }
+  .op i { width:48px; height:48px; border-radius:50%; background:var(--blue-light); color:var(--blue); display:flex; align-items:center; justify-content:center; font-size:20px; }
+  .op b { font-weight:800; font-size:18px; color:#1f7a45; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1920px;height:1070px">
+  <svg class="abs" style="left:0;top:0;z-index:1" width="1920" height="1070" fill="none" stroke="#0263e2" stroke-width="3"><path d="M1725 228 V300" /><path d="M330 360 V420" /></svg>
+  <img class="person" src="../fotos/recortes/hero_analitica.png" style="left:500px;top:-80px;width:920px;--fade-start:66%;--fade-end:92%" alt="" />
+  <div class="node" style="left:1630px;top:38px;width:190px;height:190px;font-size:76px"><i class="fa-solid fa-chart-line"></i></div>
+  <div class="card" style="left:60px;top:50px;width:540px;padding:26px 30px"><div style="display:flex;align-items:center;gap:16px;margin-bottom:12px"><div class="ico md" style=""><i class="fa-solid fa-magnifying-glass-chart"></i></div><div><div class="t-title" style="font-size:24px">Motivos de contacto</div><div class="t-sub" style="font-size:17px">Detectados con IA</div></div></div><div class="op"><i class="fa-solid fa-box"></i>Estado de pedido<b>26%</b></div><div class="op"><i class="fa-solid fa-file-invoice"></i>Facturación<b>21%</b></div><div class="op"><i class="fa-solid fa-wrench"></i>Soporte técnico<b>13%</b></div></div>
+  <div class="card" style="left:90px;top:420px;width:490px;padding:24px 30px"><div style="display:flex;align-items:center;gap:16px;margin-bottom:12px"><div class="ico md" style=""><i class="fa-solid fa-face-smile"></i></div><div><div class="t-title" style="font-size:24px">Sentimiento del cliente</div><div class="t-sub" style="font-size:17px">Voz y canales digitales</div></div></div><div style="display:flex;align-items:center;gap:16px"><div class="bar-track" style="flex:1"><div class="bar-fill" style="width:72%"></div></div><b style="font-size:24px">72%</b></div></div>
+  <div class="card" style="left:1390px;top:300px;width:490px;padding:24px 30px"><div style="display:flex;align-items:center;gap:16px;margin-bottom:12px"><div class="ico md" style=""><i class="fa-solid fa-calendar-days"></i></div><div><div class="t-title" style="font-size:24px">Pronóstico de demanda</div><div class="t-sub" style="font-size:17px">Turnos según la necesidad</div></div></div><div style="display:flex;align-items:flex-end;gap:14px;height:90px"><div style="flex:1;height:38%;border-radius:10px;background:#8ab4f8"></div><div style="flex:1;height:55%;border-radius:10px;background:#8ab4f8"></div><div style="flex:1;height:72%;border-radius:10px;background:#0263e2"></div><div style="flex:1;height:90%;border-radius:10px;background:#0263e2"></div><div style="flex:1;height:78%;border-radius:10px;background:#0263e2"></div><div style="flex:1;height:60%;border-radius:10px;background:#8ab4f8"></div><div style="flex:1;height:44%;border-radius:10px;background:#8ab4f8"></div></div></div>
+  <div class="card" style="left:1360px;top:610px;width:500px;padding:24px 30px"><div style="display:flex;align-items:center;justify-content:space-between"><div class="t-title" style="font-size:23px">Resolución al primer contacto</div><span class="tag green"><i class="fa-solid fa-arrow-trend-up"></i> Mejorando</span></div>
+    <div style="display:flex;align-items:baseline;gap:12px;margin:12px 0 14px"><div class="t-kpi" style="font-size:52px">78%</div><span class="t-sub" style="font-size:17px">FCR</span></div>
+    <div class="bar-track"><div class="bar-fill" style="width:78%"></div></div></div>
+</div>
+</body>
+</html>

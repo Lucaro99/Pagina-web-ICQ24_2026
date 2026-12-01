@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>WFM_Flujo_Replanifica</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<link rel="stylesheet" href="flujos.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="2400" data-seq-step="700">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win" style="left:60px;top:220px;width:940px">
+    <div class="win-h" style="margin-bottom:16px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-arrows-rotate"></i></div><h3>Replanificación intradía<small>Agentes requeridos vs. programados</small></h3></div>
+    </div>
+    <div class="lgd" style="margin-bottom:12px"><span><i style="background:var(--blue)"></i>Programados</span><span><i style="background:var(--red)"></i>Requeridos</span></div>
+    <div class="chart">
+      <div style="display:flex;align-items:flex-end;gap:18px;height:300px;padding:0 6px">
+        <div style="flex:1;height:40%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:52%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:60%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:64%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:64%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:56%;border-radius:12px;background:#0263e2"></div>
+        <div style="flex:1;height:46%;border-radius:12px;background:#0263e2"></div>
+      </div>
+      <svg width="852" height="300" viewBox="0 0 852 300" style="position:absolute;left:0;top:0">
+        <path d="M40 186 L160 150 L280 126 L400 40 L520 52 L640 136 L760 166" stroke="#ed3d2e" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 0"/>
+      </svg>
+      <div class="marker" data-seq="0" style="left:300px;top:-6px"><div class="callout"><i class="fa-solid fa-triangle-exclamation"></i>Pico no previsto 11 h</div></div>
+    </div>
+    <div class="axis" style="padding:0 30px"><span>8 h</span><span>9 h</span><span>10 h</span><span>11 h</span><span>12 h</span><span>13 h</span><span>14 h</span></div>
+  </div>
+  <div class="card fl" data-seq="1" data-from="right" style="left:780px;top:880px;width:590px;display:flex;gap:22px;align-items:center">
+    <div class="check" style="width:72px;height:72px;font-size:30px"><i class="fa-solid fa-check"></i></div>
+    <div><div class="t-title">+4 agentes reasignados</div><div class="t-sub">Descansos y tareas movidos</div></div>
+  </div>
+  <div class="card fl" style="left:960px;top:40px;width:410px;display:flex;align-items:center;gap:22px">
+    <div class="ico md"><i class="fa-solid fa-bolt"></i></div>
+    <div><div class="t-title">Ajuste dinámico</div><div class="t-sub">En el mismo día</div></div>
+  </div>
+</div>
+</body>
+<script src="anim.js"></script>
+</html>

@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Form_Diagnostico</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<style>
+  .bg { position:absolute; inset:0; background:linear-gradient(150deg,#e4eefd 0%,#f5f9ff 55%,#dbe8fc 100%); }
+  .halo { position:absolute; left:350px; top:70px; width:500px; height:500px; border-radius:50%; background:radial-gradient(circle,rgba(2,99,226,.20),rgba(2,99,226,0) 68%); }
+  .who { position:absolute; left:312px; top:-70px; width:575px; z-index:2; }
+  .card { z-index:3; }
+  .head { display:flex; align-items:center; gap:14px; margin-bottom:14px; }
+  .head .ico { width:56px; height:56px; font-size:24px; }
+  .head b { font-size:23px; font-weight:800; line-height:1.2; }
+  .gauge { position:relative; width:250px; height:132px; margin:4px auto 0; }
+  .gauge strong { position:absolute; left:0; right:0; bottom:-4px; text-align:center; font-size:52px; font-weight:800; letter-spacing:-.03em; color:var(--blue); line-height:1; }
+  .gauge strong small { font-size:22px; color:#64748b; font-weight:700; }
+  .cmp { padding:11px 0; border-top:2px solid #f1f5f9; font-size:19px; font-weight:700; }
+  .cmp div { height:12px; border-radius:99px; margin-top:7px; }
+  .cmp div + div { margin-top:5px; background:#cbd5e1; }
+  .leg { display:flex; gap:18px; margin-top:6px; font-size:17px; font-weight:600; color:#64748b; }
+  .leg i { display:inline-block; width:13px; height:13px; border-radius:4px; margin-right:7px; }
+  .chip { position:absolute; z-index:4; display:flex; align-items:center; gap:12px; padding:11px 22px 11px 11px; border-radius:99px; background:#fff; box-shadow:0 14px 30px rgba(15,23,42,.14); font-size:20px; font-weight:800; white-space:nowrap; }
+  .chip i { width:42px; height:42px; border-radius:50%; background:var(--blue); color:#fff; display:flex; align-items:center; justify-content:center; font-size:18px; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1200px;height:640px;overflow:hidden">
+  <div class="bg"></div>
+  <div class="halo"></div>
+  <img class="who" src="../fotos/recortes/form_diagnostico.png" alt="" />
+
+  <div class="card" style="left:40px;top:84px;width:330px;padding:24px 26px 26px;border-radius:30px">
+    <div class="head"><div class="ico"><i class="fa-solid fa-gauge-high"></i></div><b>Eficiencia de tu operación</b></div>
+    <div class="gauge">
+      <svg width="250" height="132" viewBox="0 0 250 132" fill="none" stroke-width="22" stroke-linecap="round">
+        <path d="M14 125 A111 111 0 0 1 236 125" stroke="#e8eef8" />
+        <path d="M14 125 A111 111 0 0 1 211 55" stroke="#0263e2" />
+      </svg>
+      <strong>72<small>/100</small></strong>
+    </div>
+  </div>
+
+  <div class="card" style="left:830px;top:84px;width:332px;padding:24px 26px 22px;border-radius:30px">
+    <div class="head"><div class="ico"><i class="fa-solid fa-chart-column"></i></div><b>Tu operación vs. la industria</b></div>
+    <div class="cmp">Tiempo de atención<div style="width:86%;background:#0263e2"></div><div style="width:66%"></div></div>
+    <div class="cmp">Automatización<div style="width:38%;background:#0263e2"></div><div style="width:62%"></div></div>
+    <div class="leg"><span><i style="background:#0263e2"></i>Tu operación</span><span><i style="background:#cbd5e1"></i>Referencia</span></div>
+  </div>
+
+  <div class="chip" style="left:44px;top:420px"><i class="fa-solid fa-gears"></i>Automatización</div>
+  <div class="chip" style="left:112px;top:508px"><i class="fa-solid fa-wand-magic-sparkles"></i>IA</div>
+  <div class="chip" style="left:846px;top:470px"><i class="fa-solid fa-comments"></i>Omnicanalidad</div>
+</div>
+</body>
+</html>

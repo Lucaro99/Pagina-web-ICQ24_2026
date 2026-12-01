@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>AQM_Flujo_Prioriza</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<link rel="stylesheet" href="flujos.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="1300" data-seq-step="450">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win" style="left:60px;top:230px;width:900px">
+    <div class="win-h" style="margin-bottom:10px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-arrow-down-wide-short"></i></div><h3>Cola de revisión priorizada<small>Ordenada por impacto para el supervisor</small></h3></div>
+    </div>
+    <div class="li" data-seq="0"><span class="i r"><i class="fa-solid fa-phone"></i></span><div><b>Llamada #5120 · Carlos M.</b><small>Riesgo de cumplimiento</small></div><span class="score r">Crítico</span></div>
+    <div class="li" data-seq="1"><span class="i r"><i class="fa-brands fa-whatsapp"></i></span><div><b>WhatsApp #2291 · Laura P.</b><small>Cliente en riesgo de cancelar</small></div><span class="score r">Crítico</span></div>
+    <div class="li" data-seq="2"><span class="i y"><i class="fa-solid fa-comment-dots"></i></span><div><b>Chat #1874 · Andrés G.</b><small>Resolución incompleta</small></div><span class="score y">Alto</span></div>
+    <div class="li" data-seq="3"><span class="i"><i class="fa-solid fa-phone"></i></span><div><b>Llamada #5133 · Sofía R.</b><small>Oportunidad de coaching</small></div><span class="score b">Medio</span></div>
+  </div>
+  <div class="card fl" style="left:900px;top:30px;width:470px">
+    <div class="t-sub">De 12.480 interacciones</div>
+    <div style="display:flex;align-items:baseline;gap:14px;margin-top:8px"><div class="big" style="color:var(--blue)">36</div><div class="t-title" style="font-size:24px">requieren<br/>atención</div></div>
+  </div>
+  <div class="card fl" style="left:840px;top:910px;width:530px;display:flex;gap:22px;align-items:center">
+    <div class="ico md" style="background:var(--green)"><i class="fa-solid fa-bullseye"></i></div>
+    <div><div class="t-title">Foco donde importa</div><div class="t-sub">Mayor impacto, primero</div></div>
+  </div>
+</div>
+</body>
+<script src="anim.js"></script>
+</html>

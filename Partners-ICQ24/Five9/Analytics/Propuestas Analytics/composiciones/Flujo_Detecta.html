@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Flujo Detecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="2150" data-seq-step="330">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Tendencia -->
+  <div class="win" style="left:60px;top:200px;width:960px">
+    <div class="win-h" style="margin-bottom:20px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-magnifying-glass-chart"></i></div><h3>Demora en entrega<small>Contactos por día · esta semana</small></h3></div>
+    </div>
+    <div class="lgd" style="margin-bottom:14px"><span><i style="background:var(--blue)"></i>Real</span><span><i style="background:#dbe8fb"></i>Rango esperado</span></div>
+    <div class="chart">
+      <svg width="872" height="320" viewBox="0 0 872 320">
+        <g stroke="#eef2f7" stroke-width="2"><line x1="0" y1="30" x2="872" y2="30"/><line x1="0" y1="120" x2="872" y2="120"/><line x1="0" y1="210" x2="872" y2="210"/><line x1="0" y1="300" x2="872" y2="300"/></g>
+        <path d="M0 196 C140 192 300 200 440 194 S720 196 872 192 V262 C720 266 580 260 440 264 S140 258 0 262Z" fill="#dbe8fb" opacity=".75"/>
+        <path d="M6 232 C60 228 100 214 145 216 S240 230 290 224 S385 204 435 206 S525 226 580 214 S690 60 724 60 S800 100 860 112" stroke="#0263e2" stroke-width="7" fill="none" stroke-linecap="round"/>
+      </svg>
+      <div class="marker" data-seq="0" style="left:709px;top:45px"><div class="dot-red"></div></div>
+      <div class="marker" data-seq="1" data-from="right" style="left:330px;top:18px"><div class="callout"><i class="fa-solid fa-triangle-exclamation"></i>Desviación +38% el sábado</div></div>
+    </div>
+    <div class="axis" style="padding:0 2px"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+  </div>
+
+  <!-- Comportamiento -->
+  <div class="card fl" style="left:940px;top:40px;width:430px">
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="ico md"><i class="fa-solid fa-user-clock"></i></div>
+      <div class="t-title" style="line-height:1.2">Recontacto<br/>en 24 h</div>
+    </div>
+    <div style="display:flex;align-items:baseline;gap:16px;margin-top:16px">
+      <div class="big">24<small>%</small></div>
+      <span class="pill yellow" style="font-size:19px;padding:8px 16px"><i class="fa-solid fa-arrow-trend-up"></i> +6 pts</span>
+    </div>
+  </div>
+
+  <!-- Tendencia emergente -->
+  <div class="card fl" style="left:870px;top:800px;width:500px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:var(--green)"><i class="fa-solid fa-arrow-trend-up"></i></div>
+    <div>
+      <div class="t-sub">Tendencia emergente</div>
+      <div class="t-title" style="margin-top:4px">Consultas por la app</div>
+      <div class="t-sub" style="font-size:19px;margin-top:6px">+17% en los últimos 30 días</div>
+    </div>
+  </div>
+
+  <!-- Alertas -->
+  <div class="card fl" style="left:30px;top:960px;width:560px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-bell"></i></div>
+    <div>
+      <div class="t-title">Alertas automáticas</div>
+      <div class="t-sub">Antes de que impacten la operación</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

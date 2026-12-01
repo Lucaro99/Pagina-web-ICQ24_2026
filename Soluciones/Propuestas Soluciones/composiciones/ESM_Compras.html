@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>ESM_Compras</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .win { left:50px; top:170px; width:940px; }
+  .it { display:grid; grid-template-columns:64px 1fr auto; align-items:center; gap:20px; padding:13px 0; border-bottom:2px solid #f1f5f9; }
+  .it:last-child { border-bottom:0; }
+  .it .n { width:64px; height:64px; border-radius:50%; background:var(--blue-light); color:var(--blue); border:2px solid #cfe0fb; display:flex; align-items:center; justify-content:center; font-size:25px; font-weight:800; }
+  .it b { display:block; font-size:26px; font-weight:700; }
+  .it small { display:block; font-size:20px; font-weight:500; color:var(--muted); margin-top:3px; }
+  .it .pill { font-size:19px; padding:9px 18px; }
+  .pill.red { background:#fdecea; color:#c22f22; border-color:#f6c6c1; }
+  .br { display:grid; grid-template-columns:300px 1fr 120px; align-items:center; gap:20px; padding:16px 0; border-bottom:2px solid #f1f5f9; font-size:23px; font-weight:600; }
+  .br:last-child { border-bottom:0; }
+  .br b { text-align:right; font-weight:800; }
+  .tiles { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-bottom:24px; }
+  .tile { border:2px solid #e3e9f2; border-radius:24px; padding:20px 24px; }
+  .tile span { display:block; font-size:19px; font-weight:600; color:var(--muted); }
+  .tile strong { display:block; font-size:44px; font-weight:800; letter-spacing:-.03em; margin:4px 0; }
+  .tile em { font-style:normal; font-size:19px; font-weight:700; color:#1f7a45; }
+  .fl .it { grid-template-columns:52px 1fr; padding:11px 0; gap:16px; }
+  .fl .it .n { width:52px; height:52px; font-size:21px; }
+  .fl .it b { font-size:21px; }
+</style>
+</head>
+<body data-seq-start="650" data-seq-step="380">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win">
+    <div class="win-h"><div class="l"><div class="ico"><i class="fa-solid fa-cart-shopping"></i></div><h3>Requerimiento de compra<small>REQ-0482 · Equipos para el área comercial</small></h3></div></div>
+    <div class="it" data-seq="0"><div class="n">1</div><div><b>Solicitud registrada</b><small>Área comercial</small></div><div><span class="pill green" data-pop><i class="fa-solid fa-check"></i> Hecho</span></div></div>
+    <div class="it" data-seq="1"><div class="n">2</div><div><b>Aprobación del líder</b><small>Aprobado en 2 horas</small></div><div><span class="pill green" data-pop><i class="fa-solid fa-check"></i> Aprobado</span></div></div>
+    <div class="it" data-seq="2"><div class="n">3</div><div><b>Validación de presupuesto</b><small>Administración</small></div><div><span class="pill green" data-pop><i class="fa-solid fa-check"></i> Aprobado</span></div></div>
+    <div class="it" data-seq="3"><div class="n">4</div><div><b>Cotización y orden de compra</b><small>Compras</small></div><div><span class="pill yellow" data-pop>En curso</span></div></div>
+    <div class="it" data-seq="4"><div class="n">5</div><div><b>Entrega</b><small>Confirmación del solicitante</small></div><div><span class="pill " data-pop>Pendiente</span></div></div>
+  </div>
+  <div class="card fl" style="left:920px;top:40px;width:450px">
+    <div style="display:flex;align-items:center;gap:20px"><div class="ico md" style=""><i class="fa-solid fa-stopwatch"></i></div><div class="t-title">Tiempo de aprobación</div></div>
+    <div class="t-kpi" style="margin-top:16px">2 h</div>
+    <div style="margin-top:14px"><span class="pill green" data-pop><i class="fa-solid fa-check"></i> Dentro del acuerdo</span></div>
+  </div>
+  <div class="card fl" style="left:900px;top:855px;width:470px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:#f0ad0f"><i class="fa-solid fa-signature"></i></div>
+    <div><div class="t-sub">Siguiente paso</div><div class="t-title" style="margin-top:4px">Emitir orden de compra</div><div class="t-sub" style="font-size:19px;margin-top:6px">Asignado a Compras</div></div>
+  </div>
+  <div class="card fl" style="left:30px;top:960px;width:620px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md" style=""><i class="fa-solid fa-route"></i></div><div><div class="t-title">Trazabilidad completa</div><div class="t-sub">Cada aprobación queda registrada</div></div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

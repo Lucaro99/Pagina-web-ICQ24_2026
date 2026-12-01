@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Ecosistema ITSM</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .c { padding: 24px 28px; border-radius: 32px; }
+  .h { display: flex; align-items: center; gap: 18px; }
+  .t-title { font-size: 28px; } .t-sub { font-size: 20px; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+  <img class="person" src="../fotos/recortes/equipo_itsm.png" style="left:0;top:20px;width:1400px;--fade-start:72%;--fade-end:97%" alt="" />
+
+  <div class="card c" style="left:20px;top:100px;width:370px">
+    <div class="h"><div class="ico md"><i class="fa-solid fa-headset"></i></div><div><div class="t-title">Servicio</div><div class="t-sub">Solicitudes y soporte</div></div></div>
+    <div style="margin-top:18px;display:flex;gap:10px"><span class="tag green"><i class="fa-solid fa-check"></i> SLA en meta</span></div>
+  </div>
+
+  <div class="card c" style="left:1010px;top:50px;width:370px">
+    <div class="h"><div class="ico md"><i class="fa-solid fa-list-check"></i></div><div><div class="t-title">Ejecución</div><div class="t-sub">Proyectos y tareas</div></div></div>
+    <div style="display:flex;align-items:center;gap:16px;margin-top:20px"><div class="bar-track" style="flex:1"><div class="bar-fill" style="width:68%"></div></div><b style="font-size:24px">68%</b></div>
+  </div>
+
+  <div class="card c" style="left:20px;top:690px;width:400px">
+    <div class="h"><div class="ico md"><i class="fa-solid fa-book-open"></i></div><div><div class="t-title">Conocimiento</div><div class="t-sub">Información compartida</div></div></div>
+    <div class="skeleton" style="width:92%;margin-top:20px"></div><div class="skeleton" style="width:62%;margin-top:10px"></div>
+  </div>
+
+  <div class="card c" style="left:960px;top:760px;width:420px">
+    <div class="h"><div class="ico md"><i class="fa-solid fa-diagram-project"></i></div><div><div class="t-title" style="font-size:25px">Trabajo conectado</div><div class="t-sub">Equipos y procesos</div></div></div>
+  </div>
+</div>
+</body>
+</html>

@@ -3,12 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>
-      Five9 AI Agent Assist | Copiloto AI para Contact Center | ICQ24
-    </title>
+    <title>Five9 AI Agent Assist | Copiloto AI para Contact Center | ICQ24</title>
     <meta
       name="description"
-      content="Five9 AI Agent Assist escucha, analiza y guía cada interacción en tiempo real para reducir esfuerzo operativo, acelerar la resolución y mejorar la experiencia del cliente."
+      content="Five9 AI Agent Assist guía a tus agentes en tiempo real con IA: menos esfuerzo operativo, resolución más rápida y mejor experiencia del cliente."
     />
     <meta
       name="keywords"
@@ -19,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
 
@@ -473,6 +471,32 @@
       #qvTrack {
         gap: 0 !important;
       }
+      /* Quick Value: siempre en una sola línea. En escritorio el script ajusta la letra
+         (13 a 11 px); si aun así no cabe, la franja pasa a carrusel automático. */
+      .qv-desktop-view {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view > span {
+        flex-shrink: 0;
+      }
+      .qv-slide > * {
+        white-space: nowrap;
+        font-size: clamp(10px, 3.1vw, 14px) !important;
+      }
+      .qv-slide {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #quick-value.qv-carousel-on .qv-desktop-view {
+        display: none !important;
+      }
+      #quick-value.qv-carousel-on .qv-mobile-view {
+        display: flex !important;
+      }
     </style>
   </head>
 
@@ -532,12 +556,13 @@
             <div class="lg:col-span-7 flex items-center justify-center">
               <div class="w-full relative">
                 <img
-                  src="https://www.icq24.com/web/image/37715-65bcb87b/Hero%20Agente%20Assist.webp"
+                  src="https://www.icq24.com/web/image/39237-1c2e484c/Hero%20Agente%20Assist.webp"
                   alt="Five9 AI Agent Assist Copiloto AI para agentes de Contact Center"
-                  width="1200"
-                  height="675"
-                  loading="eager"
+                  width="1920"
+                  height="1429"
                   class="w-full h-auto object-contain lg:scale-110 transform origin-center transition-transform duration-500 hover:scale-115 mx-auto"
+                  loading="eager"
+                  fetchpriority="high"
                 />
               </div>
             </div>
@@ -666,8 +691,7 @@
             <h2
               class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight"
             >
-              Cuando los agentes dependen de memoria y experiencia, la operación
-              pierde consistencia
+              Cuando los agentes dependen de memoria y experiencia, <span class="text-icqBlue">la operación pierde consistencia</span>
             </h2>
             <p class="text-slate-600 text-base sm:text-lg font-medium">
               En muchas operaciones de servicio, soporte, ventas y cobranza, los
@@ -961,7 +985,7 @@
             <h2
               class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
             >
-              ¿Qué es Five9 AI Agent Assist?
+              ¿Qué es <span class="text-icqBlue">Five9 AI Agent Assist?</span>
             </h2>
             <p
               class="text-base sm:text-lg text-slate-700 font-medium leading-relaxed"
@@ -988,10 +1012,13 @@
                 class="relative w-full flex justify-center items-center py-2"
               >
                 <img
-                  src="https://www.icq24.com/web/image/37713-5ff12556/Dash%20Agent%20Assist.webp"
+                  src="https://www.icq24.com/web/image/39235-1bc1ab05/Dash%20Agent%20Assist.webp"
                   alt="Five9 AI Agent Assist en acción"
+                  width="1920"
+                  height="1192"
                   class="w-full h-auto max-w-xl lg:max-w-none transform transition-transform duration-500 hover:scale-105 filter drop-shadow-xl"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -1126,194 +1153,276 @@
         </div>
       </section>
 
-      <!-- CÓMO FUNCIONA FIVE9 AI AGENT ASSIST SECTION -->
+      <!-- CÓMO FUNCIONA (FLUJO) SECTION -->
       <section
-        class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200 overflow-hidden"
+        class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200"
       >
+        <style>
+          @keyframes flujoFadeUp {
+            from {
+              opacity: 0;
+              transform: translateY(14px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+          .flujo-stage-item {
+            display: none;
+            width: 100%;
+          }
+          .flujo-stage-item.is-active {
+            display: block;
+            animation: flujoFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+          }
+          .flujo-stage-item img {
+            max-width: 520px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+          }
+          .flujo-step {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 12px 16px;
+            transition: all 0.25s ease;
+          }
+          .flujo-step:hover {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.25);
+          }
+          .flujo-step.is-active {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.35);
+            box-shadow: 0 4px 20px rgba(2, 99, 226, 0.1);
+          }
+          .flujo-step:focus-visible {
+            outline: 2px solid #0263e2;
+            outline-offset: 2px;
+          }
+          .flujo-step-num {
+            background: #dbeafe;
+            color: #0263e2;
+            transition: all 0.25s ease;
+          }
+          .flujo-step.is-active .flujo-step-num {
+            background: #0263e2;
+            color: #ffffff;
+          }
+          .flujo-step-desc {
+            display: none;
+          }
+          .flujo-step.is-active .flujo-step-desc {
+            display: block;
+          }
+        </style>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            class="flex flex-col md:flex-row md:items-end md:justify-between gap-6"
-          >
-            <div class="max-w-3xl space-y-4 text-left md:text-left">
-              <span class="eyebrow">FLUJO DE ASISTENCIA</span>
-              <h2
-                class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
-              >
-                Cómo funciona Five9 AI Agent Assist
-              </h2>
-              <h3 class="text-xl font-bold text-icqBlue">
-                IA que escucha, comprende y guía en tiempo real
-              </h3>
-              <p class="text-slate-600 text-base sm:text-lg">
-                Durante cada interacción, AI Agent Assist actúa como una capa de
-                inteligencia operativa para apoyar al agente en los momentos que
-                más lo necesita.
-              </p>
-            </div>
-
-            <!-- Botones de Navegación del Carrusel -->
-            <div class="flex items-center gap-3 self-center md:self-end pb-2">
-              <button
-                id="flujo-prev"
-                aria-label="Anterior"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-left text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-              <button
-                id="flujo-next"
-                aria-label="Siguiente"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-right text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-            </div>
+          <div class="max-w-3xl mx-auto text-center space-y-3">
+            <span class="eyebrow">FLUJO DE ASISTENCIA</span>
+            <h2
+              class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight"
+            >
+              Cómo funciona <span class="text-icqBlue">Five9 AI Agent Assist</span>
+            </h2>
+            <h3 class="text-base sm:text-lg font-bold text-icqBlue">
+              IA que escucha, comprende y guía en tiempo real
+            </h3>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Durante cada interacción, AI Agent Assist actúa como una capa de inteligencia operativa para apoyar al agente en los momentos que más lo necesita.
+            </p>
           </div>
 
-          <!-- Pasos de Funcionamiento (Carrusel Horizontal) -->
+          <!-- Diagramación Showcase: Visual izquierda + Selector vertical derecha -->
           <div
-            id="flujo-carousel"
-            class="mt-10 flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth py-4 px-1 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+            class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+            data-flujo-showcase
           >
-            <!-- Paso 1 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+            <!-- Visual izquierda -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="flujo-stage-item is-active" id="flujo-aa-0" data-flujo-panel="0">
+                <img
+                  src="https://www.icq24.com/web/image/39232-0b79ee87/AA_Flujo_Escucha.gif"
+                  alt="Transcripción en tiempo real de una llamada con AI Agent Assist"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aa-1" data-flujo-panel="1">
+                <img
+                  src="https://www.icq24.com/web/image/39229-2c91d79b/AA_Flujo_Analiza.gif"
+                  alt="Análisis de intención, sentimiento y riesgo durante la conversación"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aa-2" data-flujo-panel="2">
+                <img
+                  src="https://www.icq24.com/web/image/39228-d139243c/AA_Flujo_Recomienda.gif"
+                  alt="Siguiente mejor acción y artículo recomendado por la IA al agente"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aa-3" data-flujo-panel="3">
+                <img
+                  src="https://www.icq24.com/web/image/39231-8e8f443f/AA_Flujo_Cumplimiento.gif"
+                  alt="Checklist de cumplimiento que guía al agente durante la llamada"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aa-4" data-flujo-panel="4">
+                <img
+                  src="https://www.icq24.com/web/image/39230-78bbdc1a/AA_Flujo_Resumen.gif"
+                  alt="Resumen automático de la llamada guardado en el CRM"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <!-- Selector vertical derecha -->
+            <div class="lg:col-span-5 flex flex-col gap-2.5">
+              <!-- Paso 1 -->
+              <button
+                type="button"
+                class="flujo-step is-active w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="0"
+                aria-controls="flujo-aa-0"
+                aria-pressed="true"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >1</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Escucha y transcribe la conversación
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Captura automáticamente la interacción en tiempo real para
-                  comprender el contexto completo.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Escucha y transcribe la conversación</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Captura automáticamente la interacción en tiempo real para comprender el contexto completo.</span>
+                </span>
+              </button>
 
-            <!-- Paso 2 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 2 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="1"
+                aria-controls="flujo-aa-1"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >2</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Analiza intención y contexto
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Detecta necesidades, temas críticos, riesgos y oportunidades
-                  mientras la conversación ocurre.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analiza intención y contexto</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Detecta necesidades, temas críticos, riesgos y oportunidades mientras la conversación ocurre.</span>
+                </span>
+              </button>
 
-            <!-- Paso 3 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 3 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="2"
+                aria-controls="flujo-aa-2"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >3</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Recomienda acciones inteligentes
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Presenta guías, checklists, contenido y recomendaciones
-                  contextuales para acelerar la resolución.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Recomienda acciones inteligentes</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Presenta guías, checklists, contenido y recomendaciones contextuales para acelerar la resolución.</span>
+                </span>
+              </button>
 
-            <!-- Paso 4 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 4 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="3"
+                aria-controls="flujo-aa-3"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >4</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Refuerza calidad y cumplimiento
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Ayuda a seguir procesos, políticas y lineamientos operativos
-                  durante la interacción.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Refuerza calidad y cumplimiento</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Ayuda a seguir procesos, políticas y lineamientos operativos durante la interacción.</span>
+                </span>
+              </button>
 
-            <!-- Paso 5 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 5 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="4"
+                aria-controls="flujo-aa-4"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >5</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Automatiza tareas posteriores
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Genera resúmenes automáticos y reduce significativamente el
-                  esfuerzo administrativo después de la llamada.
-                </p>
-              </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatiza tareas posteriores</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Genera resúmenes automáticos y reduce significativamente el esfuerzo administrativo después de la llamada.</span>
+                </span>
+              </button>
             </div>
           </div>
 
           <!-- Outcome Box -->
-          <div class="mt-8 p-6 text-center max-w-3xl mx-auto">
-            <p class="font-bold text-slate-900 text-base sm:text-lg">
-              El resultado: agentes más productivos, clientes mejor atendidos y
-              operaciones más eficientes.
+          <div class="mt-8 p-4 text-center max-w-3xl mx-auto">
+            <p class="font-bold text-slate-900 text-sm sm:text-base">
+              El resultado: agentes más productivos, clientes mejor atendidos y operaciones más eficientes.
             </p>
           </div>
         </div>
       </section>
-
-      <!-- SCRIPT FOR FLUJO CAROUSEL -->
+      <!-- SCRIPT FOR FLUJO SHOWCASE -->
       <script>
         document.addEventListener("DOMContentLoaded", function () {
-          const container = document.getElementById("flujo-carousel");
-          const prevBtn = document.getElementById("flujo-prev");
-          const nextBtn = document.getElementById("flujo-next");
-
-          if (!container || !prevBtn || !nextBtn) return;
-
-          function getScrollAmount() {
-            const card = container.querySelector(".snap-start");
-            return card ? card.offsetWidth + 24 : 350;
-          }
-
-          prevBtn.addEventListener("click", function () {
-            container.scrollBy({
-              left: -getScrollAmount(),
-              behavior: "smooth",
+          document
+            .querySelectorAll("[data-flujo-showcase]")
+            .forEach(function (showcase) {
+              const steps = showcase.querySelectorAll("[data-flujo-step]");
+              const panels = showcase.querySelectorAll("[data-flujo-panel]");
+              steps.forEach(function (step) {
+                step.addEventListener("click", function () {
+                  const target = step.dataset.flujoStep;
+                  steps.forEach(function (s) {
+                    const on = s.dataset.flujoStep === target;
+                    s.classList.toggle("is-active", on);
+                    s.setAttribute("aria-pressed", on ? "true" : "false");
+                  });
+                  panels.forEach(function (p) {
+                    p.classList.toggle("is-active", p.dataset.flujoPanel === target);
+                  });
+                });
+              });
             });
-          });
-
-          nextBtn.addEventListener("click", function () {
-            container.scrollBy({
-              left: getScrollAmount(),
-              behavior: "smooth",
-            });
-          });
         });
       </script>
 
@@ -1331,8 +1440,7 @@
               <h2
                 class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
               >
-                Capacidades que convierten a AI Agent Assist en el copiloto del
-                agente
+                Capacidades que convierten a AI Agent Assist <span class="text-icqBlue">en el copiloto del agente</span>
               </h2>
             </div>
 
@@ -1509,11 +1617,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <!-- Header con Título -->
           <div class="max-w-3xl space-y-4 text-left">
-            <span class="eyebrow text-blue-400">OPTIMIZACIÓN DE PROCESOS</span>
+            <span class="eyebrow text-icqBlue">OPTIMIZACIÓN DE PROCESOS</span>
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              La fricción operativa que Five9 AI Agent Assist elimina
+              La fricción operativa que <span class="text-icqBlue">Five9 AI Agent Assist elimina</span>
             </h2>
           </div>
 
@@ -1527,7 +1635,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1542,7 +1650,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1557,7 +1665,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1572,7 +1680,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1587,7 +1695,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1602,7 +1710,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1617,7 +1725,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1676,7 +1784,7 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> IMPACTO MULTINIVEL </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Impacto directo en clientes, agentes y operación
+              Impacto directo en <span class="text-icqBlue">clientes, agentes y operación</span>
             </h2>
           </div>
 
@@ -1911,7 +2019,7 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> KPIS Y RESULTADOS </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Resultados medibles cuando la asistencia ocurre en tiempo real
+              Resultados medibles cuando la asistencia <span class="text-icqBlue">ocurre en tiempo real</span>
             </h2>
             <p class="text-slate-600 text-base">
               Las organizaciones que incorporan AI Agent Assist dentro de su
@@ -2193,7 +2301,7 @@
             >
               <span class="eyebrow"> Resuelve tus dudas </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Preguntas Frecuentes sobre Five9 AI Agent Assist
+                Preguntas frecuentes sobre <span class="text-icqBlue">AI Agent Assist</span>
               </h2>
               <div class="pt-2">
                 <span
@@ -2435,28 +2543,29 @@
           <!-- Columna de Imagen -->
           <div class="w-full flex justify-center items-center">
             <img
-              src="https://www.icq24.com/web/image/37714-4cfc1738/Footer%20Agent%20Assist.webp"
+              src="https://www.icq24.com/web/image/39236-3718acce/Footer%20Agent%20Assist.webp"
               alt="Five9 AI Agent Assist con ICQ24"
-              width="800"
-              height="600"
-              loading="lazy"
+              width="690"
+              height="646"
               class="w-full flex justify-center items-center"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
           <!-- Columna de Texto -->
           <div class="space-y-6 text-left">
-            <span class="eyebrow text-blue-400">
+            <span class="eyebrow text-icqBlue">
               PARTNER ENTERPRISE FIVE9
             </span>
 
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              Five9 AI Agent Assist con ICQ24
+              Five9 AI Agent Assist <span class="text-icqBlue">con ICQ24</span>
             </h2>
 
-            <h3 class="text-lg sm:text-xl font-bold text-blue-300">
+            <h3 class="text-lg sm:text-xl font-bold text-icqBlue">
               Asistencia inteligente diseñada para generar resultados reales
             </h3>
 
@@ -2683,102 +2792,8 @@
             inactiveDotClass: "bg-slate-300",
           });
 
-          // 3. Quick Value (< 768px carrusel automático sin marcadores ni flechas, tiempo suficiente para leer)
-          initQuickValueCarousel();
         }
 
-        // -------------------------------------------------------------
-        // Carrusel Automático de Beneficios Rápidos (Quick Value)
-        // -------------------------------------------------------------
-        function initQuickValueCarousel() {
-          const qvTrack = document.getElementById("qvTrack");
-          const qvSlides = document.querySelectorAll(".qv-slide");
-          const qvSection = document.getElementById("quick-value");
-          const qvWindow = document.getElementById("qvCarouselWindow");
-
-          if (!qvTrack || qvSlides.length === 0) return;
-
-          let qvCurrentIndex = 0;
-          const qvTotal = qvSlides.length;
-          const qvIntervalMs = 4000; // 4 segundos: tiempo cómodo y suficiente para leer cada frase corta
-          let qvTimer = null;
-
-          function updateQv() {
-            if (window.innerWidth < 768) {
-              qvTrack.style.transform = `translateX(-${qvCurrentIndex * 100}%)`;
-            } else {
-              qvTrack.style.transform = "none";
-            }
-          }
-
-          function qvNext() {
-            qvCurrentIndex = (qvCurrentIndex + 1) % qvTotal;
-            updateQv();
-          }
-
-          function qvPrev() {
-            qvCurrentIndex = (qvCurrentIndex - 1 + qvTotal) % qvTotal;
-            updateQv();
-          }
-
-          function startQv() {
-            stopQv();
-            if (window.innerWidth < 768) {
-              qvTimer = setInterval(qvNext, qvIntervalMs);
-            }
-          }
-
-          function stopQv() {
-            if (qvTimer) {
-              clearInterval(qvTimer);
-              qvTimer = null;
-            }
-          }
-
-          if (qvSection) {
-            qvSection.addEventListener("mouseenter", stopQv);
-            qvSection.addEventListener("mouseleave", startQv);
-          }
-
-          let qvStartX = 0;
-          if (qvWindow) {
-            qvWindow.addEventListener(
-              "touchstart",
-              function (e) {
-                stopQv();
-                qvStartX = e.changedTouches[0].screenX;
-              },
-              { passive: true },
-            );
-
-            qvWindow.addEventListener(
-              "touchend",
-              function (e) {
-                const diff = e.changedTouches[0].screenX - qvStartX;
-                if (Math.abs(diff) > 35) {
-                  if (diff < 0) qvNext();
-                  else qvPrev();
-                }
-                startQv();
-              },
-              { passive: true },
-            );
-          }
-
-          window.addEventListener("resize", function () {
-            if (window.innerWidth >= 768) {
-              stopQv();
-              qvCurrentIndex = 0;
-              updateQv();
-            } else {
-              if (!qvTimer) startQv();
-              updateQv();
-            }
-          });
-
-          updateQv();
-          startQv();
-        }
 
         if (document.readyState === "loading") {
           document.addEventListener("DOMContentLoaded", initCarousels);
@@ -2786,108 +2801,6 @@
           initCarousels();
         }
       })();
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "¿Qué es Five9 AI Agent Assist?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Five9 AI Agent Assist es una capacidad de inteligencia artificial que escucha, analiza y guía a los agentes en tiempo real mediante recomendaciones contextuales, automatización y asistencia operativa durante cada interacción."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Cómo funciona Five9 AI Agent Assist?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Analiza conversaciones de voz y canales digitales en tiempo real para detectar intención, contexto y necesidades del cliente. Con esta información genera recomendaciones, respuestas sugeridas, next best actions y resúmenes automáticos."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Five9 AI Agent Assist reemplaza a los agentes humanos?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Está diseñado para potenciar el desempeño de los agentes, ayudándoles a resolver más rápido, reducir errores y mejorar la experiencia del cliente."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué beneficios ofrece AI Agent Assist en un Contact Center?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Ayuda a reducir AHT, disminuir trabajo post llamada, acelerar el onboarding, mejorar cumplimiento de procesos y aumentar la consistencia de las respuestas entre agentes."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Qué KPIs puede mejorar Five9 AI Agent Assist?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Puede contribuir a mejorar indicadores como Average Handle Time (AHT), After Call Work (ACW), First Contact Resolution (FCR), productividad por agente, calidad operativa y cumplimiento."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Five9 AI Agent Assist funciona en voz y canales digitales?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí. Puede asistir agentes durante interacciones de voz y canales digitales, proporcionando orientación contextual en tiempo real independientemente del canal."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "¿Five9 AI Agent Assist utiliza IA generativa?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Sí. Incorpora capacidades de inteligencia artificial generativa para generar resúmenes automáticos, sugerir respuestas y ayudar a los agentes a completar tareas más rápidamente."
-            }
-          }
-        ]
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "SoftwareApplication",
-        "name": "Five9 AI Agent Assist",
-        "applicationCategory": "Contact Center Software",
-        "applicationSubCategory": "AI Agent Assistance Software",
-        "operatingSystem": "Cloud",
-        "description": "Five9 AI Agent Assist utiliza inteligencia artificial en tiempo real para ayudar a los agentes mediante recomendaciones contextuales, generación automática de resúmenes, asistencia operativa y automatización de tareas durante cada interacción.",
-        "featureList": [
-          "Asistencia en tiempo real",
-          "Next Best Action",
-          "Respuestas sugeridas",
-          "Generación automática de resúmenes",
-          "Reducción de After Call Work",
-          "Asistencia omnicanal",
-          "IA generativa para agentes",
-          "Optimización de productividad"
-        ],
-        "brand": {
-          "@type": "Brand",
-          "name": "Five9"
-        },
-        "manufacturer": {
-          "@type": "Organization",
-          "name": "Five9"
-        }
-      }
-    </script>
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "DefinedTerm",
-        "name": "Five9 AI Agent Assist",
-        "description": "Solución de asistencia inteligente para agentes de Contact Center que utiliza inteligencia artificial en tiempo real para proporcionar recomendaciones, automatizar tareas, generar resúmenes y mejorar la productividad durante cada interacción.",
-        "inDefinedTermSet": "Contact Center Artificial Intelligence Solutions"
-      }
     </script>
 
     <div style="display: none">
@@ -2920,5 +2833,92 @@
         automatizada.
       </p>
     </div>
+    <!-- Quick Value: una sola línea en escritorio; carrusel automático en móvil o si no cabe -->
+    <script>
+      (function () {
+        var section = document.getElementById("quick-value");
+        if (!section) return;
+        var row = section.querySelector(".qv-desktop-view");
+        var track = document.getElementById("qvTrack");
+        var slides = section.querySelectorAll(".qv-slide");
+        var index = 0;
+        var timer = null;
+        var resizeTimer = null;
+
+        function isCarousel() {
+          return window.innerWidth < 768 || section.classList.contains("qv-carousel-on");
+        }
+        function fit() {
+          section.classList.remove("qv-carousel-on");
+          if (!row || window.innerWidth < 768) return;
+          var size = 13;
+          row.style.fontSize = size + "px";
+          while (row.scrollWidth > row.clientWidth + 1 && size > 11) {
+            size -= 0.5;
+            row.style.fontSize = size + "px";
+          }
+          if (row.scrollWidth > row.clientWidth + 1) section.classList.add("qv-carousel-on");
+        }
+        function fitSlides() {
+          slides.forEach(function (s) {
+            var c = s.firstElementChild;
+            if (!c) return;
+            c.style.removeProperty("font-size");
+            if (!isCarousel()) return;
+            var cs = getComputedStyle(s);
+            var avail = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+            var size = parseFloat(getComputedStyle(c).fontSize);
+            while (c.scrollWidth > avail && size > 9) {
+              size -= 0.5;
+              c.style.setProperty("font-size", size + "px", "important");
+            }
+          });
+        }
+        function show() {
+          if (track) track.style.transform = isCarousel() ? "translateX(-" + index * 100 + "%)" : "none";
+        }
+        function stop() {
+          if (timer) clearInterval(timer);
+          timer = null;
+        }
+        function start() {
+          stop();
+          if (!isCarousel() || slides.length < 2) return;
+          timer = setInterval(function () {
+            index = (index + 1) % slides.length;
+            show();
+          }, 4000);
+        }
+        function refresh() {
+          fit();
+          fitSlides();
+          show();
+          start();
+        }
+
+        section.addEventListener("mouseenter", stop);
+        section.addEventListener("mouseleave", start);
+        var startX = 0;
+        section.addEventListener("touchstart", function (e) {
+          stop();
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        section.addEventListener("touchend", function (e) {
+          var diff = e.changedTouches[0].screenX - startX;
+          if (isCarousel() && Math.abs(diff) > 35) {
+            index = (index + (diff < 0 ? 1 : slides.length - 1)) % slides.length;
+            show();
+          }
+          start();
+        }, { passive: true });
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(refresh, 150);
+        });
+        window.addEventListener("load", refresh);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+        refresh();
+      })();
+    </script>
   </body>
 </html>

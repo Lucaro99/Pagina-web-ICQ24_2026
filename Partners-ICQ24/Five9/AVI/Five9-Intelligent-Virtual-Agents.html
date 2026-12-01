@@ -6,7 +6,7 @@
     <title>Five9 Intelligent Virtual Agents (IVAs) | ICQ24</title>
     <meta
       name="description"
-      content="Five9 Intelligent Virtual Agents automatiza conversaciones de voz y canales digitales con IA conversacional enterprise para mejorar CX, reducir costos y escalar operaciones con control total."
+      content="Five9 IVAs automatiza conversaciones de voz y canales digitales con IA conversacional para mejorar la CX, reducir costos y escalar tu operación."
     />
     <meta
       name="keywords"
@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
 
@@ -479,6 +479,32 @@
       #qvTrack {
         gap: 0 !important;
       }
+      /* Quick Value: siempre en una sola línea. En escritorio el script ajusta la letra
+         (13 a 11 px); si aun así no cabe, la franja pasa a carrusel automático. */
+      .qv-desktop-view {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view > span {
+        flex-shrink: 0;
+      }
+      .qv-slide > * {
+        white-space: nowrap;
+        font-size: clamp(10px, 3.1vw, 14px) !important;
+      }
+      .qv-slide {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #quick-value.qv-carousel-on .qv-desktop-view {
+        display: none !important;
+      }
+      #quick-value.qv-carousel-on .qv-mobile-view {
+        display: flex !important;
+      }
     </style>
   </head>
 
@@ -542,10 +568,11 @@
                 <img
                   src="https://www.icq24.com/web/image/37700-a972377e/Hero%20AVI.webp"
                   alt="Demostración visual de Agentes Virtuales Inteligentes Five9 y asistente de voz con IA"
-                  width="1200"
-                  height="675"
-                  loading="eager"
+                  width="1920"
+                  height="1471"
                   class="w-full h-auto object-contain lg:scale-110 transform origin-center transition-transform duration-500 hover:scale-115 mx-auto"
+                  loading="eager"
+                  fetchpriority="high"
                 />
               </div>
             </div>
@@ -676,8 +703,8 @@
             <h2
               class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight"
             >
-              Cuando automatizar genera más fricción que eficiencia, el problema
-              no es la IA
+              Cuando automatizar genera más fricción que eficiencia,
+              <span class="text-icqBlue">el problema no es la IA</span>
             </h2>
             <p class="text-slate-600 text-base sm:text-lg">
               Muchas organizaciones implementan bots o automatizaciones, pero
@@ -941,7 +968,10 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> DEFINICIÓN & ARQUITECTURA </span>
             <h2 class="text-3xl font-black text-slate-900">
-              ¿Qué son los Agentes Virtuales Inteligentes de Five9?
+              ¿Qué son los
+              <span class="text-icqBlue"
+                >Agentes Virtuales Inteligentes de Five9?</span
+              >
             </h2>
             <p class="text-slate-600 text-base">
               Los IVAS son agentes virtuales impulsados por IA conversacional
@@ -1238,8 +1268,8 @@
             <div class="max-w-3xl space-y-4">
               <span class="eyebrow">CAPACIDADES ENTERPRISE </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Capacidades que convierten la IA conversacional en resolución
-                real
+                Capacidades que convierten la IA conversacional
+                <span class="text-icqBlue">en resolución real</span>
               </h2>
             </div>
             <!-- Botones de navegación del carrusel -->
@@ -1431,7 +1461,8 @@
           <div class="space-y-2 max-w-3xl">
             <span class="eyebrow"> EFICIENCIA OPERACIONAL </span>
             <h2 class="text-3xl font-black text-slate-900 leading-tight">
-              La fricción operativa que Five9 IVAs elimina
+              La fricción operativa que
+              <span class="text-icqBlue">Five9 IVAs elimina</span>
             </h2>
           </div>
 
@@ -1527,10 +1558,11 @@
               <img
                 src="https://www.icq24.com/web/image/37699-5475b7ac/IMG%202%20AVI.webp"
                 alt="Diagrama descriptivo de eliminación de fricción operacional mediante Five9 IVAs"
-                width="1200"
-                height="900"
-                loading="lazy"
+                width="1920"
+                height="1159"
                 class="w-full h-full max-w-none transition-transform duration-500 hover:scale-105 object-contain mx-auto"
+                loading="lazy"
+                decoding="async"
               />
             </div>
           </div>
@@ -1546,7 +1578,7 @@
             <div class="space-y-3 max-w-2xl">
               <span class="eyebrow"> CASOS DE USO POR ÁREA </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Dónde generan valor los IVAs
+                Dónde generan valor <span class="text-icqBlue">los IVAs</span>
               </h2>
               <h3 class="text-lg font-semibold text-slate-900">
                 Casos de uso más comunes para Five9 IVAs.
@@ -1831,15 +1863,13 @@
               class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center relative z-10"
             >
               <div class="lg:col-span-7 space-y-6">
-                <span class="eyebrow text-blue-300">
-                  CASO DE USO APLICADO
-                </span>
+                <span class="eyebrow text-icqBlue"> CASO DE USO APLICADO </span>
 
                 <h2
                   class="text-2xl sm:text-3xl font-black text-white leading-tight"
                 >
-                  Caso de uso: Cómo se aplica la IA conversacional en procesos
-                  de ventas reales
+                  Caso de uso: Cómo se aplica la IA conversacional
+                  <span class="text-icqBlue">en procesos de ventas reales</span>
                 </h2>
 
                 <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -1884,7 +1914,11 @@
                   <img
                     src="https://www.icq24.com/web/image/37703-f0036fc5/Caso%20de%20uso_AVI.webp"
                     alt="Caso de uso de IA Conversacional para Ventas"
+                    width="1024"
+                    height="1011"
                     class="w-full h-auto object-cover transform transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </div>
               </div>
@@ -1899,7 +1933,8 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> BENEFICIOS MULTINIVEL </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Impacto real en CX, Operaciones y Dirección
+              Impacto real en
+              <span class="text-icqBlue">CX, Operaciones y Dirección</span>
             </h2>
           </div>
 
@@ -2135,7 +2170,8 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> MÉTRICAS DE ÉXITO </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Resultados medibles cuando la IA conversacional está bien diseñada
+              Resultados medibles cuando la IA conversacional
+              <span class="text-icqBlue">está bien diseñada</span>
             </h2>
             <p class="text-slate-600 text-base">
               Las organizaciones que implementan IA conversacional dentro de una
@@ -2374,7 +2410,7 @@
               rgba(255, 255, 255, 0.75),
               rgba(255, 255, 255, 0.65)
             ),
-            url(https://github.com/Lucaro99/Pagina-Soporte/blob/main/Assets/Background.webp?raw=true);
+            url(https://www.icq24.com/web/image/37691-5879228f/Background.webp);
         "
       >
         <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
@@ -2385,7 +2421,7 @@
             >
               <span class="eyebrow"> Resuelve tus dudas </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Preguntas Frecuentes sobre Five9 Agentes Virtuales Inteligentes
+                Preguntas frecuentes sobre <span class="text-icqBlue">Agentes Virtuales Inteligentes</span>
               </h2>
               <div class="pt-2">
                 <span
@@ -2634,26 +2670,26 @@
             <img
               src="https://www.icq24.com/web/image/37698-6135e688/Footer%20AVI.webp"
               alt="Representación de la alianza entre ICQ24 y Five9 para la implementación de Agentes Virtuales Inteligentes"
-              width="800"
-              height="600"
-              loading="lazy"
+              width="983"
+              height="624"
               class="w-full h-auto rounded-xl object-contain transform hover:scale-105 transition-transform duration-500"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
           <!-- Columna de Texto (Derecha con Información Original) -->
           <div class="space-y-6 text-left">
-            <span class="eyebrow text-blue-400">
-              PARTNER ENTERPRISE FIVE9
-            </span>
+            <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
 
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              Agentes Virtuales Inteligentes con ICQ24
+              Agentes Virtuales Inteligentes
+              <span class="text-icqBlue">con ICQ24</span>
             </h2>
 
-            <h3 class="text-lg sm:text-xl font-bold text-blue-300">
+            <h3 class="text-lg sm:text-xl font-bold text-icqBlue">
               IA conversacional diseñada para resolver, gobernar y escalar
               operaciones reales
             </h3>
@@ -2755,7 +2791,12 @@
         // -------------------------------------------------------------
         // 1. CARRUSELES MULTI-TARJETA (Capacidades y Casos de Uso)
         // -------------------------------------------------------------
-        function initMultiCardCarousel({ trackId, prevBtnId, nextBtnId, gap = 20 }) {
+        function initMultiCardCarousel({
+          trackId,
+          prevBtnId,
+          nextBtnId,
+          gap = 20,
+        }) {
           const track = document.getElementById(trackId);
           const prevBtn = document.getElementById(prevBtnId);
           const nextBtn = document.getElementById(nextBtnId);
@@ -2806,9 +2847,11 @@
               const diff = e.changedTouches[0].screenX - startX;
               if (Math.abs(diff) > 40) {
                 if (diff < 0) {
-                  currentIndex = currentIndex < getMaxIndex() ? currentIndex + 1 : 0;
+                  currentIndex =
+                    currentIndex < getMaxIndex() ? currentIndex + 1 : 0;
                 } else {
-                  currentIndex = currentIndex > 0 ? currentIndex - 1 : getMaxIndex();
+                  currentIndex =
+                    currentIndex > 0 ? currentIndex - 1 : getMaxIndex();
                 }
                 update();
               }
@@ -2998,91 +3041,94 @@
           inactiveDotClass: "bg-slate-300",
         });
 
-        // -------------------------------------------------------------
-        // 4. CARRUSEL AUTOMÁTICO DE BENEFICIOS RÁPIDOS (Quick Value)
-        // -------------------------------------------------------------
-        const qvTrack = document.getElementById("qvTrack");
-        const qvSlides = document.querySelectorAll(".qv-slide");
-        const qvSection = document.getElementById("quick-value");
-        const qvWindow = document.getElementById("qvCarouselWindow");
+      });
+    </script>
+    <!-- Quick Value: una sola línea en escritorio; carrusel automático en móvil o si no cabe -->
+    <script>
+      (function () {
+        var section = document.getElementById("quick-value");
+        if (!section) return;
+        var row = section.querySelector(".qv-desktop-view");
+        var track = document.getElementById("qvTrack");
+        var slides = section.querySelectorAll(".qv-slide");
+        var index = 0;
+        var timer = null;
+        var resizeTimer = null;
 
-        if (qvTrack && qvSlides.length > 0) {
-          let qvCurrentIndex = 0;
-          const qvTotal = qvSlides.length;
-          const qvIntervalMs = 4500;
-          let qvTimer = null;
-
-          function updateQv() {
-            qvTrack.style.transform = `translateX(-${qvCurrentIndex * 100}%)`;
+        function isCarousel() {
+          return window.innerWidth < 768 || section.classList.contains("qv-carousel-on");
+        }
+        function fit() {
+          section.classList.remove("qv-carousel-on");
+          if (!row || window.innerWidth < 768) return;
+          var size = 13;
+          row.style.fontSize = size + "px";
+          while (row.scrollWidth > row.clientWidth + 1 && size > 11) {
+            size -= 0.5;
+            row.style.fontSize = size + "px";
           }
-
-          function qvNext() {
-            qvCurrentIndex = (qvCurrentIndex + 1) % qvTotal;
-            updateQv();
-          }
-
-          function qvPrev() {
-            qvCurrentIndex = (qvCurrentIndex - 1 + qvTotal) % qvTotal;
-            updateQv();
-          }
-
-          function startQv() {
-            stopQv();
-            if (window.innerWidth < 768) {
-              qvTimer = setInterval(qvNext, qvIntervalMs);
-            }
-          }
-
-          function stopQv() {
-            if (qvTimer) {
-              clearInterval(qvTimer);
-              qvTimer = null;
-            }
-          }
-
-          if (qvSection) {
-            qvSection.addEventListener("mouseenter", stopQv);
-            qvSection.addEventListener("mouseleave", startQv);
-          }
-
-          let qvStartX = 0;
-          if (qvWindow) {
-            qvWindow.addEventListener(
-              "touchstart",
-              (e) => {
-                stopQv();
-                qvStartX = e.changedTouches[0].screenX;
-              },
-              { passive: true },
-            );
-
-            qvWindow.addEventListener(
-              "touchend",
-              (e) => {
-                const diff = e.changedTouches[0].screenX - qvStartX;
-                if (Math.abs(diff) > 35) {
-                  if (diff < 0) qvNext();
-                  else qvPrev();
-                }
-                startQv();
-              },
-              { passive: true },
-            );
-          }
-
-          resizeCallbacks.push(() => {
-            if (window.innerWidth >= 768) {
-              stopQv();
-            } else {
-              if (!qvTimer) startQv();
-              updateQv();
+          if (row.scrollWidth > row.clientWidth + 1) section.classList.add("qv-carousel-on");
+        }
+        function fitSlides() {
+          slides.forEach(function (s) {
+            var c = s.firstElementChild;
+            if (!c) return;
+            c.style.removeProperty("font-size");
+            if (!isCarousel()) return;
+            var cs = getComputedStyle(s);
+            var avail = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+            var size = parseFloat(getComputedStyle(c).fontSize);
+            while (c.scrollWidth > avail && size > 9) {
+              size -= 0.5;
+              c.style.setProperty("font-size", size + "px", "important");
             }
           });
-
-          updateQv();
-          startQv();
         }
-      });
+        function show() {
+          if (track) track.style.transform = isCarousel() ? "translateX(-" + index * 100 + "%)" : "none";
+        }
+        function stop() {
+          if (timer) clearInterval(timer);
+          timer = null;
+        }
+        function start() {
+          stop();
+          if (!isCarousel() || slides.length < 2) return;
+          timer = setInterval(function () {
+            index = (index + 1) % slides.length;
+            show();
+          }, 4000);
+        }
+        function refresh() {
+          fit();
+          fitSlides();
+          show();
+          start();
+        }
+
+        section.addEventListener("mouseenter", stop);
+        section.addEventListener("mouseleave", start);
+        var startX = 0;
+        section.addEventListener("touchstart", function (e) {
+          stop();
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        section.addEventListener("touchend", function (e) {
+          var diff = e.changedTouches[0].screenX - startX;
+          if (isCarousel() && Math.abs(diff) > 35) {
+            index = (index + (diff < 0 ? 1 : slides.length - 1)) % slides.length;
+            show();
+          }
+          start();
+        }, { passive: true });
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(refresh, 150);
+        });
+        window.addEventListener("load", refresh);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+        refresh();
+      })();
     </script>
   </body>
 </html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Slide Supervision</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .q { grid-template-columns: 220px 110px 1fr 90px; padding: 22px 0; border-bottom: 2px solid #f1f5f9; }
+  .q:last-child { border-bottom: 0; }
+  .q .w { font-size: 22px; font-weight: 700; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .th { display: grid; grid-template-columns: 220px 110px 1fr 90px; gap: 20px; font-size: 18px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--soft); padding-bottom: 6px; border-bottom: 2px solid #f1f5f9; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Colas -->
+  <div class="win" style="left:60px;top:170px;width:1000px;padding-bottom:30px">
+    <div class="win-h">
+      <div class="l"><div class="ico"><i class="fa-solid fa-eye"></i></div><h3>Colas en tiempo real<small><i class="fa-solid fa-circle" style="font-size:12px;color:#22a35a;margin-right:8px;vertical-align:2px"></i>En vivo · actualizado hace 5 s</small></h3></div>
+    </div>
+    <div class="th"><span>Cola</span><span>Espera</span><span>Nivel de servicio</span><span></span></div>
+    <div class="row q">Ventas<span class="w"><i class="fa-regular fa-clock"></i>4</span><div class="bar-track"><div class="bar-fill" style="width:95%;background:#22a35a"></div></div><b>95%</b></div>
+    <div class="row q">Soporte<span class="w" style="color:#b27c06"><i class="fa-regular fa-clock"></i>9</span><div class="bar-track"><div class="bar-fill" style="width:84%;background:#f0ad0f"></div></div><b style="color:#b27c06">84%</b></div>
+    <div class="row q">Facturación<span class="w"><i class="fa-regular fa-clock"></i>3</span><div class="bar-track"><div class="bar-fill" style="width:96%;background:#22a35a"></div></div><b>96%</b></div>
+    <div class="row q">Retención<span class="w"><i class="fa-regular fa-clock"></i>5</span><div class="bar-track"><div class="bar-fill" style="width:90%;background:#22a35a"></div></div><b>90%</b></div>
+  </div>
+
+  <!-- Nivel de servicio -->
+  <div class="card fl" style="left:960px;top:40px;width:400px;display:flex;align-items:center;gap:24px">
+    <svg width="150" height="150" viewBox="0 0 150 150" style="flex-shrink:0">
+      <circle cx="75" cy="75" r="60" stroke="#e8eef8" stroke-width="18" fill="none"/>
+      <circle cx="75" cy="75" r="60" stroke="#0263e2" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="347 377" transform="rotate(-90 75 75)"/>
+      <text x="75" y="86" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="34" fill="#0f172a">92%</text>
+    </svg>
+    <div>
+      <div class="t-title">Nivel de servicio</div>
+      <div style="margin-top:12px"><span class="pill green" style="font-size:19px;padding:8px 16px"><i class="fa-solid fa-arrow-trend-up"></i> En meta</span></div>
+    </div>
+  </div>
+
+  <!-- Agentes -->
+  <div class="card fl" style="left:800px;top:700px;width:560px">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <div class="t-title">Agentes conectados</div>
+      <div style="font-size:34px;font-weight:800;letter-spacing:-.02em">48<span style="font-size:22px;color:var(--soft)"> / 52</span></div>
+    </div>
+    <div style="display:flex;gap:14px;margin-top:22px">
+      <div class="av" style="background:#0263e2">AL<span class="st" style="background:#0263e2"></span></div>
+      <div class="av" style="background:#1e2a8a">JM<span class="st" style="background:#22a35a"></span></div>
+      <div class="av" style="background:#3b8bf5">CR<span class="st" style="background:#0263e2"></span></div>
+      <div class="av" style="background:#5b9bf3">SP<span class="st" style="background:#f0ad0f"></span></div>
+      <div class="av" style="background:#0b3f9a">DV<span class="st" style="background:#22a35a"></span></div>
+      <div class="av" style="background:#eff6ff;color:var(--blue);font-size:20px">+43</div>
+    </div>
+    <div style="display:flex;height:20px;border-radius:99px;overflow:hidden;gap:4px;margin-top:24px"><div style="width:52%;background:#0263e2"></div><div style="width:36%;background:#22a35a"></div><div style="width:12%;background:#f0ad0f"></div></div>
+    <div class="lgd" style="margin-top:14px;gap:20px;font-size:19px"><span><i style="background:#0263e2"></i>En llamada</span><span><i style="background:#22a35a"></i>Libres</span><span><i style="background:#f0ad0f"></i>Pausa</span></div>
+  </div>
+
+  <!-- Alerta -->
+  <div class="card fl" style="left:30px;top:880px;width:520px;display:flex;align-items:center;gap:22px;padding:26px 30px">
+    <div class="ico md" style="background:#f0ad0f"><i class="fa-solid fa-triangle-exclamation"></i></div>
+    <div>
+      <div class="t-title">Soporte bajo el umbral</div>
+      <div class="t-sub">Sugerencia: reasignar 2 agentes</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

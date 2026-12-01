@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Flujo Causas</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="900" data-seq-step="380">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Causa raíz -->
+  <div class="win" style="left:60px;top:190px;width:930px">
+    <div class="win-h" style="margin-bottom:22px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-sitemap"></i></div><h3>Análisis de causa raíz<small>Cola de facturación · últimos 7 días</small></h3></div>
+    </div>
+    <div class="effect" data-seq="0">
+      <div class="e-ico"><i class="fa-solid fa-arrow-trend-up"></i></div>
+      <div><b>AHT +42 seg</b><span>Efecto detectado en 3.120 llamadas</span></div>
+    </div>
+    <div class="lbl" style="margin:24px 0 4px" data-seq="1"><i class="fa-solid fa-diagram-project"></i> Causas que lo explican</div>
+    <div class="cause" data-seq="1.6">
+      <div class="n">1</div>
+      <div><div class="top">Validación manual de identidad<b>46%</b></div><div class="bar-track"><div class="bar-fill" style="width:46%"></div></div></div>
+    </div>
+    <div class="cause" data-seq="2.3">
+      <div class="n">2</div>
+      <div><div class="top">Transferencias entre áreas<b>31%</b></div><div class="bar-track"><div class="bar-fill" style="width:31%;background:#3b8bf5"></div></div></div>
+    </div>
+    <div class="cause" data-seq="3">
+      <div class="n">3</div>
+      <div><div class="top">Búsqueda en base de conocimiento<b>23%</b></div><div class="bar-track"><div class="bar-fill" style="width:23%;background:#8ab4f8"></div></div></div>
+    </div>
+  </div>
+
+  <!-- Indicadores -->
+  <div class="card fl" style="left:900px;top:40px;width:470px">
+    <div class="t-title">Impacto en indicadores</div>
+    <div class="mk">
+      <div><small>AHT</small><b>6:12</b><em class="down"><i class="fa-solid fa-arrow-up"></i> 42 s</em></div>
+      <div><small>CSAT</small><b>78%</b><em class="down"><i class="fa-solid fa-arrow-down"></i> 5 pts</em></div>
+      <div><small>FCR</small><b>64%</b><em class="down"><i class="fa-solid fa-arrow-down"></i> 7 pts</em></div>
+    </div>
+  </div>
+
+  <!-- Causa principal -->
+  <div class="card fl" style="left:860px;top:800px;width:510px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:#f0ad0f"><i class="fa-solid fa-lightbulb"></i></div>
+    <div>
+      <div class="t-sub">Causa principal</div>
+      <div class="t-title" style="margin-top:4px">Validación manual</div>
+      <div class="t-sub" style="font-size:19px;margin-top:6px">Automatizarla reduce 38 s de AHT</div>
+    </div>
+  </div>
+
+  <!-- Correlación -->
+  <div class="card fl" style="left:30px;top:960px;width:560px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-link"></i></div>
+    <div>
+      <div class="t-title">Correlación automática</div>
+      <div class="t-sub">Conversaciones + datos operativos</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

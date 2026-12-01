@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>WFM_Flujo_Visibilidad</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<link rel="stylesheet" href="flujos.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-live-start="1500">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win" style="left:60px;top:210px;width:960px">
+    <div class="win-h" style="margin-bottom:22px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-gauge-high"></i></div><h3>Tablero de operaciones<small>Equipo WFM · hoy</small></h3></div>
+      <span class="live"><span class="live-dot"></span> EN VIVO</span>
+    </div>
+    <div class="tiles">
+      <div class="kt"><small>Nivel de servicio</small><b style="color:#1f7a45">84%</b></div>
+      <div class="kt"><small>Adherencia</small><b>92%</b></div>
+      <div class="kt"><small>Ocupación</small><b>81%</b></div>
+      <div class="kt"><small>Agentes conectados</small><b style="color:var(--blue)">146</b></div>
+    </div>
+    <div style="margin-top:26px" class="t-label">Nivel de servicio por intervalo</div>
+    <div style="display:flex;align-items:flex-end;gap:12px;height:170px;margin-top:14px">
+      <div style="flex:1;height:70%;border-radius:10px;background:#8ab4f8"></div>
+      <div style="flex:1;height:78%;border-radius:10px;background:#5b9bf3"></div>
+      <div style="flex:1;height:84%;border-radius:10px;background:#3b8bf5"></div>
+      <div style="flex:1;height:62%;border-radius:10px;background:#f0ad0f"></div>
+      <div style="flex:1;height:80%;border-radius:10px;background:#3b8bf5"></div>
+      <div style="flex:1;height:88%;border-radius:10px;background:#0263e2"></div>
+      <div style="flex:1;height:92%;border-radius:10px;background:#0263e2"></div>
+      <div style="flex:1;height:86%;border-radius:10px;background:#0263e2"></div>
+    </div>
+  </div>
+  <div class="card fl" style="left:890px;top:40px;width:480px;display:flex;align-items:center;gap:22px">
+    <div class="ico md"><i class="fa-solid fa-eye"></i></div>
+    <div><div class="t-title">Visibilidad continua</div></div>
+  </div>
+  <div class="card fl" style="left:780px;top:900px;width:590px;display:flex;gap:22px;align-items:center">
+    <div class="ico md" style="background:var(--green)"><i class="fa-solid fa-people-group"></i></div>
+    <div><div class="t-title">Operaciones + WFM</div><div class="t-sub">Mismos datos, mismas decisiones</div></div>
+  </div>
+</div>
+</body>
+<script src="anim.js"></script>
+</html>

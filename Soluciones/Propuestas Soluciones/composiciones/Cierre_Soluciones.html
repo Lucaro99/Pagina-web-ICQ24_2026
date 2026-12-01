@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Cierre Soluciones</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  /* Va sobre el fondo oscuro #0b1120 de la sección final */
+  .chip2 { display: flex; align-items: center; gap: 18px; padding: 16px 20px 16px 16px; font-weight: 700; font-size: 25px; letter-spacing: -0.01em; border-radius: 999px; white-space: nowrap; }
+  .chip2 .check { margin-left: auto; }
+  .op { display: grid; grid-template-columns: 52px 1fr auto; align-items: center; gap: 16px; padding: 14px 0; border-bottom: 2px solid #f1f5f9; font-size: 22px; font-weight: 700; color: var(--text); }
+  .op:last-child { border-bottom: 0; padding-bottom: 0; }
+  .op i.c { width: 52px; height: 52px; border-radius: 50%; background: var(--blue-light); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 22px; }
+  .op b { font-size: 22px; font-weight: 800; color: #1f7a45; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1110px">
+
+  <svg class="abs" style="left:0;top:0;z-index:1" width="1400" height="1110" fill="none" stroke="#3b8bf5" stroke-width="3">
+    <path d="M1205 285 V380" />
+    <path d="M1205 640 V700" />
+  </svg>
+
+  <img class="person" src="../fotos/recortes/cierre.png" style="left:278px;top:40px;width:820px;--fade-start:66%;--fade-end:93%" alt="" />
+
+  <!-- Nodo -->
+  <div class="node" style="left:1110px;top:95px;width:190px;height:190px;font-size:76px"><i class="fa-solid fa-calendar-check"></i></div>
+
+  <!-- Izquierda: capacidades -->
+  <div class="card chip2" style="left:20px;top:380px;width:465px"><div class="ico md"><i class="fa-solid fa-layer-group"></i></div>Omnicanalidad<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:505px;width:465px"><div class="ico md"><i class="fa-solid fa-gears"></i></div>Automatización<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:630px;width:465px"><div class="ico md"><i class="fa-solid fa-wand-magic-sparkles"></i></div>Inteligencia artificial<div class="check"><i class="fa-solid fa-check"></i></div></div>
+  <div class="card chip2" style="left:20px;top:755px;width:465px"><div class="ico md"><i class="fa-solid fa-chart-line"></i></div>Optimización<div class="check"><i class="fa-solid fa-check"></i></div></div>
+
+  <!-- Derecha: demo -->
+  <div class="card" style="left:960px;top:380px;width:420px;padding:28px 30px 30px;border-radius:32px">
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="ico md"><i class="fa-solid fa-headset"></i></div>
+      <div>
+        <div class="t-title" style="font-size:25px">Demo personalizada</div>
+        <div class="t-sub" style="font-size:18px">Con un especialista ICQ24</div>
+      </div>
+    </div>
+    <div style="margin-top:20px;display:flex;gap:10px"><span class="tag"><i class="fa-regular fa-calendar"></i> Agenda tu sesión</span></div>
+  </div>
+
+  <!-- Derecha abajo: oportunidades -->
+  <div class="card" style="left:960px;top:700px;width:420px;padding:26px 30px 26px;border-radius:32px">
+    <div class="t-title" style="font-size:24px;margin-bottom:6px">Oportunidades de mejora</div>
+    <div class="op"><i class="c fa-solid fa-user-clock"></i>Productividad<b>▲</b></div>
+    <div class="op"><i class="c fa-regular fa-face-smile"></i>Experiencia<b>▲</b></div>
+    <div class="op"><i class="c fa-solid fa-coins"></i>Costos<b style="color:#0263e2">▼</b></div>
+  </div>
+</div>
+</body>
+</html>

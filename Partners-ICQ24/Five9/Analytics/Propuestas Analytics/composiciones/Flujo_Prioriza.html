@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Flujo Prioriza</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="800" data-seq-step="450">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Plan de mejora -->
+  <div class="win" style="left:60px;top:250px;width:900px">
+    <div class="win-h" style="margin-bottom:12px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-list-check"></i></div><h3>Plan de mejora priorizado<small>Ordenado por impacto en CX y eficiencia</small></h3></div>
+    </div>
+    <div class="act" data-seq="0">
+      <div class="n">1</div>
+      <div><b>Automatizar validación de identidad</b><span class="s"><span class="tag green" style="font-size:16px;padding:5px 12px">Impacto alto</span> &nbsp;Esfuerzo bajo</span></div>
+      <div class="imp"><small>AHT</small>−38 s</div>
+    </div>
+    <div class="act" data-seq="1">
+      <div class="n">2</div>
+      <div><b>Actualizar artículo de reembolsos</b><span class="s"><span class="tag green" style="font-size:16px;padding:5px 12px">Impacto alto</span> &nbsp;Esfuerzo bajo</span></div>
+      <div class="imp"><small>FCR</small>+6 pts</div>
+    </div>
+    <div class="act" data-seq="2">
+      <div class="n" style="background:#3b8bf5">3</div>
+      <div><b>Coaching en manejo de objeciones</b><span class="s"><span class="tag" style="font-size:16px;padding:5px 12px">Impacto medio</span> &nbsp;Esfuerzo medio</span></div>
+      <div class="imp"><small>CSAT</small>+4 pts</div>
+    </div>
+    <div class="act" data-seq="3">
+      <div class="n" style="background:#8ab4f8">4</div>
+      <div><b>Ajustar pronóstico de fin de semana</b><span class="s"><span class="tag" style="font-size:16px;padding:5px 12px">Impacto medio</span> &nbsp;Esfuerzo bajo</span></div>
+      <div class="imp"><small>Espera</small>−15%</div>
+    </div>
+  </div>
+
+  <!-- Matriz -->
+  <div class="card fl" style="left:900px;top:20px;width:470px;padding:26px 30px">
+    <div class="t-title">Impacto vs. esfuerzo</div>
+    <div class="mtx">
+      <div class="q"></div><div></div><div></div><div></div>
+      <span class="ql" style="left:16px;top:12px">Victorias rápidas</span>
+      <span class="pt" data-seq="0.4" style="left:60px;top:58px">1</span>
+      <span class="pt" data-seq="1.4" style="left:150px;top:86px">2</span>
+      <span class="pt" data-seq="2.4" style="left:282px;top:96px;background:#3b8bf5">3</span>
+      <span class="pt" data-seq="3.4" style="left:110px;top:150px;background:#8ab4f8">4</span>
+    </div>
+    <div class="ax"><span>← Menor esfuerzo</span><span>Mayor esfuerzo →</span></div>
+  </div>
+
+  <!-- Resultado -->
+  <div class="card fl" style="left:880px;top:850px;width:490px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:var(--green)"><i class="fa-solid fa-chart-line"></i></div>
+    <div>
+      <div class="t-sub">Mejora proyectada</div>
+      <div class="t-title" style="margin-top:4px">CSAT +9 pts</div>
+      <div class="t-sub" style="font-size:19px;margin-top:6px">AHT −12% en 90 días</div>
+    </div>
+  </div>
+
+  <!-- Ciclo -->
+  <div class="card fl" style="left:30px;top:960px;width:560px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-arrows-rotate"></i></div>
+    <div>
+      <div class="t-title">Mejora continua</div>
+      <div class="t-sub">Medir, ajustar y volver a medir</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

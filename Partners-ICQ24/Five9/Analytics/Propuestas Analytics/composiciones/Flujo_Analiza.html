@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Flujo Analiza</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="1500" data-seq-step="300" data-live-start="3000">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Interacciones -->
+  <div class="win" style="left:60px;top:170px;width:870px">
+    <div class="win-h" style="margin-bottom:22px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-wave-square"></i></div><h3>Interacciones analizadas<small>Voz y canales digitales · hoy</small></h3></div>
+    </div>
+    <div class="callbox">
+      <div class="lbl"><span class="live-dot"></span> Llamada #4821 · transcribiendo</div>
+      <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="row ch"><span class="ci"><i class="fa-solid fa-phone"></i></span>Voz<div class="bar-track"><div class="bar-fill" style="width:92%"></div></div><b>12.480</b></div>
+    <div class="row ch"><span class="ci wa"><i class="fa-brands fa-whatsapp"></i></span>WhatsApp<div class="bar-track"><div class="bar-fill" style="width:58%;background:#3b8bf5"></div></div><b>6.210</b></div>
+    <div class="row ch"><span class="ci"><i class="fa-solid fa-comment-dots"></i></span>Chat web<div class="bar-track"><div class="bar-fill" style="width:40%;background:#5b9bf3"></div></div><b>3.940</b></div>
+    <div class="row ch"><span class="ci"><i class="fa-solid fa-envelope"></i></span>Email<div class="bar-track"><div class="bar-fill" style="width:22%;background:#8ab4f8"></div></div><b>1.870</b></div>
+  </div>
+
+  <!-- 100 % -->
+  <div class="card fl" style="left:930px;top:40px;width:440px;display:flex;align-items:center;gap:24px">
+    <svg width="150" height="150" viewBox="0 0 150 150" style="flex-shrink:0">
+      <circle cx="75" cy="75" r="60" stroke="#e8eef8" stroke-width="18" fill="none"/>
+      <circle cx="75" cy="75" r="60" stroke="#0263e2" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="377 377" transform="rotate(-90 75 75)"/>
+      <text x="75" y="86" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="32" fill="#0f172a">100%</text>
+    </svg>
+    <div class="t-title" style="line-height:1.2">De las<br/>interacciones</div>
+  </div>
+
+  <!-- Palabras clave -->
+  <div class="card fl" style="left:960px;top:310px;width:410px">
+    <div class="t-title">Temas detectados</div>
+    <div class="tags">
+      <span class="tag" data-seq="0">Cobro doble</span>
+      <span class="tag" data-seq="1">Reembolso</span>
+      <span class="tag yellow" data-seq="2">Demora en entrega</span>
+      <span class="tag" data-seq="3">Cambio de plan</span>
+      <span class="tag green" data-seq="4">Agradecimiento</span>
+    </div>
+  </div>
+
+  <!-- Transcripción -->
+  <div class="card fl" style="left:30px;top:930px;width:620px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-language"></i></div>
+    <div>
+      <div class="t-title">Transcripción + NLP</div>
+      <div class="t-sub">Español · Inglés · Portugués</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

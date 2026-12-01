@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>IA Ejecuta</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white", "bg-light");</script>
+<style>
+  .sys { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 20px; }
+  .sys div { display: flex; align-items: center; gap: 12px; padding: 13px 16px; border-radius: 18px; background: #f8fbff; border: 2px solid #e3ecfb; font-size: 21px; font-weight: 700; color: var(--text); }
+  .sys div > i { color: var(--blue); font-size: 21px; }
+</style>
+</head>
+<body data-seq-start="700" data-seq-step="460">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Flujo -->
+  <div class="win" style="left:60px;top:170px;width:960px">
+    <div class="win-h" style="margin-bottom:14px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-gears"></i></div><h3>Flujo automatizado<small>Solicitud: cambio de fecha de pago</small></h3></div>
+    </div>
+    <div class="steps">
+      <div class="step" data-seq="0"><div class="n"><i class="fa-solid fa-user-shield"></i></div><div><b>Valida la identidad</b><span>Datos del cliente · CRM</span></div><div class="check"><i class="fa-solid fa-check"></i></div></div>
+      <div class="step" data-seq="1"><div class="n"><i class="fa-solid fa-database"></i></div><div><b>Consulta el sistema</b><span>Facturación · ERP</span></div><div class="check"><i class="fa-solid fa-check"></i></div></div>
+      <div class="step" data-seq="2"><div class="n"><i class="fa-solid fa-pen-to-square"></i></div><div><b>Actualiza la fecha de pago</b><span>Regla de negocio aplicada</span></div><div class="check"><i class="fa-solid fa-check"></i></div></div>
+      <div class="step" data-seq="3"><div class="n" style="background:var(--blue);color:#fff;border-color:var(--blue)"><i class="fa-solid fa-paper-plane"></i></div><div><b>Confirma al cliente</b><span>Mensaje automático por WhatsApp</span></div><div class="check"><i class="fa-solid fa-check"></i></div></div>
+    </div>
+  </div>
+
+  <!-- Tiempo -->
+  <div class="card fl" style="left:960px;top:40px;width:400px">
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="ico md"><i class="fa-solid fa-stopwatch"></i></div>
+      <div class="t-title" style="line-height:1.2">Tiempo de<br/>resolución</div>
+    </div>
+    <div style="display:flex;align-items:baseline;gap:16px;margin-top:18px">
+      <div class="big" style="color:var(--blue)">45<small>seg</small></div>
+    </div>
+    <div style="margin-top:16px"><span class="pill green" style="font-size:19px;padding:8px 16px"><i class="fa-solid fa-check"></i> Sin transferencia</span></div>
+  </div>
+
+  <!-- Sistemas -->
+  <div class="card fl" style="left:900px;top:720px;width:470px">
+    <div class="t-title">Sistemas conectados</div>
+    <div class="sys">
+      <div><i class="fa-solid fa-address-card"></i>CRM</div>
+      <div><i class="fa-solid fa-building"></i>ERP</div>
+      <div><i class="fa-solid fa-credit-card"></i>Pagos</div>
+      <div><i class="fa-solid fa-ticket"></i>Tickets</div>
+    </div>
+  </div>
+
+  <!-- 24/7 -->
+  <div class="card fl" style="left:30px;top:930px;width:500px;display:flex;align-items:center;gap:22px;padding:26px 30px">
+    <div class="ico md"><i class="fa-solid fa-clock-rotate-left"></i></div>
+    <div>
+      <div class="t-title">Disponible 24/7</div>
+      <div class="t-sub">Sin tiempos de espera</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

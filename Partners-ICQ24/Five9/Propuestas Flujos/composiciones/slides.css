@@ -1,0 +1,48 @@
+/* Slides de Inteligencia & Optimización Operativa (1400x1100).
+   Se muestran a ~580 px: textos grandes y pocos elementos por imagen. */
+.win { position: absolute; z-index: 2; background: #fff; border: 2px solid rgba(2,99,226,.14); border-radius: 40px;
+  box-shadow: 0 0 0 1px rgba(255,255,255,.6) inset, 0 20px 70px rgba(2,99,226,.18), 0 2px 8px rgba(15,23,42,.04); padding: 40px 44px; }
+.win-h { display: flex; align-items: center; justify-content: space-between; margin-bottom: 30px; }
+.win-h .l { display: flex; align-items: center; gap: 20px; }
+.win-h h3 { font-size: 36px; font-weight: 800; letter-spacing: -.02em; color: var(--text); line-height: 1.15; }
+.win-h small { display: block; font-size: 22px; font-weight: 500; color: var(--muted); margin-top: 4px; letter-spacing: 0; }
+.win .ico { width: 80px; height: 80px; font-size: 34px; }
+
+.pill { display: inline-flex; align-items: center; gap: 10px; padding: 11px 22px; border-radius: 99px; font-size: 22px; font-weight: 700; background: var(--blue-light); color: var(--blue); border: 2px solid #cfe0fb; white-space: nowrap; }
+.pill.green { background: var(--green-bg); color: #1f7a45; border-color: #c4e6d2; }
+.pill.yellow { background: #fef6e4; color: #b27c06; border-color: #f7e2b0; }
+
+.fl { position: absolute; z-index: 4; padding: 30px 34px; border-radius: 34px; }
+.fl .t-title { font-size: 28px; }
+.fl .t-sub { font-size: 21px; }
+.big { font-size: 64px; font-weight: 800; letter-spacing: -.03em; line-height: 1; color: var(--text); }
+.big small { font-size: 26px; font-weight: 700; color: var(--soft); margin-left: 6px; letter-spacing: 0; }
+.lgd { display: flex; gap: 26px; font-size: 21px; font-weight: 600; color: var(--muted); }
+.lgd i { display: inline-block; width: 18px; height: 18px; border-radius: 6px; margin-right: 8px; vertical-align: -2px; }
+.axis { display: flex; justify-content: space-between; font-size: 19px; font-weight: 600; color: var(--soft); margin-top: 10px; }
+.row { display: grid; align-items: center; gap: 20px; font-size: 25px; font-weight: 600; color: var(--text); }
+.row .bar-track { height: 18px; }
+.row b { font-weight: 800; text-align: right; }
+.av { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 24px; font-weight: 800; color: #fff; flex-shrink: 0; position: relative; }
+.av .st { position: absolute; right: -2px; bottom: -2px; width: 22px; height: 22px; border-radius: 50%; border: 4px solid #fff; }
+
+/* ---- Sección IA & Automatización (fondo de sección #f8fafc) ---- */
+html.white.bg-light, html.white.bg-light body { background: #f8fafc; }
+.chat { display: flex; flex-direction: column; gap: 18px; }
+.msg { max-width: 580px; padding: 20px 26px; border-radius: 28px; font-size: 24px; font-weight: 500; line-height: 1.42; }
+.msg.in { background: #f1f5f9; color: var(--text); border-bottom-left-radius: 8px; align-self: flex-start; }
+.msg.out { background: var(--blue); color: #fff; border-bottom-right-radius: 8px; margin-left: auto; }
+.who { font-size: 17px; font-weight: 700; color: var(--soft); margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.slot { position: relative; display: flex; flex-direction: column; align-items: flex-end; }
+.typing { opacity: 0; position: absolute; right: 0; top: 0; display: inline-flex; gap: 9px; padding: 22px 26px; border-radius: 28px; border-bottom-right-radius: 8px; background: #e3ecfb; }
+.typing i { width: 13px; height: 13px; border-radius: 50%; background: var(--blue); }
+.step { position: relative; display: grid; grid-template-columns: 72px 1fr auto; align-items: center; gap: 22px; padding: 18px 0; }
+.step .n { width: 72px; height: 72px; border-radius: 50%; background: var(--blue-light); color: var(--blue); border: 2px solid #cfe0fb; display: flex; align-items: center; justify-content: center; font-size: 28px; position: relative; z-index: 1; }
+.step b { display: block; font-size: 26px; font-weight: 700; color: var(--text); }
+.step span { display: block; font-size: 20px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+.step .check { width: 46px; height: 46px; font-size: 21px; }
+.steps { position: relative; }
+.steps::before { content: ""; position: absolute; left: 35px; top: 60px; bottom: 60px; width: 3px; background: repeating-linear-gradient(180deg, #8ab4f8 0 10px, transparent 10px 18px); }
+.btn-ui { display: inline-flex; align-items: center; gap: 10px; padding: 13px 24px; border-radius: 99px; font-size: 21px; font-weight: 700; }
+.btn-ui.pri { background: var(--blue); color: #fff; }
+.btn-ui.sec { background: #fff; color: var(--blue); border: 2px solid #cfe0fb; }

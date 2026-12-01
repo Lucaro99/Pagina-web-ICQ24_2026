@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Slide Workforce</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .gantt { display: grid; grid-template-columns: 56px 1fr; row-gap: 14px; align-items: center; margin-top: 22px; font-size: 21px; font-weight: 700; color: var(--muted); }
+  .gantt .tr { position: relative; height: 24px; border-radius: 99px; background: #eef2f7; }
+  .gantt .tr span { position: absolute; top: 0; height: 100%; border-radius: 99px; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Pronóstico -->
+  <div class="win" style="left:60px;top:170px;width:1000px;height:640px">
+    <div class="win-h">
+      <div class="l"><div class="ico"><i class="fa-solid fa-calendar-check"></i></div><h3>Pronóstico de demanda<small>Forecasting por intervalo</small></h3></div>
+      <span class="pill">Hoy</span>
+    </div>
+    <div class="lgd" style="margin-bottom:14px"><span><i style="background:#0263e2"></i>Real</span><span><i style="background:#8ab4f8"></i>Pronóstico</span><span><i style="background:#e3ecfb"></i>Agentes requeridos</span></div>
+    <svg width="912" height="300" viewBox="0 0 912 300">
+      <defs><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0263e2" stop-opacity=".18"/><stop offset="1" stop-color="#0263e2" stop-opacity="0"/></linearGradient></defs>
+      <g stroke="#eef2f7" stroke-width="2"><line x1="0" y1="40" x2="912" y2="40"/><line x1="0" y1="140" x2="912" y2="140"/><line x1="0" y1="240" x2="912" y2="240"/></g>
+      <g fill="#e3ecfb">
+        <rect x="14" y="200" width="70" height="100" rx="12"/><rect x="128" y="150" width="70" height="150" rx="12"/><rect x="242" y="96" width="70" height="204" rx="12"/><rect x="356" y="80" width="70" height="220" rx="12"/>
+        <rect x="470" y="118" width="70" height="182" rx="12"/><rect x="584" y="100" width="70" height="200" rx="12"/><rect x="698" y="130" width="70" height="170" rx="12"/><rect x="812" y="180" width="70" height="120" rx="12"/>
+      </g>
+      <path d="M49 220 C110 196 160 140 277 100 S380 70 391 74 S470 120 505 122 S600 90 619 92 S720 120 733 128 S820 170 847 182" stroke="#8ab4f8" stroke-width="5" stroke-dasharray="12 10" fill="none" stroke-linecap="round"/>
+      <path d="M49 228 C110 204 160 146 277 106 S380 78 391 82 S470 126 505 128 S600 100 619 104 V300 H49Z" fill="url(#gr)"/>
+      <path d="M49 228 C110 204 160 146 277 106 S380 78 391 82 S470 126 505 128 S600 100 619 104" stroke="#0263e2" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="619" cy="104" r="11" fill="#fff" stroke="#0263e2" stroke-width="6"/>
+    </svg>
+    <div class="axis"><span>8:00</span><span>10:00</span><span>12:00</span><span>14:00</span><span>16:00</span><span>18:00</span></div>
+  </div>
+
+  <!-- Dimensionamiento -->
+  <div class="card fl" style="left:880px;top:50px;width:470px">
+    <div style="display:flex;align-items:center;gap:22px">
+      <div class="ico md"><i class="fa-solid fa-user-plus"></i></div>
+      <div>
+        <div class="t-title">Dimensionamiento</div>
+        <div class="t-sub">Turno de las 14:00</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:baseline;gap:14px;margin-top:20px">
+      <div class="big" style="color:var(--blue)">+3</div>
+      <div style="font-size:24px;font-weight:700;color:var(--text)">agentes<br/><span style="font-weight:500;color:var(--muted)">recomendados</span></div>
+    </div>
+  </div>
+
+  <!-- Programación -->
+  <div class="card fl" style="left:800px;top:690px;width:560px">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <div class="t-title">Programación semanal</div>
+      <i class="fa-regular fa-clock" style="font-size:28px;color:var(--blue)"></i>
+    </div>
+    <div class="gantt">
+      <span>Lun</span><div class="tr"><span style="left:4%;width:46%;background:#0263e2"></span><span style="left:54%;width:38%;background:#8ab4f8"></span></div>
+      <span>Mar</span><div class="tr"><span style="left:10%;width:52%;background:#0263e2"></span><span style="left:66%;width:28%;background:#8ab4f8"></span></div>
+      <span>Mié</span><div class="tr"><span style="left:4%;width:40%;background:#0263e2"></span><span style="left:48%;width:46%;background:#8ab4f8"></span></div>
+      <span>Jue</span><div class="tr"><span style="left:14%;width:50%;background:#0263e2"></span><span style="left:68%;width:26%;background:#22a35a"></span></div>
+      <span>Vie</span><div class="tr"><span style="left:4%;width:56%;background:#0263e2"></span><span style="left:64%;width:30%;background:#8ab4f8"></span></div>
+    </div>
+  </div>
+
+  <!-- Cobertura -->
+  <div class="card fl" style="left:30px;top:880px;width:470px;display:flex;align-items:center;gap:22px;padding:26px 30px">
+    <div class="check" style="width:66px;height:66px;font-size:30px"><i class="fa-solid fa-check"></i></div>
+    <div>
+      <div class="t-title">Cobertura 98%</div>
+      <div class="t-sub">Ajustada a la demanda</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

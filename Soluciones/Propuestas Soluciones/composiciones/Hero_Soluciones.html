@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Hero Soluciones</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .chs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 22px; }
+  .chs div { display: flex; flex-direction: column; align-items: center; gap: 10px; font-size: 17px; font-weight: 700; color: var(--muted); }
+  .chs i { width: 74px; height: 74px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; background: var(--blue-light); color: var(--blue); border: 2px solid rgba(2,99,226,.12); }
+  .chs i.on { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .jr { display: flex; align-items: center; gap: 10px; margin-top: 18px; }
+  .jr .dot { width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 19px; background: var(--blue-light); color: var(--blue); flex-shrink: 0; }
+  .jr .ln { flex: 1; height: 3px; border-radius: 3px; background: repeating-linear-gradient(90deg, #8ab4f8 0 8px, transparent 8px 14px); }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1920px;height:1070px">
+
+  <svg class="abs" style="left:0;top:0;z-index:1" width="1920" height="1070" fill="none" stroke="#0263e2" stroke-width="3">
+    <path d="M1725 228 V300" />
+    <path d="M330 362 V400" />
+  </svg>
+
+  <img class="person edges" src="../fotos/recortes/hero.png" style="left:370px;top:30px;width:1180px;--fade-start:72%;--fade-end:97%;--edge-l:9%;--edge-r:7%" alt="" />
+
+  <!-- Nodo -->
+  <div class="node" style="left:1630px;top:38px;width:190px;height:190px;font-size:78px"><i class="fa-solid fa-headset"></i></div>
+
+  <!-- Canales conectados -->
+  <div class="card" style="left:60px;top:80px;width:540px;padding:28px 30px 28px">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <div>
+        <div class="t-title" style="font-size:27px">Canales conectados</div>
+        <div class="t-sub" style="font-size:18px">Una sola operación</div>
+      </div>
+      <span class="tag green"><i class="fa-solid fa-circle" style="font-size:9px"></i> En línea</span>
+    </div>
+    <div class="chs">
+      <div><i class="fa-solid fa-phone on"></i>Voz</div>
+      <div><i class="fa-solid fa-comment-dots"></i>Chat</div>
+      <div><i class="fa-brands fa-whatsapp" style="background:#e8f5ee;color:#1f9a52;border-color:#c4e6d2"></i>WhatsApp</div>
+      <div><i class="fa-solid fa-envelope"></i>Email</div>
+    </div>
+  </div>
+
+  <!-- Contexto unificado -->
+  <div class="card" style="left:110px;top:400px;width:470px;padding:26px 30px 28px">
+    <div style="display:flex;align-items:center;gap:16px">
+      <div class="ico md"><i class="fa-solid fa-user-check"></i></div>
+      <div>
+        <div class="t-title" style="font-size:24px">Contexto unificado</div>
+        <div class="t-sub" style="font-size:17px">Historial en todos los canales</div>
+      </div>
+    </div>
+    <div class="jr">
+      <div class="dot"><i class="fa-brands fa-whatsapp"></i></div><div class="ln"></div>
+      <div class="dot"><i class="fa-solid fa-comment-dots"></i></div><div class="ln"></div>
+      <div class="dot" style="background:var(--blue);color:#fff"><i class="fa-solid fa-phone"></i></div>
+    </div>
+  </div>
+
+  <!-- IA -->
+  <div class="card" style="left:1440px;top:300px;width:450px;padding:26px 28px 26px">
+    <div style="display:flex;align-items:center;gap:16px;margin-bottom:16px">
+      <div class="ico md"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+      <div class="t-title" style="font-size:23px;line-height:1.2">Respuesta sugerida<br/>por IA</div>
+    </div>
+    <div class="skeleton" style="width:92%"></div>
+    <div class="skeleton" style="width:66%;margin-top:10px"></div>
+    <div style="display:flex;gap:10px;margin-top:18px"><span class="tag green"><i class="fa-solid fa-check"></i> Resuelto</span><span class="tag"><i class="fa-solid fa-bolt"></i> Automatizado</span></div>
+  </div>
+
+  <!-- Supervisión -->
+  <div class="card" style="left:1400px;top:590px;width:470px;padding:26px 30px 28px">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <div class="t-title" style="font-size:23px">Nivel de servicio</div>
+      <span class="tag green"><i class="fa-solid fa-arrow-trend-up"></i> En meta</span>
+    </div>
+    <div style="display:flex;align-items:baseline;gap:12px;margin:12px 0 14px">
+      <div class="t-kpi" style="font-size:52px">92%</div>
+      <span class="t-sub" style="font-size:17px">Tiempo real</span>
+    </div>
+    <div class="bar-track"><div class="bar-fill" style="width:92%"></div></div>
+  </div>
+</div>
+</body>
+</html>

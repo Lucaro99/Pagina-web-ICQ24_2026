@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>IA Comprende</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .ctx { display: flex; align-items: center; gap: 16px; padding: 13px 0; border-bottom: 2px solid #f1f5f9; font-size: 22px; font-weight: 600; color: var(--text); }
+  .ctx:last-child { border-bottom: 0; padding-bottom: 0; }
+  .ctx > i { width: 46px; height: 46px; border-radius: 50%; background: var(--blue-light); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 20px; flex-shrink: 0; }
+  .chs { display: flex; gap: 10px; margin-left: auto; }
+  .chs i { width: 50px; height: 50px; border-radius: 50%; background: var(--blue-light); color: var(--blue); display: flex; align-items: center; justify-content: center; font-size: 22px; }
+</style>
+</head>
+<body data-seq-start="650" data-seq-step="430">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Conversación -->
+  <div class="win" style="left:50px;top:150px;width:900px">
+    <div class="win-h">
+      <div class="l"><div class="ico"><i class="fa-solid fa-robot"></i></div><h3>Agente virtual<small><i class="fa-solid fa-circle" style="font-size:12px;color:#22a35a;margin-right:8px;vertical-align:2px"></i>En línea · WhatsApp</small></h3></div>
+    </div>
+    <div class="chat">
+      <div class="msg in" data-seq="0" data-from="left">Hola, necesito cambiar la fecha de pago de mi factura.</div>
+      <div class="slot">
+        <div class="typing" data-seq="1" data-hide="2"><i></i><i></i><i></i></div>
+        <div data-seq="2" data-from="right" style="display:flex;flex-direction:column;align-items:flex-end">
+          <div class="who"><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--blue)"></i> Agente virtual · IA</div>
+          <div class="msg out">¡Claro, Ana! Veo tu factura de noviembre. ¿Qué día prefieres?</div>
+        </div>
+      </div>
+      <div class="msg in" data-seq="3.2" data-from="left">El 15 de cada mes, por favor.</div>
+      <div class="slot">
+        <div class="typing" data-seq="4.2" data-hide="5.2"><i></i><i></i><i></i></div>
+        <div data-seq="5.2" data-from="right" style="display:flex;flex-direction:column;align-items:flex-end">
+          <div class="msg out">Listo. Tu fecha de pago quedó para el 15 de cada mes.</div>
+          <div style="margin-top:14px"><span class="pill green" data-pop><i class="fa-solid fa-check"></i> Solicitud resuelta</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Intención -->
+  <div class="card fl" style="left:890px;top:40px;width:480px">
+    <div style="display:flex;align-items:center;gap:20px">
+      <div class="ico md"><i class="fa-solid fa-bullseye"></i></div>
+      <div>
+        <div class="t-sub">Intención detectada</div>
+        <div class="t-title" style="font-size:26px">Cambio de fecha de pago</div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:1fr 70px;gap:16px;align-items:center;margin-top:22px">
+      <div class="bar-track"><div class="bar-fill" style="width:96%"></div></div>
+      <b style="font-size:24px;font-weight:800;text-align:right">96%</b>
+    </div>
+  </div>
+
+  <!-- Contexto -->
+  <div class="card fl" style="left:985px;top:600px;width:390px">
+    <div class="t-title" style="margin-bottom:6px">Contexto</div>
+    <div class="ctx"><i class="fa-solid fa-user-check"></i>Cliente identificado</div>
+    <div class="ctx"><i class="fa-solid fa-file-invoice"></i>Factura de noviembre</div>
+    <div class="ctx"><i class="fa-regular fa-face-smile" style="background:var(--green-bg);color:#1f9a52"></i>Tono positivo</div>
+  </div>
+
+  <!-- Conversación natural -->
+  <div class="card fl" style="left:30px;top:950px;width:700px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-comments"></i></div>
+    <div>
+      <div class="t-title">Conversación natural</div>
+      <div class="t-sub">Voz y canales digitales</div>
+    </div>
+    <div class="chs"><i class="fa-solid fa-phone"></i><i class="fa-brands fa-whatsapp" style="background:#e8f5ee;color:#1f9a52"></i><i class="fa-solid fa-comment-dots"></i></div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

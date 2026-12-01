@@ -6,7 +6,7 @@
     <title>Five9 Agentic Quality Management (AQM) | ICQ24</title>
     <meta
       name="description"
-      content="Five9 AQM utiliza IA para analizar automáticamente el 100% de las conversaciones, detecta oportunidades de mejora y fortalece calidad, cumplimiento y desempeño sin aumentar el esfuerzo operativo."
+      content="Five9 AQM evalúa con IA el 100 % de las conversaciones, detecta oportunidades de mejora y fortalece calidad y cumplimiento sin más esfuerzo operativo."
     />
     <meta
       name="keywords"
@@ -17,7 +17,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
 
@@ -484,6 +484,32 @@
           gap: 1.5rem !important;
         }
       }
+      /* Quick Value: siempre en una sola línea. En escritorio el script ajusta la letra
+         (13 a 11 px); si aun así no cabe, la franja pasa a carrusel automático. */
+      .qv-desktop-view {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view > span {
+        flex-shrink: 0;
+      }
+      .qv-slide > * {
+        white-space: nowrap;
+        font-size: clamp(10px, 3.1vw, 14px) !important;
+      }
+      .qv-slide {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #quick-value.qv-carousel-on .qv-desktop-view {
+        display: none !important;
+      }
+      #quick-value.qv-carousel-on .qv-mobile-view {
+        display: flex !important;
+      }
     </style>
   </head>
 
@@ -550,10 +576,11 @@
                 <img
                   src="https://www.icq24.com/web/image/37726-cf155d99/hero_AQM.webp"
                   alt="Five9 Agentic Quality Management (AQM)"
-                  width="1200"
-                  height="675"
-                  loading="eager"
+                  width="2250"
+                  height="1480"
                   class="w-full h-auto object-contain lg:scale-110 transform origin-center transition-transform duration-500 hover:scale-115 mx-auto filter drop-shadow-xl"
+                  loading="eager"
+                  fetchpriority="high"
                 />
               </div>
             </div>
@@ -682,8 +709,11 @@
             <h2
               class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight"
             >
-              El verdadero problema no es evaluar calidad. Es no tener
-              visibilidad de lo que realmente ocurre en tu operación
+              El verdadero problema no es evaluar calidad.
+              <span class="text-icqBlue"
+                >Es no tener visibilidad de lo que realmente ocurre en tu
+                operación</span
+              >
             </h2>
             <p class="text-slate-600 text-base sm:text-lg font-medium">
               La mayoría de los líderes de calidad y operaciones enfrentan el
@@ -965,7 +995,10 @@
             <h2
               class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight mb-2"
             >
-              ¿Qué es Five9 Agentic Quality Management?
+              ¿Qué es
+              <span class="text-icqBlue"
+                >Five9 Agentic Quality Management?</span
+              >
             </h2>
             <div class="space-y-4 pt-2">
               <p
@@ -1013,8 +1046,11 @@
                 <img
                   src="https://www.icq24.com/web/image/37722-56ef734f/Middle_AQM.webp"
                   alt="Five9 Agentic Quality Management en acción"
+                  width="1937"
+                  height="1523"
                   class="w-full h-auto max-w-xl lg:max-w-none transform transition-transform duration-500 hover:scale-105 filter drop-shadow-xl"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -1136,209 +1172,273 @@
         </div>
       </section>
 
-      <!-- CÓMO FUNCIONA FIVE9 AQM SECTION -->
+      <!-- CÓMO FUNCIONA (FLUJO) SECTION -->
       <section
-        class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200 overflow-hidden"
+        class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200"
       >
+        <style>
+          @keyframes flujoFadeUp {
+            from {
+              opacity: 0;
+              transform: translateY(14px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+          .flujo-stage-item {
+            display: none;
+            width: 100%;
+          }
+          .flujo-stage-item.is-active {
+            display: block;
+            animation: flujoFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+          }
+          .flujo-stage-item img {
+            max-width: 520px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+          }
+          .flujo-step {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 12px 16px;
+            transition: all 0.25s ease;
+          }
+          .flujo-step:hover {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.25);
+          }
+          .flujo-step.is-active {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.35);
+            box-shadow: 0 4px 20px rgba(2, 99, 226, 0.1);
+          }
+          .flujo-step:focus-visible {
+            outline: 2px solid #0263e2;
+            outline-offset: 2px;
+          }
+          .flujo-step-num {
+            background: #dbeafe;
+            color: #0263e2;
+            transition: all 0.25s ease;
+          }
+          .flujo-step.is-active .flujo-step-num {
+            background: #0263e2;
+            color: #ffffff;
+          }
+          .flujo-step-desc {
+            display: none;
+          }
+          .flujo-step.is-active .flujo-step-desc {
+            display: block;
+          }
+        </style>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            class="flex flex-col md:flex-row md:items-end md:justify-between gap-6"
-          >
-            <div class="max-w-3xl space-y-4 text-left">
-              <span class="eyebrow">FLUJO OPERATIVO</span>
-              <h2
-                class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
-              >
-                Cómo funciona Five9 AQM
-              </h2>
-              <h3 class="text-xl font-bold text-icqBlue">
-                De revisar conversaciones a descubrir automáticamente qué
-                necesita atención
-              </h3>
-            </div>
-
-            <!-- Botones de Navegación del Carrusel -->
-            <div class="flex items-center gap-3 self-center md:self-end pb-2">
-              <button
-                id="flujo-prev"
-                aria-label="Anterior"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-left text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-              <button
-                id="flujo-next"
-                aria-label="Siguiente"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-right text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-            </div>
+          <div class="max-w-3xl mx-auto text-center space-y-3">
+            <span class="eyebrow">FLUJO OPERATIVO</span>
+            <h2
+              class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight"
+            >
+              Cómo funciona <span class="text-icqBlue">Five9 AQM</span>
+            </h2>
+            <h3 class="text-base sm:text-lg font-bold text-icqBlue">
+              De revisar conversaciones a descubrir automáticamente qué necesita atención
+            </h3>
           </div>
 
-          <!-- Pasos de Funcionamiento (Carrusel Horizontal) -->
+          <!-- Diagramación Showcase: Visual izquierda + Selector vertical derecha -->
           <div
-            id="flujo-carousel"
-            class="mt-10 flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth py-4 px-1 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+            class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+            data-flujo-showcase
           >
-            <!-- Paso 1 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+            <!-- Visual izquierda -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="flujo-stage-item is-active" id="flujo-aqm-0" data-flujo-panel="0">
+                <img
+                  src="https://www.icq24.com/web/image/39172-c6dab495/AQM_Flujo_Analiza.gif"
+                  alt="Evaluación automática del 100 % de las interacciones de voz y canales digitales"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aqm-1" data-flujo-panel="1">
+                <img
+                  src="https://www.icq24.com/web/image/39173-46524cd9/AQM_Flujo_Detecta.gif"
+                  alt="Hallazgos detectados automáticamente: riesgos, fricción, conducta y oportunidades"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aqm-2" data-flujo-panel="2">
+                <img
+                  src="https://www.icq24.com/web/image/39174-d0b2a991/AQM_Flujo_Prioriza.gif"
+                  alt="Cola de revisión priorizada por impacto para supervisores"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aqm-3" data-flujo-panel="3">
+                <img
+                  src="https://www.icq24.com/web/image/39175-8cd34d55/AQM_Flujo_Orienta.gif"
+                  alt="Plan de coaching basado en evidencia de las interacciones del agente"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-aqm-4" data-flujo-panel="4">
+                <img
+                  src="https://www.icq24.com/web/image/39171-5fe74309/AQM_Flujo_Mejora.gif"
+                  alt="Evolución del puntaje de calidad gracias a la mejora continua"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <!-- Selector vertical derecha -->
+            <div class="lg:col-span-5 flex flex-col gap-2.5">
+              <!-- Paso 1 -->
+              <button
+                type="button"
+                class="flujo-step is-active w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="0"
+                aria-controls="flujo-aqm-0"
+                aria-pressed="true"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >1</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Analiza
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Comprende conversaciones de voz y canales digitales,
-                  identificando contexto, comportamiento, cumplimiento y señales
-                  relevantes.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analiza</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Comprende conversaciones de voz y canales digitales, identificando contexto, comportamiento, cumplimiento y señales relevantes.</span>
+                </span>
+              </button>
 
-            <!-- Paso 2 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 2 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="1"
+                aria-controls="flujo-aqm-1"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >2</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Detecta
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Encuentra automáticamente comportamientos, riesgos, fricciones
-                  y oportunidades que podrían pasar desapercibidos en una
-                  revisión manual.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Detecta</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Encuentra automáticamente comportamientos, riesgos, fricciones y oportunidades que podrían pasar desapercibidos en una revisión manual.</span>
+                </span>
+              </button>
 
-            <!-- Paso 3 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 3 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="2"
+                aria-controls="flujo-aqm-2"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >3</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Prioriza
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Ayuda a supervisores y líderes a enfocar su atención en las
-                  interacciones que tienen mayor impacto.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Prioriza</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Ayuda a supervisores y líderes a enfocar su atención en las interacciones que tienen mayor impacto.</span>
+                </span>
+              </button>
 
-            <!-- Paso 4 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 4 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="3"
+                aria-controls="flujo-aqm-3"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >4</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Orienta
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Convierte los hallazgos en recomendaciones y oportunidades de
-                  coaching basadas en evidencia.
-                </p>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Orienta</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Convierte los hallazgos en recomendaciones y oportunidades de coaching basadas en evidencia.</span>
+                </span>
+              </button>
 
-            <!-- Paso 5 -->
-            <div
-              class="snap-start flex-shrink-0 w-[290px] sm:w-[330px] lg:w-[360px] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 5 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="4"
+                aria-controls="flujo-aqm-4"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >5</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Mejora
-                </h4>
-                <p class="text-sm text-slate-600 leading-relaxed">
-                  Utiliza los insights obtenidos para optimizar desempeño,
-                  calidad, routing y experiencia de forma continua.
-                </p>
-              </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Mejora</span>
+                  <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Utiliza los insights obtenidos para optimizar desempeño, calidad, routing y experiencia de forma continua.</span>
+                </span>
+              </button>
             </div>
           </div>
 
           <!-- Outcome Box -->
-          <div class="mt-8 p-6 text-center max-w-3xl mx-auto">
-            <p
-              class="font-bold text-slate-900 text-lg sm:text-xl lg:text-2xl leading-snug"
-            >
+          <div class="mt-8 p-4 text-center max-w-3xl mx-auto">
+            <p class="font-bold text-slate-900 text-sm sm:text-base">
               El resultado es una operación que aprende y mejora constantemente.
             </p>
           </div>
         </div>
       </section>
-
-      <!-- SCRIPT FOR FLUJO CAROUSEL -->
+      <!-- SCRIPT FOR FLUJO SHOWCASE -->
       <script>
         document.addEventListener("DOMContentLoaded", function () {
-          const container = document.getElementById("flujo-carousel");
-          const prevBtn = document.getElementById("flujo-prev");
-          const nextBtn = document.getElementById("flujo-next");
-
-          if (!container || !prevBtn || !nextBtn) return;
-
-          function getScrollAmount() {
-            const card = container.querySelector(".snap-start");
-            return card ? card.offsetWidth + 24 : 350;
-          }
-
-          prevBtn.addEventListener("click", function () {
-            const maxScrollLeft = container.scrollWidth - container.clientWidth;
-            if (container.scrollLeft <= 15) {
-              container.scrollTo({
-                left: maxScrollLeft,
-                behavior: "smooth",
+          document
+            .querySelectorAll("[data-flujo-showcase]")
+            .forEach(function (showcase) {
+              const steps = showcase.querySelectorAll("[data-flujo-step]");
+              const panels = showcase.querySelectorAll("[data-flujo-panel]");
+              steps.forEach(function (step) {
+                step.addEventListener("click", function () {
+                  const target = step.dataset.flujoStep;
+                  steps.forEach(function (s) {
+                    const on = s.dataset.flujoStep === target;
+                    s.classList.toggle("is-active", on);
+                    s.setAttribute("aria-pressed", on ? "true" : "false");
+                  });
+                  panels.forEach(function (p) {
+                    p.classList.toggle("is-active", p.dataset.flujoPanel === target);
+                  });
+                });
               });
-            } else {
-              container.scrollBy({
-                left: -getScrollAmount(),
-                behavior: "smooth",
-              });
-            }
-          });
-
-          nextBtn.addEventListener("click", function () {
-            const maxScrollLeft = container.scrollWidth - container.clientWidth;
-            if (container.scrollLeft >= maxScrollLeft - 15) {
-              container.scrollTo({
-                left: 0,
-                behavior: "smooth",
-              });
-            } else {
-              container.scrollBy({
-                left: getScrollAmount(),
-                behavior: "smooth",
-              });
-            }
-          });
+            });
         });
       </script>
 
@@ -1352,11 +1452,12 @@
             class="flex flex-col md:flex-row md:items-end justify-between gap-6"
           >
             <div class="max-w-3xl space-y-4 text-left">
-              <span class="eyebrow text-blue-400"> CAPACIDADES CLAVE </span>
+              <span class="eyebrow text-icqBlue"> CAPACIDADES CLAVE </span>
               <h2
                 class="text-3xl sm:text-4xl font-black text-white leading-tight"
               >
-                Capacidades que transforman la calidad en inteligencia operativa
+                Capacidades que transforman la calidad
+                <span class="text-icqBlue">en inteligencia operativa</span>
               </h2>
             </div>
 
@@ -1395,7 +1496,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-list-check" aria-hidden="true"></i>
               </div>
@@ -1413,7 +1514,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-brain" aria-hidden="true"></i>
               </div>
@@ -1431,7 +1532,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-headset" aria-hidden="true"></i>
               </div>
@@ -1449,7 +1550,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-user-gear" aria-hidden="true"></i>
               </div>
@@ -1467,7 +1568,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-book-open-reader" aria-hidden="true"></i>
               </div>
@@ -1485,7 +1586,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-bell" aria-hidden="true"></i>
               </div>
@@ -1503,7 +1604,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-8 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover space-y-4 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-12 h-12 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-xl font-bold"
+                class="w-12 h-12 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-xl font-bold"
               >
                 <i class="fa-solid fa-route" aria-hidden="true"></i>
               </div>
@@ -1585,7 +1686,7 @@
             <h2
               class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
             >
-              De la evaluación a la acción
+              De la evaluación <span class="text-icqBlue">a la acción</span>
             </h2>
             <h3 class="text-xl sm:text-2xl font-bold text-icqBlue">
               AQM convierte la calidad en un ciclo continuo de mejora
@@ -1831,7 +1932,8 @@
             <h2
               class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
             >
-              Lo que Five9 AQM ayuda a eliminar
+              Lo que Five9 AQM
+              <span class="text-icqBlue">ayuda a eliminar</span>
             </h2>
           </div>
 
@@ -1979,7 +2081,8 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> IMPACTO MULTINIVEL </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Impacto en clientes, agentes y operación
+              Impacto en
+              <span class="text-icqBlue">clientes, agentes y operación</span>
             </h2>
           </div>
 
@@ -2027,7 +2130,9 @@
                           class="fa-solid fa-check text-icqGreen mt-1"
                           aria-hidden="true"
                         ></i>
-                        <span>Mayor cumplimiento de estándares de servicio</span>
+                        <span
+                          >Mayor cumplimiento de estándares de servicio</span
+                        >
                       </li>
                       <li class="flex items-start gap-2">
                         <i
@@ -2116,7 +2221,9 @@
                           class="fa-solid fa-check text-icqGreen mt-1"
                           aria-hidden="true"
                         ></i>
-                        <span>Menos tiempo dedicado a evaluaciones manuales</span>
+                        <span
+                          >Menos tiempo dedicado a evaluaciones manuales</span
+                        >
                       </li>
                       <li class="flex items-start gap-2">
                         <i
@@ -2130,7 +2237,10 @@
                           class="fa-solid fa-check text-icqGreen mt-1"
                           aria-hidden="true"
                         ></i>
-                        <span>Mejor capacidad para tomar decisiones operativas</span>
+                        <span
+                          >Mejor capacidad para tomar decisiones
+                          operativas</span
+                        >
                       </li>
                     </ul>
                   </div>
@@ -2195,7 +2305,8 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> KPIS Y RESULTADOS </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Resultados medibles cuando la calidad evoluciona con IA
+              Resultados medibles cuando la calidad
+              <span class="text-icqBlue">evoluciona con IA</span>
             </h2>
           </div>
 
@@ -2429,8 +2540,7 @@
             >
               <span class="eyebrow"> RESUELVE TUS DUDAS </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Preguntas Frecuentes sobre Five9 Agentic Quality Management
-                (AQM)
+                Preguntas frecuentes sobre <span class="text-icqBlue">Agentic Quality Management</span>
               </h2>
               <div class="pt-2">
                 <span
@@ -2676,23 +2786,23 @@
             <img
               src="https://www.icq24.com/web/image/37724-36942e45/Footer_AQM.webp"
               alt="Five9 Agentic Quality Management con ICQ24"
-              width="800"
-              height="600"
-              loading="lazy"
+              width="2136"
+              height="1506"
               class="w-full flex justify-center items-center filter drop-shadow-xl"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
           <!-- Columna de Texto -->
           <div class="space-y-6 text-left">
-            <span class="eyebrow text-blue-400">
-              PARTNER ENTERPRISE FIVE9
-            </span>
+            <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
 
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              Convierte la calidad de tu operación en una ventaja competitiva
+              Convierte la calidad de tu operación
+              <span class="text-icqBlue">en una ventaja competitiva</span>
             </h2>
 
             <div
@@ -2896,98 +3006,6 @@
           update();
         }
 
-        // -------------------------------------------------------------
-        // Carrusel Automático de Beneficios Rápidos (Quick Value)
-        // -------------------------------------------------------------
-        function initQuickValueCarousel() {
-          const qvTrack = document.getElementById("qvTrack");
-          const qvSlides = document.querySelectorAll(".qv-slide");
-          const qvSection = document.getElementById("quick-value");
-          const qvWindow = document.getElementById("qvCarouselWindow");
-
-          if (!qvTrack || qvSlides.length === 0) return;
-
-          let qvCurrentIndex = 0;
-          const qvTotal = qvSlides.length;
-          const qvIntervalMs = 4000; // 4 segundos: tiempo cómodo y suficiente para leer cada frase corta
-          let qvTimer = null;
-
-          function updateQv() {
-            if (window.innerWidth < 768) {
-              qvTrack.style.transform = `translateX(-${qvCurrentIndex * 100}%)`;
-            } else {
-              qvTrack.style.transform = "none";
-            }
-          }
-
-          function qvNext() {
-            qvCurrentIndex = (qvCurrentIndex + 1) % qvTotal;
-            updateQv();
-          }
-
-          function qvPrev() {
-            qvCurrentIndex = (qvCurrentIndex - 1 + qvTotal) % qvTotal;
-            updateQv();
-          }
-
-          function startQv() {
-            stopQv();
-            if (window.innerWidth < 768) {
-              qvTimer = setInterval(qvNext, qvIntervalMs);
-            }
-          }
-
-          function stopQv() {
-            if (qvTimer) {
-              clearInterval(qvTimer);
-              qvTimer = null;
-            }
-          }
-
-          if (qvSection) {
-            qvSection.addEventListener("mouseenter", stopQv);
-            qvSection.addEventListener("mouseleave", startQv);
-          }
-
-          let qvStartX = 0;
-          if (qvWindow) {
-            qvWindow.addEventListener(
-              "touchstart",
-              function (e) {
-                stopQv();
-                qvStartX = e.changedTouches[0].screenX;
-              },
-              { passive: true },
-            );
-
-            qvWindow.addEventListener(
-              "touchend",
-              function (e) {
-                const diff = e.changedTouches[0].screenX - qvStartX;
-                if (Math.abs(diff) > 35) {
-                  if (diff < 0) qvNext();
-                  else qvPrev();
-                }
-                startQv();
-              },
-              { passive: true },
-            );
-          }
-
-          window.addEventListener("resize", function () {
-            if (window.innerWidth >= 768) {
-              stopQv();
-              qvCurrentIndex = 0;
-              updateQv();
-            } else {
-              if (!qvTimer) startQv();
-              updateQv();
-            }
-          });
-
-          updateQv();
-          startQv();
-        }
 
         function initCarousels() {
           // 1. Impacto Multinivel (< 768px carrusel 1 col centrada, >= 768px desktop)
@@ -3014,8 +3032,6 @@
             inactiveDotClass: "bg-slate-300",
           });
 
-          // 3. Quick Value (< 768px carrusel automático sin marcadores ni flechas)
-          initQuickValueCarousel();
         }
 
         if (document.readyState === "loading") {
@@ -3037,5 +3053,92 @@
       Monitoring Customer Experience Quality Management Conversational
       Intelligence Five9 Intelligent CX Platform
     </div>
+    <!-- Quick Value: una sola línea en escritorio; carrusel automático en móvil o si no cabe -->
+    <script>
+      (function () {
+        var section = document.getElementById("quick-value");
+        if (!section) return;
+        var row = section.querySelector(".qv-desktop-view");
+        var track = document.getElementById("qvTrack");
+        var slides = section.querySelectorAll(".qv-slide");
+        var index = 0;
+        var timer = null;
+        var resizeTimer = null;
+
+        function isCarousel() {
+          return window.innerWidth < 768 || section.classList.contains("qv-carousel-on");
+        }
+        function fit() {
+          section.classList.remove("qv-carousel-on");
+          if (!row || window.innerWidth < 768) return;
+          var size = 13;
+          row.style.fontSize = size + "px";
+          while (row.scrollWidth > row.clientWidth + 1 && size > 11) {
+            size -= 0.5;
+            row.style.fontSize = size + "px";
+          }
+          if (row.scrollWidth > row.clientWidth + 1) section.classList.add("qv-carousel-on");
+        }
+        function fitSlides() {
+          slides.forEach(function (s) {
+            var c = s.firstElementChild;
+            if (!c) return;
+            c.style.removeProperty("font-size");
+            if (!isCarousel()) return;
+            var cs = getComputedStyle(s);
+            var avail = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+            var size = parseFloat(getComputedStyle(c).fontSize);
+            while (c.scrollWidth > avail && size > 9) {
+              size -= 0.5;
+              c.style.setProperty("font-size", size + "px", "important");
+            }
+          });
+        }
+        function show() {
+          if (track) track.style.transform = isCarousel() ? "translateX(-" + index * 100 + "%)" : "none";
+        }
+        function stop() {
+          if (timer) clearInterval(timer);
+          timer = null;
+        }
+        function start() {
+          stop();
+          if (!isCarousel() || slides.length < 2) return;
+          timer = setInterval(function () {
+            index = (index + 1) % slides.length;
+            show();
+          }, 4000);
+        }
+        function refresh() {
+          fit();
+          fitSlides();
+          show();
+          start();
+        }
+
+        section.addEventListener("mouseenter", stop);
+        section.addEventListener("mouseleave", start);
+        var startX = 0;
+        section.addEventListener("touchstart", function (e) {
+          stop();
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        section.addEventListener("touchend", function (e) {
+          var diff = e.changedTouches[0].screenX - startX;
+          if (isCarousel() && Math.abs(diff) > 35) {
+            index = (index + (diff < 0 ? 1 : slides.length - 1)) % slides.length;
+            show();
+          }
+          start();
+        }, { passive: true });
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(refresh, 150);
+        });
+        window.addEventListener("load", refresh);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+        refresh();
+      })();
+    </script>
   </body>
 </html>

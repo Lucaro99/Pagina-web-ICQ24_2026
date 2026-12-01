@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Slide Analytics</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .kt { flex: 1; padding: 22px 24px; border-radius: 24px; background: #f8fbff; border: 2px solid #e3ecfb; }
+  .kt .lbl { font-size: 21px; font-weight: 700; color: var(--muted); }
+  .kt .v { font-size: 46px; font-weight: 800; letter-spacing: -.03em; margin-top: 6px; line-height: 1; }
+  .kt .d { font-size: 19px; font-weight: 800; color: #1f7a45; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Indicadores -->
+  <div class="win" style="left:60px;top:170px;width:1000px">
+    <div class="win-h" style="margin-bottom:24px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-chart-pie"></i></div><h3>Indicadores clave<small>Últimos 30 días · mensual</small></h3></div>
+    </div>
+    <div style="display:flex;gap:18px">
+      <div class="kt"><div class="lbl">FCR</div><div class="v">78%</div><div class="d">▲ 6 pts</div></div>
+      <div class="kt"><div class="lbl">AHT</div><div class="v">4:05</div><div class="d">▼ 12%</div></div>
+      <div class="kt"><div class="lbl">CSAT</div><div class="v">4.6</div><div class="d">▲ 0.3</div></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-top:28px">
+      <div style="font-size:24px;font-weight:700">Tendencia de desempeño</div>
+      <div class="lgd" style="font-size:19px;gap:20px"><span><i style="background:#0263e2"></i>Este mes</span><span><i style="background:#cbd5e1"></i>Anterior</span></div>
+    </div>
+    <svg width="912" height="170" viewBox="0 0 912 170" style="margin-top:8px">
+      <defs><linearGradient id="ga" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0263e2" stop-opacity=".2"/><stop offset="1" stop-color="#0263e2" stop-opacity="0"/></linearGradient></defs>
+      <g stroke="#eef2f7" stroke-width="2"><line x1="0" y1="20" x2="912" y2="20"/><line x1="0" y1="85" x2="912" y2="85"/><line x1="0" y1="150" x2="912" y2="150"/></g>
+      <path d="M0 140 C90 136 150 128 230 130 S380 118 460 120 S620 112 700 114 S840 108 912 106" stroke="#cbd5e1" stroke-width="5" stroke-dasharray="12 10" fill="none"/>
+      <path d="M0 132 C90 124 150 100 230 102 S380 80 460 74 S620 52 700 46 S840 26 900 22 V170 H0Z" fill="url(#ga)"/>
+      <path d="M0 132 C90 124 150 100 230 102 S380 80 460 74 S620 52 700 46 S840 26 900 22" stroke="#0263e2" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="900" cy="22" r="10" fill="#fff" stroke="#0263e2" stroke-width="6"/>
+    </svg>
+  </div>
+
+  <!-- Ocupación -->
+  <div class="card fl" style="left:980px;top:40px;width:380px">
+    <div style="display:flex;align-items:center;justify-content:space-between">
+      <div class="t-title">Ocupación</div>
+      <div style="font-size:38px;font-weight:800;color:var(--blue);letter-spacing:-.02em">86%</div>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:10px;height:110px;margin-top:18px">
+      <div style="flex:1;height:48%;border-radius:8px;background:#bcd5fb"></div><div style="flex:1;height:64%;border-radius:8px;background:#8ab4f8"></div><div style="flex:1;height:80%;border-radius:8px;background:#5b9bf3"></div><div style="flex:1;height:96%;border-radius:8px;background:#0263e2"></div><div style="flex:1;height:86%;border-radius:8px;background:#0263e2"></div><div style="flex:1;height:68%;border-radius:8px;background:#3b8bf5"></div><div style="flex:1;height:54%;border-radius:8px;background:#8ab4f8"></div>
+    </div>
+  </div>
+
+  <!-- Acción recomendada -->
+  <div class="card fl" style="left:780px;top:740px;width:580px;display:flex;gap:22px;align-items:flex-start">
+    <div class="ico md" style="background:#f0ad0f"><i class="fa-solid fa-lightbulb"></i></div>
+    <div>
+      <div class="t-title">Acción recomendada</div>
+      <div class="t-sub" style="line-height:1.4;margin-top:6px">Reforzar el turno de la tarde: la demanda sube 18% entre 14:00 y 17:00</div>
+      <div style="margin-top:16px"><span class="pill" style="font-size:20px"><i class="fa-solid fa-bolt"></i> Aplicar ajuste</span></div>
+    </div>
+  </div>
+
+  <!-- Reportes -->
+  <div class="card fl" style="left:30px;top:890px;width:520px;display:flex;align-items:center;gap:22px;padding:26px 30px">
+    <div class="ico md"><i class="fa-solid fa-file-lines"></i></div>
+    <div>
+      <div class="t-title">Reportes automáticos</div>
+      <div class="t-sub">Listos cada lunes 8:00</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

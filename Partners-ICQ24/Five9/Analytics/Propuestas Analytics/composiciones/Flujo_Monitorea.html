@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<title>Flujo Monitorea</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="1500" data-seq-step="600">
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Operación en vivo -->
+  <div class="win" style="left:60px;top:200px;width:980px">
+    <div class="win-h" style="margin-bottom:24px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-tower-broadcast"></i></div><h3>Operación en vivo<small>Todas las colas · actualizado ahora</small></h3></div>
+      <span class="live"><span class="live-dot"></span>EN VIVO</span>
+    </div>
+    <div class="tiles">
+      <div class="kt"><small>Llamadas<br/>en cola</small><b>18</b></div>
+      <div class="kt"><small>Nivel de<br/>servicio</small><b style="color:#1f7a45">86%</b></div>
+      <div class="kt"><small>Agentes<br/>disponibles</small><b>42</b></div>
+      <div class="kt"><small>Sentimiento<br/>positivo</small><b style="color:var(--blue)">74%</b></div>
+    </div>
+    <div class="feed">
+      <div class="ev" data-seq="0" data-from="left"><span class="ei" style="background:#fef6e4;color:#b27c06"><i class="fa-solid fa-chart-column"></i></span><div>Pico de volumen en Soporte<small>+35% sobre lo previsto</small></div><time>hace 1 min</time></div>
+      <div class="ev" data-seq="1" data-from="left"><span class="ei" style="background:#fdecea;color:#c2321f"><i class="fa-regular fa-face-frown"></i></span><div>Sentimiento negativo detectado<small>Llamada #5512 · Facturación</small></div><time>ahora</time></div>
+      <div class="ev" data-seq="2" data-from="left"><span class="ei" style="background:var(--green-bg);color:#1f9a52"><i class="fa-solid fa-check"></i></span><div>Supervisor asignado a la llamada<small>Asistencia en tiempo real</small></div><time>ahora</time></div>
+    </div>
+  </div>
+
+  <!-- Tiempo de espera -->
+  <div class="card fl" style="left:960px;top:20px;width:410px">
+    <div style="display:flex;align-items:center;gap:18px">
+      <div class="ico md"><i class="fa-solid fa-hourglass-half"></i></div>
+      <div class="t-title" style="line-height:1.2">Espera<br/>promedio</div>
+    </div>
+    <div style="display:flex;align-items:baseline;gap:16px;margin-top:16px">
+      <div class="big" style="color:var(--blue)">0:24<small>min</small></div>
+    </div>
+  </div>
+
+  <!-- Nivel de servicio -->
+  <div class="card fl" style="left:900px;top:830px;width:470px">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div class="t-title">Nivel de servicio</div>
+      <span class="pill green" style="font-size:18px;padding:6px 14px">Meta 80%</span>
+    </div>
+    <div style="display:flex;align-items:flex-end;gap:10px;height:110px;margin-top:18px">
+      <div style="flex:1;height:62%;border-radius:10px;background:#8ab4f8"></div>
+      <div style="flex:1;height:70%;border-radius:10px;background:#8ab4f8"></div>
+      <div style="flex:1;height:58%;border-radius:10px;background:#f0ad0f"></div>
+      <div style="flex:1;height:76%;border-radius:10px;background:#5b9bf3"></div>
+      <div style="flex:1;height:84%;border-radius:10px;background:#3b8bf5"></div>
+      <div style="flex:1;height:92%;border-radius:10px;background:#0263e2"></div>
+    </div>
+  </div>
+
+  <!-- Alertas -->
+  <div class="card fl" style="left:30px;top:960px;width:560px;display:flex;align-items:center;gap:22px;padding:24px 30px">
+    <div class="ico md"><i class="fa-solid fa-bolt"></i></div>
+    <div>
+      <div class="t-title">Acción inmediata</div>
+      <div class="t-sub">Alertas a supervisores en segundos</div>
+    </div>
+  </div>
+</div>
+<script src="anim.js"></script>
+</body>
+</html>

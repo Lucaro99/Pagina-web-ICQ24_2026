@@ -16,7 +16,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
 
@@ -164,8 +164,8 @@
         letter-spacing: 0.12em;
       }
 
-      .eyebrow.text-blue-400 {
-        color: #60a5fa !important;
+      .eyebrow.text-icqBlue {
+        color: #0263e2 !important;
       }
 
       .btn-primary {
@@ -425,6 +425,32 @@
       #qvTrack {
         gap: 0 !important;
       }
+      /* Quick Value: siempre en una sola línea. En escritorio el script ajusta la letra
+         (13 a 11 px); si aun así no cabe, la franja pasa a carrusel automático. */
+      .qv-desktop-view {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view > span {
+        flex-shrink: 0;
+      }
+      .qv-slide > * {
+        white-space: nowrap;
+        font-size: clamp(10px, 3.1vw, 14px) !important;
+      }
+      .qv-slide {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #quick-value.qv-carousel-on .qv-desktop-view {
+        display: none !important;
+      }
+      #quick-value.qv-carousel-on .qv-mobile-view {
+        display: flex !important;
+      }
     </style>
   </head>
 
@@ -484,12 +510,13 @@
             <div class="lg:col-span-7 flex items-center justify-center">
               <div class="w-full relative">
                 <img
-                  src="https://www.icq24.com/web/image/38797-aab86229/Hero_Omni.png"
+                  src="https://www.icq24.com/web/image/39205-7dc2693c/Hero_Omni.webp"
                   alt="Five9 Omnicanal para Contact Center"
-                  width="1200"
-                  height="675"
-                  loading="eager"
+                  width="1920"
+                  height="1440"
                   class="w-full h-auto object-contain lg:scale-110 transform origin-center transition-transform duration-500 hover:scale-115 mx-auto"
+                  loading="eager"
+                  fetchpriority="high"
                 />
               </div>
             </div>
@@ -614,7 +641,7 @@
             <h2
               class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight"
             >
-              Más canales no deberían significar más fricción
+              Más canales no deberían significar <span class="text-icqBlue">más fricción</span>
             </h2>
             <p class="text-slate-600 text-base sm:text-lg font-medium">
               A medida que crece la operación, aparecen problemas recurrentes:
@@ -863,6 +890,16 @@
           }
         </style>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <!-- Encabezado Centrado -->
+          <div class="max-w-3xl mx-auto text-center space-y-4 mb-6 lg:mb-4">
+            <span class="eyebrow">CONCEPTOS CLAVE</span>
+            <h2
+              class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
+            >
+              ¿Qué es <span class="text-icqBlue">Five9 Omnicanal?</span>
+            </h2>
+          </div>
+
           <div
             class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center"
           >
@@ -870,22 +907,19 @@
             <div class="lg:col-span-7 flex items-center justify-center">
               <div class="relative w-full flex justify-center items-center py-2">
                 <img
-                  src="https://www.icq24.com/web/image/38798-b5633651/Dash_Omni.png"
+                  src="https://www.icq24.com/web/image/39204-9014be09/Dash_Omni.webp"
                   alt="Five9 Omnicanal Consola de Agente"
+                  width="1920"
+                  height="1200"
                   class="w-full h-auto max-w-xl lg:max-w-none transform transition-transform duration-500 hover:scale-105 filter drop-shadow-xl"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
 
             <!-- Columna Derecha: Texto -->
             <div class="lg:col-span-5 space-y-5 text-left">
-              <span class="eyebrow">CONCEPTOS CLAVE</span>
-              <h2
-                class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
-              >
-                ¿Qué es Five9 Omnicanal?
-              </h2>
               <p
                 class="text-base sm:text-lg text-slate-700 font-medium leading-relaxed"
               >
@@ -898,123 +932,216 @@
           </div>
         </div>
       </section>
-      <!-- 7. CÓMO FUNCIONA FIVE9 OMNICANAL SECTION -->
+      <!-- CÓMO FUNCIONA (FLUJO) SECTION -->
       <section
         class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200"
       >
+        <style>
+          @keyframes flujoFadeUp {
+            from {
+              opacity: 0;
+              transform: translateY(14px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+          .flujo-stage-item {
+            display: none;
+            width: 100%;
+          }
+          .flujo-stage-item.is-active {
+            display: block;
+            animation: flujoFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+          }
+          .flujo-stage-item img {
+            max-width: 520px;
+            width: 100%;
+            height: auto;
+            margin: 0 auto;
+            display: block;
+          }
+          .flujo-step {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 14px;
+            padding: 12px 16px;
+            transition: all 0.25s ease;
+          }
+          .flujo-step:hover {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.25);
+          }
+          .flujo-step.is-active {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.35);
+            box-shadow: 0 4px 20px rgba(2, 99, 226, 0.1);
+          }
+          .flujo-step:focus-visible {
+            outline: 2px solid #0263e2;
+            outline-offset: 2px;
+          }
+          .flujo-step-num {
+            background: #dbeafe;
+            color: #0263e2;
+            transition: all 0.25s ease;
+          }
+          .flujo-step.is-active .flujo-step-num {
+            background: #0263e2;
+            color: #ffffff;
+          }
+          .flujo-step-desc {
+            display: none;
+          }
+          .flujo-step.is-active .flujo-step-desc {
+            display: block;
+          }
+        </style>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            class="flex flex-col md:flex-row md:items-end md:justify-between gap-6"
-          >
-            <div class="max-w-3xl space-y-4 text-left md:text-left">
-              <span class="eyebrow">FLUJO OPERATIVO</span>
-              <h2
-                class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
-              >
-                Cómo funciona la omnicanalidad de Five9
-              </h2>
-              <h3 class="text-xl font-bold text-icqBlue">
-                Un solo modelo operativo para todos los canales
-              </h3>
-            </div>
-
-            <!-- Botones de Navegación del Carrusel -->
-            <div class="flex items-center gap-3 self-center md:self-end pb-2">
-              <button
-                id="flujo-prev"
-                aria-label="Anterior"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-left text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-              <button
-                id="flujo-next"
-                aria-label="Siguiente"
-                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95"
-              >
-                <i
-                  class="fa-solid fa-chevron-right text-base"
-                  aria-hidden="true"
-                ></i>
-              </button>
-            </div>
+          <div class="max-w-3xl mx-auto text-center space-y-3">
+            <span class="eyebrow">FLUJO OPERATIVO</span>
+            <h2
+              class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight"
+            >
+              Cómo funciona la <span class="text-icqBlue">omnicanalidad de Five9</span>
+            </h2>
+            <h3 class="text-base sm:text-lg font-bold text-icqBlue">
+              Un solo modelo operativo para todos los canales
+            </h3>
           </div>
 
-          <!-- Pasos de Funcionamiento (Carrusel Horizontal) -->
+          <!-- Diagramación Showcase: Visual izquierda + Selector vertical derecha -->
           <div
-            id="flujo-carousel"
-            class="mt-10 flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth py-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+            class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+            data-flujo-showcase
           >
-            <!-- Paso 1 -->
-            <div
-              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+            <!-- Visual izquierda -->
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="flujo-stage-item is-active" id="flujo-omni-0" data-flujo-panel="0">
+                <img
+                  src="https://www.icq24.com/web/image/39202-424c6250/OMNI_Flujo_Centraliza.gif"
+                  alt="Bandeja unificada con voz, WhatsApp, chat, email y SMS en una sola consola"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-omni-1" data-flujo-panel="1">
+                <img
+                  src="https://www.icq24.com/web/image/39201-ac73819f/OMNI_Flujo_Contexto.gif"
+                  alt="Recorrido del cliente entre canales sin perder el contexto"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-omni-2" data-flujo-panel="2">
+                <img
+                  src="https://www.icq24.com/web/image/39203-eb6613c2/OMNI_Flujo_Enruta.gif"
+                  alt="Enrutamiento inteligente por prioridad, skills y disponibilidad del agente"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="flujo-stage-item" id="flujo-omni-3" data-flujo-panel="3">
+                <img
+                  src="https://www.icq24.com/web/image/39200-24859783/OMNI_Flujo_Escala.gif"
+                  alt="Crecimiento de canales digitales con nivel de servicio estable"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+
+            <!-- Selector vertical derecha -->
+            <div class="lg:col-span-5 flex flex-col gap-2.5">
+              <!-- Paso 1 -->
+              <button
+                type="button"
+                class="flujo-step is-active w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="0"
+                aria-controls="flujo-omni-0"
+                aria-pressed="true"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >1</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Centraliza todos los canales en una sola consola
-                </h4>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Centraliza todos los canales en una sola consola</span>
+                </span>
+              </button>
 
-            <!-- Paso 2 -->
-            <div
-              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 2 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="1"
+                aria-controls="flujo-omni-1"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >2</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Mantiene historial y contexto del cliente en cada interacción
-                </h4>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Mantiene historial y contexto del cliente en cada interacción</span>
+                </span>
+              </button>
 
-            <!-- Paso 3 -->
-            <div
-              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 3 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="2"
+                aria-controls="flujo-omni-2"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >3</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Enruta contactos según prioridad, skills y disponibilidad
-                </h4>
-              </div>
-            </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Enruta contactos según prioridad, skills y disponibilidad</span>
+                </span>
+              </button>
 
-            <!-- Paso 4 -->
-            <div
-              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-slate-50 p-6 sm:p-7 rounded-2xl border border-slate-200 space-y-4 relative flex flex-col justify-between five9-card-hover shadow-sm"
-            >
-              <div class="space-y-4">
+              <!-- Paso 4 -->
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="3"
+                aria-controls="flujo-omni-3"
+                aria-pressed="false"
+              >
                 <span
-                  class="w-10 h-10 rounded-full bg-icqBlue text-white font-black text-base flex items-center justify-center shadow-md"
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0"
                   >4</span
                 >
-                <h4 class="font-bold text-slate-900 text-lg leading-snug">
-                  Permite escalar canales digitales sin perder control
-                </h4>
-              </div>
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Permite escalar canales digitales sin perder control</span>
+                </span>
+              </button>
             </div>
           </div>
 
-          <!-- Outcome Box + CTA -->
-          <div class="mt-8 p-6 text-center max-w-3xl mx-auto space-y-6">
-            <p class="font-bold text-slate-900 text-base sm:text-lg">
+          <!-- Outcome Box -->
+          <div class="mt-8 p-4 text-center max-w-3xl mx-auto">
+            <p class="font-bold text-slate-900 text-sm sm:text-base">
               El resultado: mejor experiencia del cliente y menor costo por contacto.
             </p>
-            <div>
+            <div class="mt-6">
               <a
                 href="https://www.icq24.com/contactus"
                 class="btn-primary"
@@ -1031,33 +1158,28 @@
           </div>
         </div>
       </section>
-      <!-- SCRIPT FOR FLUJO CAROUSEL -->
+      <!-- SCRIPT FOR FLUJO SHOWCASE -->
       <script>
         document.addEventListener("DOMContentLoaded", function () {
-          const container = document.getElementById("flujo-carousel");
-          const prevBtn = document.getElementById("flujo-prev");
-          const nextBtn = document.getElementById("flujo-next");
-
-          if (!container || !prevBtn || !nextBtn) return;
-
-          function getScrollAmount() {
-            const card = container.querySelector(".flex-shrink-0");
-            return card ? card.offsetWidth + 24 : 350;
-          }
-
-          prevBtn.addEventListener("click", function () {
-            container.scrollBy({
-              left: -getScrollAmount(),
-              behavior: "smooth",
+          document
+            .querySelectorAll("[data-flujo-showcase]")
+            .forEach(function (showcase) {
+              const steps = showcase.querySelectorAll("[data-flujo-step]");
+              const panels = showcase.querySelectorAll("[data-flujo-panel]");
+              steps.forEach(function (step) {
+                step.addEventListener("click", function () {
+                  const target = step.dataset.flujoStep;
+                  steps.forEach(function (s) {
+                    const on = s.dataset.flujoStep === target;
+                    s.classList.toggle("is-active", on);
+                    s.setAttribute("aria-pressed", on ? "true" : "false");
+                  });
+                  panels.forEach(function (p) {
+                    p.classList.toggle("is-active", p.dataset.flujoPanel === target);
+                  });
+                });
+              });
             });
-          });
-
-          nextBtn.addEventListener("click", function () {
-            container.scrollBy({
-              left: getScrollAmount(),
-              behavior: "smooth",
-            });
-          });
         });
       </script>
 
@@ -1075,7 +1197,7 @@
               <h2
                 class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight"
               >
-                Capacidades clave de Five9 Omnicanal
+                Capacidades clave de <span class="text-icqBlue">Five9 Omnicanal</span>
               </h2>
               <p class="text-slate-600 text-base sm:text-lg">
                 Diseñadas para eficiencia, no solo para atención
@@ -1250,11 +1372,11 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
           <!-- Header con Título -->
           <div class="max-w-3xl space-y-4 text-left">
-            <span class="eyebrow text-blue-400">EFICIENCIA OPERATIVA</span>
+            <span class="eyebrow text-icqBlue">EFICIENCIA OPERATIVA</span>
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              Problemas operativos que se eliminan con la Omnicanalidad
+              Problemas operativos que se eliminan <span class="text-icqBlue">con la Omnicanalidad</span>
             </h2>
           </div>
 
@@ -1268,7 +1390,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1285,7 +1407,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1302,7 +1424,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1319,7 +1441,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1336,7 +1458,7 @@
               class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20"
             >
               <div
-                class="w-10 h-10 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-lg font-bold flex-shrink-0"
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0"
               >
                 <i class="fa-solid fa-check" aria-hidden="true"></i>
               </div>
@@ -1396,7 +1518,7 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> IMPACTO DIRECTO </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Impacto directo en tu operación
+              Impacto directo <span class="text-icqBlue">en tu operación</span>
             </h2>
           </div>
 
@@ -1608,7 +1730,7 @@
           <div class="max-w-3xl mx-auto text-center space-y-4">
             <span class="eyebrow"> RESULTADOS MEDIBLES </span>
             <h2 class="text-3xl font-black text-slate-900">
-              Resultados de implementar Five9 Omnicanal
+              Resultados de implementar <span class="text-icqBlue">Five9 Omnicanal</span>
             </h2>
             <p class="text-slate-600 text-base sm:text-lg font-medium">
               Five9 Omnichannel contribuye a:
@@ -1795,7 +1917,7 @@
             >
               <span class="eyebrow"> Resuelve tus dudas </span>
               <h2 class="text-3xl font-black text-slate-900">
-                Preguntas Frecuentes sobre Five9 Omnicanal
+                Preguntas frecuentes sobre <span class="text-icqBlue">Omnicanalidad</span>
               </h2>
               <div class="pt-2">
                 <span
@@ -1961,25 +2083,26 @@
           <!-- Columna de Imagen -->
           <div class="w-full flex justify-center items-center">
             <img
-              src="https://www.icq24.com/web/image/38795-a42244e0/Footer_Omni.png"
+              src="https://www.icq24.com/web/image/39206-4b94187f/Footer_Omni.webp"
               alt="Five9 Omnicanal con ICQ24"
-              width="800"
-              height="600"
-              loading="lazy"
+              width="1400"
+              height="1320"
               class="w-full flex justify-center items-center"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
           <!-- Columna de Texto -->
           <div class="space-y-6 text-left">
-            <span class="eyebrow text-blue-400">
+            <span class="eyebrow text-icqBlue">
               PARTNER ENTERPRISE FIVE9
             </span>
 
             <h2
               class="text-3xl sm:text-4xl font-black text-white leading-tight"
             >
-              Implementa Omnicanalidad en tu operación con ICQ24
+              Implementa Omnicanalidad en tu operación <span class="text-icqBlue">con ICQ24</span>
             </h2>
 
             <div
@@ -2198,43 +2321,95 @@
           });
 
           // 3. Carrusel Automático Quick Value
-          (function () {
-            const qvTrack = document.getElementById("qvTrack");
-            const qvWindow = document.getElementById("qvCarouselWindow");
-            const slides = document.querySelectorAll(".qv-slide");
-            if (!qvTrack || !qvWindow || slides.length === 0) return;
-
-            let qvIndex = 0;
-            const qvTotal = slides.length;
-            let qvInterval = null;
-
-            function updateQv() {
-              if (window.innerWidth < 768) {
-                qvTrack.style.transform = `translateX(-${qvIndex * 100}%)`;
-              } else {
-                qvTrack.style.transform = "none";
-              }
-            }
-
-            function startQvAuto() {
-              if (qvInterval) clearInterval(qvInterval);
-              qvInterval = setInterval(() => {
-                if (window.innerWidth < 768) {
-                  qvIndex = (qvIndex + 1) % qvTotal;
-                  updateQv();
-                }
-              }, 3000);
-            }
-
-            startQvAuto();
-
-            qvWindow.addEventListener("mouseenter", () =>
-              clearInterval(qvInterval),
-            );
-            qvWindow.addEventListener("mouseleave", startQvAuto);
-            window.addEventListener("resize", updateQv);
-          })();
+          
         });
+      })();
+    </script>
+    <!-- Quick Value: una sola línea en escritorio; carrusel automático en móvil o si no cabe -->
+    <script>
+      (function () {
+        var section = document.getElementById("quick-value");
+        if (!section) return;
+        var row = section.querySelector(".qv-desktop-view");
+        var track = document.getElementById("qvTrack");
+        var slides = section.querySelectorAll(".qv-slide");
+        var index = 0;
+        var timer = null;
+        var resizeTimer = null;
+
+        function isCarousel() {
+          return window.innerWidth < 768 || section.classList.contains("qv-carousel-on");
+        }
+        function fit() {
+          section.classList.remove("qv-carousel-on");
+          if (!row || window.innerWidth < 768) return;
+          var size = 13;
+          row.style.fontSize = size + "px";
+          while (row.scrollWidth > row.clientWidth + 1 && size > 11) {
+            size -= 0.5;
+            row.style.fontSize = size + "px";
+          }
+          if (row.scrollWidth > row.clientWidth + 1) section.classList.add("qv-carousel-on");
+        }
+        function fitSlides() {
+          slides.forEach(function (s) {
+            var c = s.firstElementChild;
+            if (!c) return;
+            c.style.removeProperty("font-size");
+            if (!isCarousel()) return;
+            var cs = getComputedStyle(s);
+            var avail = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+            var size = parseFloat(getComputedStyle(c).fontSize);
+            while (c.scrollWidth > avail && size > 9) {
+              size -= 0.5;
+              c.style.setProperty("font-size", size + "px", "important");
+            }
+          });
+        }
+        function show() {
+          if (track) track.style.transform = isCarousel() ? "translateX(-" + index * 100 + "%)" : "none";
+        }
+        function stop() {
+          if (timer) clearInterval(timer);
+          timer = null;
+        }
+        function start() {
+          stop();
+          if (!isCarousel() || slides.length < 2) return;
+          timer = setInterval(function () {
+            index = (index + 1) % slides.length;
+            show();
+          }, 4000);
+        }
+        function refresh() {
+          fit();
+          fitSlides();
+          show();
+          start();
+        }
+
+        section.addEventListener("mouseenter", stop);
+        section.addEventListener("mouseleave", start);
+        var startX = 0;
+        section.addEventListener("touchstart", function (e) {
+          stop();
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        section.addEventListener("touchend", function (e) {
+          var diff = e.changedTouches[0].screenX - startX;
+          if (isCarousel() && Math.abs(diff) > 35) {
+            index = (index + (diff < 0 ? 1 : slides.length - 1)) % slides.length;
+            show();
+          }
+          start();
+        }, { passive: true });
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(refresh, 150);
+        });
+        window.addEventListener("load", refresh);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+        refresh();
       })();
     </script>
   </body>
