@@ -1,0 +1,493 @@
+TEXTOS EN INGLÉS (EE. UU.) — CRM Integraciones
+Formato de la ventana de traducción de Odoo · vista: Five9-CRM-Integrations-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="eyebrow">FIVE9 INTEGRACIÓN CON CRM</span>
+EN: <span class="eyebrow">FIVE9 CRM INTEGRATION</span>
+
+002
+ES: <span class="text-icqBlue">Integraciones Five9 + CRM:</span> Conecta voz, datos y CRM en una sola experiencia operativa.
+EN: <span class="text-icqBlue">Five9 + CRM Integrations:</span> Connect voice, data, and your CRM in a single operational experience.
+
+003
+ES: Elimina <strong style="color:#0f172a;font-weight:700">las barreras</strong> entre tu centro de contacto y tus herramientas de gestión.
+EN: Remove <strong style="color:#0f172a;font-weight:700">the barriers</strong> between your contact center and your management tools.
+
+004
+ES: Centraliza información, automatiza registros y permite que tus agentes atiendan con <strong style="color:#0263e2;font-weight:700">contexto completo</strong> desde la primera llamada <strong style="color:#0f172a;font-weight:700">sin alternar pantallas</strong>.
+EN: Centralize information, automate record-keeping, and let your agents serve customers with <strong style="color:#0263e2;font-weight:700">full context</strong> from the very first call — <strong style="color:#0f172a;font-weight:700">without switching screens</strong>.
+
+005
+ES: <span>Descubre cómo integrar Five9 con tu CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how to integrate Five9 with your CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 CRM Integrations para Contact Center
+EN: Five9 CRM Integrations for the contact center
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Contexto completo del cliente en tiempo real</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y menos tareas manuales</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Integraciones nativas con Salesforce, HubSpot, Dynamics y Odoo</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Más productividad y control operativo</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Full customer context in real time</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and fewer manual tasks</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Native integrations with Salesforce, HubSpot, Dynamics, and Odoo</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>More productivity and operational control</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Contexto completo del cliente en tiempo real</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Full customer context in real time</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y menos tareas manuales</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and fewer manual tasks</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Integraciones nativas con Salesforce, HubSpot, Dynamics y Odoo</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Native integrations with Salesforce, HubSpot, Dynamics, and Odoo</span> </span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Más productividad y control operativo</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>More productivity and operational control</span> </span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: Cuando el Contact Center y el CRM operan por separado, <span class="text-icqBlue">la experiencia se fragmenta</span>
+EN: When the contact center and the CRM work separately, <span class="text-icqBlue">the experience breaks apart</span>
+
+014
+ES: Muchas organizaciones siguen operando con plataformas desconectadas, lo que genera:
+EN: Many organizations still run on disconnected platforms, which leads to:
+
+015
+ES: Agentes cambiando constantemente entre sistemas
+EN: Agents constantly switching between systems
+
+016
+ES: Falta de contexto en cada interacción
+EN: Missing context in every interaction
+
+017
+ES: AHT elevado por búsquedas manuales
+EN: High AHT due to manual searches
+
+018
+ES: Errores en registro y seguimiento
+EN: Errors in logging and follow-up
+
+019
+ES: Datos incompletos para análisis y reporting
+EN: Incomplete data for analysis and reporting
+
+020
+ES: El problema no es el CRM.
+EN: The CRM isn't the problem.
+
+021
+ES: Es no integrar la plataforma de Contact Center con el sistema que concentra la información del cliente.
+EN: The problem is not integrating your contact center platform with the system that holds your customer information.
+
+022
+ES: <span>Descubre cómo integrar tu Contact Center con tu CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how to integrate your contact center with your CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+023
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+024
+ES: ¿Qué son las <span class="text-icqBlue">integraciones CRM de Five9?</span>
+EN: What are <span class="text-icqBlue">Five9 CRM integrations?</span>
+
+025
+ES: <strong class="text-slate-900 font-bold">Las integraciones CRM de Five9</strong> conectan la plataforma de <strong class="text-slate-900 font-bold">voz y canales digitales</strong> con los principales CRMs y sistemas empresariales, permitiendo gestionar interacciones, datos y flujos de trabajo desde <strong class="text-slate-900 font-bold">un solo entorno operativo</strong>.
+EN: <strong class="text-slate-900 font-bold">The Five9 CRM integrations</strong> connect <strong class="text-slate-900 font-bold">the voice and digital channel</strong> platform with leading CRMs and enterprise systems, so you can manage interactions, data, and workflows from <strong class="text-slate-900 font-bold">a single operating environment</strong>.
+
+026
+ES: No es solo integración técnica. Es <strong class="text-slate-900 font-bold">orquestación de experiencia, operación y datos en tiempo real</strong>.
+EN: It's not just a technical integration. It's <strong class="text-slate-900 font-bold">real-time orchestration of experience, operations, and data</strong>.
+
+027 (texto alternativo de imagen)
+ES: Five9 Integración CRM Consola
+EN: Five9 CRM integration console
+
+028
+ES: <span class="eyebrow">FLUJO OPERATIVO</span>
+EN: <span class="eyebrow">OPERATING FLOW</span>
+
+029
+ES: Cómo funcionan las <span class="text-icqBlue">integraciones CRM de Five9</span>
+EN: How <span class="text-icqBlue">Five9 CRM integrations work</span>
+
+030
+ES: De pantallas separadas a una operación verdaderamente unificada
+EN: From separate screens to a truly unified operation
+
+031 (texto alternativo de imagen)
+ES: Identificación automática del cliente en el CRM al entrar la llamada
+EN: Automatic customer identification in the CRM when the call comes in
+
+032 (texto alternativo de imagen)
+ES: Screen pop: la ficha del cliente se abre automáticamente en el CRM
+EN: Screen pop: the customer record opens automatically in the CRM
+
+033 (texto alternativo de imagen)
+ES: Llamada con un clic y softphone de Five9 dentro del CRM
+EN: Click-to-call and the Five9 softphone inside the CRM
+
+034 (texto alternativo de imagen)
+ES: Registro automático de la llamada, el resultado y las notas en el CRM
+EN: Automatic logging of the call, outcome, and notes in the CRM
+
+035 (texto alternativo de imagen)
+ES: Historial completo del cliente en todos los canales
+EN: Complete customer history across every channel
+
+036
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Identificación automática del cliente al recibir la interacción</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatic customer identification when the interaction comes in</span> </span>
+
+037
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Apertura automática del registro en el CRM (screen pop inteligente)</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatic opening of the CRM record (smart screen pop)</span> </span>
+
+038
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Gestión de llamadas y contactos directamente desde el CRM</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Call and contact management directly from the CRM</span> </span>
+
+039
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Registro automático de interacciones, resultados y notas</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatic logging of interactions, outcomes, and notes</span> </span>
+
+040
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Acceso inmediato al historial completo y contexto del cliente</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Instant access to the customer's full history and context</span> </span>
+
+041
+ES: El resultado: agentes más rápidos, menos errores y mayor control operativo.
+EN: The result: faster agents, fewer errors, and greater operational control.
+
+042
+ES: <span class="eyebrow">CAPACIDADES CLAVE</span>
+EN: <span class="eyebrow">KEY CAPABILITIES</span>
+
+043
+ES: Capacidades que convierten CRM + voz <span class="text-icqBlue">en eficiencia real</span>
+EN: Capabilities that turn CRM + voice <span class="text-icqBlue">into real efficiency</span>
+
+044 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+045 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+046
+ES: Screen pop inteligente
+EN: Smart screen pop
+
+047
+ES: Acceso inmediato al perfil del cliente sin búsquedas manuales.
+EN: Instant access to the customer profile without manual searches.
+
+048
+ES: Click-to-call y control de llamadas desde el CRM
+EN: Click-to-call and call control from the CRM
+
+049
+ES: Los agentes operan Five9 sin salir de su entorno de trabajo.
+EN: Agents use Five9 without leaving their workspace.
+
+050
+ES: Registro automático de interacciones
+EN: Automatic interaction logging
+
+051
+ES: Llamadas, resultados y notas se guardan directamente en el CRM.
+EN: Calls, outcomes, and notes are saved directly to the CRM.
+
+052
+ES: Flujos de trabajo y routing basados en contexto
+EN: Context-based workflows and routing
+
+053
+ES: Activación de procesos comerciales, de servicio o cobranza según datos del cliente.
+EN: Trigger sales, service, or collections processes based on customer data.
+
+054
+ES: Datos unificados para reporting y analítica
+EN: Unified data for reporting and analytics
+
+055
+ES: Información consistente para CX, Operaciones y Dirección.
+EN: Consistent information for CX, Operations, and Leadership.
+
+056
+ES: <span class="eyebrow text-icqBlue">EFICIENCIA OPERATIVA</span>
+EN: <span class="eyebrow text-icqBlue">OPERATIONAL EFFICIENCY</span>
+
+057
+ES: La fricción operativa que Five9 elimina <span class="text-icqBlue">al integrarse con tu CRM</span>
+EN: The operational friction Five9 eliminates <span class="text-icqBlue">by integrating with your CRM</span>
+
+058
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">AHT elevado por falta de contexto</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">High AHT due to missing context</span>
+
+059
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Errores de captura manual</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Manual data entry errors</span>
+
+060
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Reprocesos y seguimientos incompletos</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Rework and incomplete follow-ups</span>
+
+061
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Experiencias inconsistentes para el cliente</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Inconsistent customer experiences</span>
+
+062
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Información fragmentada entre sistemas</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Information fragmented across systems</span>
+
+063
+ES: <span class="eyebrow"> IMPACTO REAL </span>
+EN: <span class="eyebrow"> REAL IMPACT </span>
+
+064
+ES: Impacto real en <span class="text-icqBlue">CX, Operaciones y Dirección</span>
+EN: Real impact on <span class="text-icqBlue">CX, Operations, and Leadership</span>
+
+065
+ES: Operación
+EN: Operations
+
+066
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reducción directa del AHT</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Direct reduction in AHT</span>
+
+067
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor productividad por agente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Higher productivity per agent</span>
+
+068
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos errores y retrabajos</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer errors and less rework</span>
+
+069
+ES: Experiencia del Cliente
+EN: Customer Experience
+
+070
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Atención personalizada desde el primer contacto</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Personalized service from the first contact</span>
+
+071
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos transferencias y repetición de información</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer transfers and less repeated information</span>
+
+072
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejora sostenida de CSAT y FCR</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Sustained improvement in CSAT and FCR</span>
+
+073
+ES: Dirección e IT
+EN: Leadership &amp; IT
+
+074
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Datos confiables end-to-end</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reliable end-to-end data</span>
+
+075
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor complejidad tecnológica</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Less technology complexity</span>
+
+076
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Escalabilidad sin silos operativos</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Scalability without operational silos</span>
+
+077 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+078 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+079 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+080 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+081 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+082
+ES: <span class="eyebrow"> RESULTADOS MEDIBLES </span>
+EN: <span class="eyebrow"> MEASURABLE RESULTS </span>
+
+083
+ES: Resultados medibles cuando CRM y Contact Center <span class="text-icqBlue">están integrados</span>
+EN: Measurable results when your CRM and contact center <span class="text-icqBlue">are integrated</span>
+
+084
+ES: En organizaciones con integraciones CRM bien diseñadas, Five9 contribuye a:
+EN: In organizations with well-designed CRM integrations, Five9 helps deliver:
+
+085 (igual)
+ES: 10–25 %
+EN: 10–25 %
+
+086
+ES: de reducción en AHT
+EN: reduction in AHT
+
+087
+ES: Mejora en FCR y CSAT
+EN: Improved FCR and CSAT
+
+088
+ES: gracias al contexto completo
+EN: thanks to full context
+
+089
+ES: Mayor productividad por agente
+EN: Higher productivity per agent
+
+090
+ES: al eliminar tareas manuales
+EN: by eliminating manual tasks
+
+091
+ES: Mejor calidad de datos
+EN: Better data quality
+
+092
+ES: para análisis y toma de decisiones
+EN: for analysis and decision-making
+
+093
+ES: Mayor control del customer journey
+EN: Greater control over the customer journey
+
+094
+ES: end-to-end
+EN: end to end
+
+095 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+096 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+097
+ES: Five9 transforma el CRM en un habilitador operativo, no en un simple repositorio de datos.
+EN: Five9 turns your CRM into an operational enabler, not just a data repository.
+
+098
+ES: <span>Descubre cuánto puedes optimizar integrando Five9 con tu CRM</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>Discover how much you can optimize by integrating Five9 with your CRM</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+099
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+100
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Integraciones CRM</span>
+EN: Frequently asked questions about <span class="text-icqBlue">CRM Integrations</span>
+
+101
+ES: <span>¿Qué son las integraciones CRM de Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are Five9 CRM integrations?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+102
+ES: Son integraciones nativas que conectan Five9 con CRM y sistemas empresariales para centralizar datos e interacciones.
+EN: They're native integrations that connect Five9 with CRMs and enterprise systems to centralize data and interactions.
+
+103
+ES: <span>¿Con qué CRM se integra Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Which CRMs does Five9 integrate with?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+104
+ES: Five9 se integra con Salesforce, HubSpot, Microsoft Dynamics 365, Odoo y otros sistemas empresariales.
+EN: Five9 integrates with Salesforce, HubSpot, Microsoft Dynamics 365, Odoo, and other enterprise systems.
+
+105
+ES: <span>¿Qué beneficios ofrece integrar Five9 con un CRM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are the benefits of integrating Five9 with a CRM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+106
+ES: Ayuda a reducir AHT, mejorar productividad y ofrecer contexto completo durante cada interacción.
+EN: It helps reduce AHT, improve productivity, and provide full context during every interaction.
+
+107
+ES: <span>¿Qué es un screen pop inteligente?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is a smart screen pop?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+108
+ES: Es la apertura automática del registro del cliente dentro del CRM cuando inicia una interacción.
+EN: It's the automatic opening of the customer's record in the CRM when an interaction begins.
+
+109
+ES: <span>¿Five9 CRM Integrations funciona para operaciones enterprise?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Do Five9 CRM Integrations work for enterprise operations?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+110
+ES: Sí. Está diseñado para operaciones enterprise que requieren escalabilidad y control operativo.
+EN: Yes. They're designed for enterprise operations that require scalability and operational control.
+
+111 (texto alternativo de imagen)
+ES: Five9 CRM Integrations con ICQ24
+EN: Five9 CRM Integrations with ICQ24
+
+112
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+113
+ES: Five9 CRM Integrations <span class="text-icqBlue">con ICQ24</span>
+EN: Five9 CRM Integrations <span class="text-icqBlue">with ICQ24</span>
+
+114
+ES: Integraciones diseñadas para operar, no solo para conectar
+EN: Integrations designed to run the operation, not just connect systems
+
+115
+ES: En ICQ24 no solo habilitamos integraciones.
+EN: At ICQ24, we don't just enable integrations.
+
+116
+ES: Diseñamos modelos operativos integrados, alineando Five9 con CRM, procesos y <strong style="color:#ffffff;font-weight:700">métricas de negocio</strong> para asegurar <strong style="color:#ffffff;font-weight:700">impacto real</strong> en eficiencia, CX y control.
+EN: We design integrated operating models, aligning Five9 with your CRM, processes, and <strong style="color:#ffffff;font-weight:700">business metrics</strong> to ensure <strong style="color:#ffffff;font-weight:700">real impact</strong> on efficiency, CX, and control.
+
+117
+ES: El objetivo es claro: menos fricción, más productividad y decisiones basadas en datos confiables.
+EN: The goal is clear: less friction, more productivity, and decisions based on reliable data.
+
+118
+ES: <span>Agenda una demo personalizada de Five9 con tu CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Schedule a personalized demo of Five9 with your CRM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>

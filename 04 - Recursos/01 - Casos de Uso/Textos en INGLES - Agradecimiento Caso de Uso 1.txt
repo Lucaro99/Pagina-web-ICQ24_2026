@@ -1,0 +1,61 @@
+TEXTOS EN INGLÉS (EE. UU.) — Agradecimiento Caso de Uso 1
+Formato de la ventana de traducción de Odoo · vista: Agradecimiento-Caso-de-Uso-1-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (texto alternativo de imagen)
+ES: Agentes Virtuales Inteligentes para Ventas
+EN: Intelligent Virtual Agents for Sales
+
+002
+ES: <span class="absolute top-4 left-4 bg-icqBlue text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md"> Agentes Virtuales </span>
+EN: <span class="absolute top-4 left-4 bg-icqBlue text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md"> Virtual Agents </span>
+
+003
+ES: <span class="eyebrow"> <span/> ¡Solicitud Completada con Éxito! </span>
+EN: <span class="eyebrow"> <span/> Request Completed Successfully! </span>
+
+004
+ES: ¡Gracias por solicitar el Caso de Uso de <span class="text-icqBlue">Agentes Virtuales Inteligentes!</span>
+EN: Thank you for requesting the <span class="text-icqBlue">Intelligent Virtual Agents Use Case!</span>
+
+005
+ES: Hemos preparado <strong style="color:#0f172a;font-weight:700">el documento completo</strong> para que descubras cómo <strong style="color:#0f172a;font-weight:700">la IA conversacional</strong> está transformando las operaciones comerciales: prospectando, calificando y convirtiendo 24/7. Haz clic en el botón a continuación para descargar el documento inmediatamente.
+EN: We've prepared <strong style="color:#0f172a;font-weight:700">the complete document</strong> so you can discover how <strong style="color:#0f172a;font-weight:700">conversational AI</strong> is transforming sales operations: prospecting, qualifying, and converting 24/7. Click the button below to download the document right away.
+
+006
+ES: <i class="fa-solid fa-circle-check text-icqGreen text-base"/> <span>Documento en formato digital PDF disponible de inmediato.</span>
+EN: <i class="fa-solid fa-circle-check text-icqGreen text-base"/> <span>Digital PDF document available immediately.</span>
+
+007
+ES: <i class="fa-solid fa-circle-check text-icqGreen text-base"/> <span>Modelos de implementación y métricas de conversión.</span>
+EN: <i class="fa-solid fa-circle-check text-icqGreen text-base"/> <span>Implementation models and conversion metrics.</span>
+
+008
+ES: <i class="fa-solid fa-file-arrow-down text-lg"/> Descargar Caso de Uso
+EN: <i class="fa-solid fa-file-arrow-down text-lg"/> Download Use Case
+
+009
+ES: <i class="fa-solid fa-arrow-left"/> Ver más Casos de Uso
+EN: <i class="fa-solid fa-arrow-left"/> See More Use Cases
+
+010
+ES: © 2026 ICQ24. Todos los derechos reservados. | Operaciones Inteligentes y Contact Center Cloud
+EN: © 2026 ICQ24. All rights reserved. | Intelligent Operations and Cloud Contact Center

@@ -1,0 +1,633 @@
+TEXTOS EN INGLÉS (EE. UU.) — Agentic Quality Management
+Formato de la ventana de traducción de Odoo · vista: Five9-Agentic-Quality-Management-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="eyebrow">FIVE9 AGENTIC QUALITY MANAGEMENT (AQM)</span>
+EN: <span class="eyebrow">FIVE9 AGENTIC QUALITY MANAGEMENT (AQM)</span>
+
+002
+ES: <span class="text-icqBlue">Agentic Quality Management:</span> Menos auditorías manuales. Más visibilidad, calidad y cumplimiento.
+EN: <span class="text-icqBlue">Agentic Quality Management:</span> Fewer manual audits. More visibility, quality, and compliance.
+
+003
+ES: La mayoría de los Contact Centers solo revisan <strong style="color:#0f172a;font-weight:700">una pequeña muestra de interacciones</strong>, dejando riesgos, errores y oportunidades sin identificar.
+EN: Most contact centers review only <strong style="color:#0f172a;font-weight:700">a small sample of interactions</strong>, leaving risks, errors, and opportunities undetected.
+
+004
+ES: Five9 AQM utiliza <strong style="color:#0263e2;font-weight:700">IA</strong> para analizar automáticamente <strong style="color:#0f172a;font-weight:700">el 100% de las conversaciones</strong>, detecta oportunidades de mejora y fortalece calidad, cumplimiento y desempeño sin aumentar el esfuerzo operativo.
+EN: Five9 AQM uses <strong style="color:#0263e2;font-weight:700">AI</strong> to automatically analyze <strong style="color:#0f172a;font-weight:700">100% of conversations</strong>, uncover improvement opportunities, and strengthen quality, compliance, and performance without adding operational effort.
+
+005
+ES: <span>Descubre cómo escalar calidad con IA</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/>
+EN: <span>Discover how to scale quality with AI</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 Agentic Quality Management (AQM)
+EN: FIVE9 AGENTIC QUALITY MANAGEMENT (AQM)
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Evaluación automática del 100 % de interacciones</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menos auditorías manuales</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Detección temprana de riesgos</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Coaching basado en evidencia</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Automatic evaluation of 100% of interactions</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Fewer manual audits</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Early risk detection</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Evidence-based coaching</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Evaluación automática del 100 % de interacciones</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Automatic evaluation of 100% of interactions</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menos auditorías manuales</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Fewer manual audits</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Detección temprana de riesgos</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Early risk detection</span> </span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Coaching basado en evidencia</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Evidence-based coaching</span> </span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: El verdadero problema no es evaluar calidad. <span class="text-icqBlue">Es no tener visibilidad de lo que realmente ocurre en tu operación</span>
+EN: The real problem isn't evaluating quality. <span class="text-icqBlue">It's not having visibility into what's actually happening in your operation</span>
+
+014
+ES: La mayoría de los líderes de calidad y operaciones enfrentan el mismo desafío:
+EN: Most quality and operations leaders face the same challenge:
+
+015
+ES: Solo se evalúa una pequeña muestra de conversaciones
+EN: Only a small sample of conversations gets evaluated
+
+016
+ES: Los errores se detectan cuando ya impactaron al cliente
+EN: Errors are caught after they've already affected the customer
+
+017
+ES: Los procesos de QA consumen demasiado tiempo operativo
+EN: QA processes take up too much operational time
+
+018
+ES: Existen diferencias entre evaluadores y criterios
+EN: Evaluators apply different criteria
+
+019
+ES: El coaching suele ser reactivo y poco preciso
+EN: Coaching tends to be reactive and imprecise
+
+020
+ES: Los riesgos de cumplimiento pasan desapercibidos
+EN: Compliance risks go unnoticed
+
+021
+ES: Como resultado, las organizaciones toman decisiones con información parcial.
+EN: As a result, organizations make decisions with partial information.
+
+022
+ES: Y cuando solo se analiza una muestra, es imposible comprender el comportamiento real de la operación.
+EN: And when you only analyze a sample, it's impossible to understand how your operation really behaves.
+
+023
+ES: <span>Descubre qué porcentaje de tus conversaciones permanece invisible hoy</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Find out what percentage of your conversations remains invisible today</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+024
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+025
+ES: ¿Qué es <span class="text-icqBlue">Five9 Agentic Quality Management?</span>
+EN: What is <span class="text-icqBlue">Five9 Agentic Quality Management?</span>
+
+026
+ES: <strong class="font-bold text-slate-900">Five9 Agentic Quality Management (AQM)</strong> es una capacidad avanzada de Five9 que combina inteligencia artificial, evaluación automatizada, monitoreo continuo y asistencia contextual para crear <strong class="font-bold text-slate-900">un modelo de calidad dinámico y en tiempo real</strong>.
+EN: <strong class="font-bold text-slate-900">Five9 Agentic Quality Management (AQM)</strong> is an advanced Five9 capability that combines artificial intelligence, automated evaluation, continuous monitoring, and contextual assistance to create <strong class="font-bold text-slate-900">a dynamic, real-time quality model</strong>.
+
+027
+ES: A diferencia de los modelos tradicionales de QA, AQM <strong class="font-bold text-slate-900">no se limita a evaluar conversaciones después de que ocurren</strong>.
+EN: Unlike traditional QA models, AQM <strong class="font-bold text-slate-900">doesn't just evaluate conversations after they happen</strong>.
+
+028 (texto alternativo de imagen)
+ES: Five9 Agentic Quality Management en acción
+EN: Five9 Agentic Quality Management in action
+
+029
+ES: Permite:
+EN: It lets you:
+
+030
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Analizar automáticamente hasta el 100% de las interacciones</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Automatically analyze up to 100% of interactions</span>
+
+031
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Detectar comportamientos que afectan resultados</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Detect behaviors that affect results</span>
+
+032
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Proporcionar asistencia contextual durante la interacción</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Provide contextual assistance during the interaction</span>
+
+033
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Generar alertas para supervisores en tiempo real</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Generate real-time alerts for supervisors</span>
+
+034
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Conectar calidad con desempeño, coaching y optimización operativa</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm sm:text-base font-semibold text-slate-800">Connect quality with performance, coaching, and operational optimization</span>
+
+035
+ES: No es simplemente automatización de QA.
+EN: It's not just QA automation.
+
+036
+ES: Es una nueva forma de gestionar calidad basada en inteligencia operativa continua.
+EN: It's a new way to manage quality, built on continuous operational intelligence.
+
+037
+ES: <span>Explora una nueva forma de gestionar calidad</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Explore a new way to manage quality</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+038
+ES: <span class="eyebrow">FLUJO OPERATIVO</span>
+EN: <span class="eyebrow">OPERATING FLOW</span>
+
+039
+ES: Cómo funciona <span class="text-icqBlue">Five9 AQM</span>
+EN: How <span class="text-icqBlue">Five9 AQM works</span>
+
+040
+ES: De revisar conversaciones a descubrir automáticamente qué necesita atención
+EN: From reviewing conversations to automatically discovering what needs attention
+
+041 (texto alternativo de imagen)
+ES: Evaluación automática del 100 % de las interacciones de voz y canales digitales
+EN: Automatic evaluation of 100% of voice and digital interactions
+
+042 (texto alternativo de imagen)
+ES: Hallazgos detectados automáticamente: riesgos, fricción, conducta y oportunidades
+EN: Automatically detected findings: risks, friction, behavior, and opportunities
+
+043 (texto alternativo de imagen)
+ES: Cola de revisión priorizada por impacto para supervisores
+EN: Review queue prioritized by impact for supervisors
+
+044 (texto alternativo de imagen)
+ES: Plan de coaching basado en evidencia de las interacciones del agente
+EN: Evidence-based coaching plan built from the agent's interactions
+
+045 (texto alternativo de imagen)
+ES: Evolución del puntaje de calidad gracias a la mejora continua
+EN: Quality score trending up through continuous improvement
+
+046
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analiza</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Comprende conversaciones de voz y canales digitales, identificando contexto, comportamiento, cumplimiento y señales relevantes.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analyze</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Understands voice and digital conversations, identifying context, behavior, compliance, and relevant signals.</span> </span>
+
+047
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Detecta</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Encuentra automáticamente comportamientos, riesgos, fricciones y oportunidades que podrían pasar desapercibidos en una revisión manual.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Detect</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Automatically finds behaviors, risks, friction, and opportunities that could go unnoticed in a manual review.</span> </span>
+
+048
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Prioriza</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Ayuda a supervisores y líderes a enfocar su atención en las interacciones que tienen mayor impacto.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Prioritize</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Helps supervisors and leaders focus their attention on the interactions with the greatest impact.</span> </span>
+
+049
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Orienta</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Convierte los hallazgos en recomendaciones y oportunidades de coaching basadas en evidencia.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Guide</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Turns findings into evidence-based recommendations and coaching opportunities.</span> </span>
+
+050
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Mejora</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Utiliza los insights obtenidos para optimizar desempeño, calidad, routing y experiencia de forma continua.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Improve</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Uses the insights gained to continuously optimize performance, quality, routing, and experience.</span> </span>
+
+051
+ES: El resultado es una operación que aprende y mejora constantemente.
+EN: The result is an operation that keeps learning and improving.
+
+052
+ES: <span class="eyebrow text-icqBlue"> CAPACIDADES CLAVE </span>
+EN: <span class="eyebrow text-icqBlue"> KEY CAPABILITIES </span>
+
+053
+ES: Capacidades que transforman la calidad <span class="text-icqBlue">en inteligencia operativa</span>
+EN: Capabilities that turn quality <span class="text-icqBlue">into operational intelligence</span>
+
+054 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+055 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+056
+ES: Evaluación automática
+EN: Automatic evaluation
+
+057
+ES: Analiza interacciones de forma consistente y escalable, ampliando la cobertura mucho más allá del muestreo tradicional.
+EN: Analyzes interactions consistently and at scale, extending coverage far beyond traditional sampling.
+
+058
+ES: Inteligencia conversacional
+EN: Conversational intelligence
+
+059
+ES: Detecta patrones, comportamientos, sentimiento y señales relevantes dentro de las interacciones.
+EN: Detects patterns, behaviors, sentiment, and relevant signals within interactions.
+
+060
+ES: Coaching en tiempo real
+EN: Real-time coaching
+
+061
+ES: Permite identificar oportunidades de intervención mientras la conversación todavía está ocurriendo.
+EN: Identifies intervention opportunities while the conversation is still happening.
+
+062
+ES: Asistencia personalizada para agentes
+EN: Personalized agent assistance
+
+063
+ES: La orientación puede adaptarse a las necesidades y nivel de competencia de cada agente.
+EN: Guidance can adapt to each agent's needs and skill level.
+
+064
+ES: Detección de brechas de conocimiento
+EN: Knowledge gap detection
+
+065
+ES: Identifica dónde el conocimiento disponible no está siendo suficiente y ayuda a encontrar oportunidades de mejora.
+EN: Identifies where available knowledge falls short and helps uncover improvement opportunities.
+
+066
+ES: Alertas para supervisores
+EN: Supervisor alerts
+
+067
+ES: Genera señales sobre situaciones que requieren una intervención inmediata.
+EN: Flags situations that require immediate intervention.
+
+068 (igual)
+ES: AI-Infused Routing
+EN: AI-Infused Routing
+
+069
+ES: Los datos de desempeño pueden alimentar las decisiones de enrutamiento para conectar a los clientes con agentes según sus competencias y desempeño real.
+EN: Performance data can inform routing decisions to connect customers with agents based on their skills and actual performance.
+
+070
+ES: <span class="eyebrow"> SISTEMA DE AUTOOPTIMIZACIÓN </span>
+EN: <span class="eyebrow"> SELF-OPTIMIZING SYSTEM </span>
+
+071
+ES: De la evaluación <span class="text-icqBlue">a la acción</span>
+EN: From evaluation <span class="text-icqBlue">to action</span>
+
+072
+ES: AQM convierte la calidad en un ciclo continuo de mejora
+EN: AQM turns quality into a continuous improvement cycle
+
+073
+ES: La verdadera evolución no está solamente en analizar más conversaciones, sino en utilizar esa inteligencia para actuar sobre la operación.
+EN: The real evolution isn't just analyzing more conversations — it's using that intelligence to act on the operation.
+
+074
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">01</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Interacción </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">01</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Interaction </span>
+
+075
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">02</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Análisis </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">02</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Analysis </span>
+
+076 (igual)
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">03</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Insight </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">03</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Insight </span>
+
+077 (igual)
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">04</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Coaching </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">04</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Coaching </span>
+
+078
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">05</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Mejora </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">05</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Improvement </span>
+
+079
+ES: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">06</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> Nueva interacción </span>
+EN: <span class="w-6 h-6 rounded-full bg-icqBlue text-white text-[11px] font-black flex items-center justify-center shadow-sm mb-2 flex-shrink-0">06</span> <span class="font-bold text-slate-900 text-xs sm:text-sm leading-tight min-h-[2.25rem] flex items-center justify-center"> New interaction </span>
+
+080
+ES: <strong class="text-slate-900 font-extrabold">AQM</strong> se plantea como un sistema de autooptimización, donde los datos de las interacciones ayudan a mejorar la asistencia al agente, el coaching y el routing, creando un ciclo continuo de aprendizaje y mejora de CX y EX.
+EN: <strong class="text-slate-900 font-extrabold">AQM</strong> is designed as a self-optimizing system, where interaction data helps improve agent assistance, coaching, and routing — creating a continuous cycle of learning and improvement for CX and EX.
+
+081
+ES: <span class="eyebrow">OPTIMIZACIÓN Y EFICIENCIA</span>
+EN: <span class="eyebrow">OPTIMIZATION &amp; EFFICIENCY</span>
+
+082
+ES: Lo que Five9 AQM <span class="text-icqBlue">ayuda a eliminar</span>
+EN: What Five9 AQM <span class="text-icqBlue">helps eliminate</span>
+
+083
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Auditorías manuales de alto esfuerzo</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">High-effort manual audits</span>
+
+084
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Cobertura limitada de evaluaciones</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Limited evaluation coverage</span>
+
+085
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Inconsistencias entre evaluadores</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Inconsistencies between evaluators</span>
+
+086
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Problemas de calidad detectados tarde</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Quality issues detected too late</span>
+
+087
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Riesgos de cumplimiento invisibles</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Invisible compliance risks</span>
+
+088
+ES: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Coaching basado en percepciones subjetivas</span>
+EN: <span class="font-bold text-slate-900 text-sm sm:text-base leading-snug">Coaching based on subjective impressions</span>
+
+089
+ES: <span class="eyebrow"> IMPACTO MULTINIVEL </span>
+EN: <span class="eyebrow"> MULTI-LEVEL IMPACT </span>
+
+090
+ES: Impacto en <span class="text-icqBlue">clientes, agentes y operación</span>
+EN: Impact on <span class="text-icqBlue">customers, agents, and operations</span>
+
+091
+ES: Cliente
+EN: Customer
+
+092
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Experiencias más consistentes</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More consistent experiences</span>
+
+093
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos errores durante la atención</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer errors during service</span>
+
+094
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor cumplimiento de estándares de servicio</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater adherence to service standards</span>
+
+095
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejora continua de la experiencia</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Continuous experience improvement</span>
+
+096
+ES: Agente
+EN: Agent
+
+097
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Retroalimentación más objetiva</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More objective feedback</span>
+
+098
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Coaching basado en evidencia</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Evidence-based coaching</span>
+
+099
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor claridad sobre desempeño</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater clarity on performance</span>
+
+100
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Desarrollo más rápido de habilidades</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Faster skill development</span>
+
+101
+ES: Operación
+EN: Operations
+
+102
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Cobertura total de calidad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Full quality coverage</span>
+
+103
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos tiempo dedicado a evaluaciones manuales</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Less time spent on manual evaluations</span>
+
+104
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor control sobre cumplimiento</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater control over compliance</span>
+
+105
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejor capacidad para tomar decisiones operativas</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Better operational decision-making</span>
+
+106 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+107 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+108 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+109 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+110 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+111
+ES: <span class="eyebrow"> KPIS Y RESULTADOS </span>
+EN: <span class="eyebrow"> KPIS &amp; RESULTS </span>
+
+112
+ES: Resultados medibles cuando la calidad <span class="text-icqBlue">evoluciona con IA</span>
+EN: Measurable results when quality <span class="text-icqBlue">evolves with AI</span>
+
+113 (igual)
+ES: 100 %
+EN: 100 %
+
+114
+ES: Interacciones analizadas automáticamente
+EN: Interactions analyzed automatically
+
+115 (igual)
+ES: ↓ 60 %
+EN: ↓ 60 %
+
+116
+ES: Menor esfuerzo en evaluaciones manuales
+EN: Less effort on manual evaluations
+
+117
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↓ Menor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↓ Lower</span>
+
+118
+ES: Riesgo
+EN: Risk
+
+119
+ES: Detección temprana de incumplimientos
+EN: Early detection of non-compliance
+
+120
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↑ Mayor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↑ Higher</span>
+
+121
+ES: Productividad
+EN: Productivity
+
+122
+ES: Equipos de QA más estratégicos
+EN: More strategic QA teams
+
+123
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↑ Mejor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">↑ Better</span>
+
+124 (igual)
+ES: CX
+EN: CX
+
+125
+ES: Mayor visibilidad de fricciones y oportunidades
+EN: Greater visibility into friction and opportunities
+
+126 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+127 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+128
+ES: Five9 AQM convierte la calidad en una capacidad continua de mejora, no en una auditoría periódica.
+EN: Five9 AQM turns quality into a continuous improvement capability, not a periodic audit.
+
+129
+ES: <span>Descubre el potencial de una calidad impulsada por IA</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>Discover the potential of AI-driven quality</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+130
+ES: <span class="eyebrow"> RESUELVE TUS DUDAS </span>
+EN: <span class="eyebrow"> GET YOUR QUESTIONS ANSWERED </span>
+
+131
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Agentic Quality Management</span>
+EN: Frequently asked questions about <span class="text-icqBlue">Agentic Quality Management</span>
+
+132
+ES: <span>¿Qué es Five9 Agentic Quality Management?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Five9 Agentic Quality Management?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+133
+ES: Es una solución de gestión de calidad impulsada por IA que evalúa automáticamente conversaciones de voz y canales digitales para mejorar calidad, cumplimiento y desempeño operativo.
+EN: It's an AI-powered quality management solution that automatically evaluates voice and digital conversations to improve quality, compliance, and operational performance.
+
+134
+ES: <span>¿Cuál es la diferencia entre AQM y un sistema tradicional de Quality Management?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What's the difference between AQM and a traditional Quality Management system?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+135
+ES: AQM utiliza IA para analizar automáticamente el 100 % de las interacciones, mientras que los modelos tradicionales suelen depender de muestras limitadas evaluadas manualmente.
+EN: AQM uses AI to automatically analyze 100% of interactions, while traditional models usually rely on limited samples evaluated manually.
+
+136
+ES: <span>¿Five9 AQM reemplaza a los equipos de calidad?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 AQM replace quality teams?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+137
+ES: No. Automatiza tareas repetitivas para que los equipos de calidad puedan enfocarse en coaching, mejora continua y análisis estratégico.
+EN: No. It automates repetitive tasks so quality teams can focus on coaching, continuous improvement, and strategic analysis.
+
+138
+ES: <span>¿AQM funciona con canales digitales además de voz?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does AQM work with digital channels as well as voice?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+139
+ES: Sí. Puede analizar conversaciones provenientes de voz, chat, mensajería y otros canales digitales soportados por Five9.
+EN: Yes. It can analyze conversations from voice, chat, messaging, and other digital channels supported by Five9.
+
+140
+ES: <span>¿Cómo ayuda AQM a mejorar la experiencia del cliente?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>How does AQM help improve the customer experience?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+141
+ES: Permite detectar patrones de fricción, incumplimientos y oportunidades de mejora de forma temprana, ayudando a mantener experiencias más consistentes y de mayor calidad.
+EN: It detects friction patterns, non-compliance, and improvement opportunities early, helping maintain more consistent, higher-quality experiences.
+
+142
+ES: <span>¿AQM se integra con otras capacidades de Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does AQM integrate with other Five9 capabilities?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+143
+ES: Sí. Se integra con Analytics, AI Agent Assist, Workforce Optimization, Quality Management y el ecosistema omnicanal de Five9.
+EN: Yes. It integrates with Analytics, AI Agent Assist, Workforce Optimization, Quality Management, and the Five9 omnichannel ecosystem.
+
+144
+ES: <span>¿Qué beneficios aporta a la operación?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What benefits does it bring to the operation?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+145
+ES: Mayor cobertura de calidad, menos esfuerzo manual, mejor control de cumplimiento y una visión más completa del desempeño operativo.
+EN: Broader quality coverage, less manual effort, better compliance control, and a more complete view of operational performance.
+
+146 (texto alternativo de imagen)
+ES: Five9 Agentic Quality Management con ICQ24
+EN: Five9 Agentic Quality Management with ICQ24
+
+147
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+148
+ES: Convierte la calidad de tu operación <span class="text-icqBlue">en una ventaja competitiva</span>
+EN: Turn your operation's quality <span class="text-icqBlue">into a competitive advantage</span>
+
+149
+ES: <strong style="color:#ffffff;font-weight:700">En ICQ24</strong> ayudamos a llevar <strong style="color:#ffffff;font-weight:700">AQM</strong> a escenarios reales de Contact Center, alineando sus capacidades de análisis, evaluación y coaching con los procesos, indicadores y <strong style="color:#ffffff;font-weight:700">objetivos de negocio</strong> de cada operación.
+EN: <strong style="color:#ffffff;font-weight:700">At ICQ24</strong>, we help bring <strong style="color:#ffffff;font-weight:700">AQM</strong> into real contact center scenarios, aligning its analysis, evaluation, and coaching capabilities with each operation's processes, metrics, and <strong style="color:#ffffff;font-weight:700">business goals</strong>.
+
+150
+ES: El objetivo no es evaluar más conversaciones por evaluar.
+EN: The goal isn't to evaluate more conversations for the sake of it.
+
+151
+ES: Es entender mejor lo que ocurre, intervenir a tiempo y hacer que cada interacción sea mejor que la anterior.
+EN: It's to better understand what's happening, step in at the right time, and make every interaction better than the last.
+
+152
+ES: <span>Descubre cómo evolucionar tu modelo de calidad</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how to evolve your quality model</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+153
+ES: Five9 Agentic Quality Management Five9 AQM AI Quality Management Quality Management para Contact Centers Evaluación automática de conversaciones Evaluación de calidad impulsada por IA Control de calidad para Contact Centers Coaching basado en inteligencia artificial Monitoreo de calidad omnicanal Quality Assurance Contact Center Análisis automático de interacciones Gestión de calidad con IA Contact Center Compliance Monitoring Customer Experience Quality Management Conversational Intelligence Five9 Intelligent CX Platform
+EN: Five9 Agentic Quality Management Five9 AQM AI Quality Management Quality Management for Contact Centers Automated conversation evaluation AI-powered quality evaluation Contact center quality control AI-based coaching Omnichannel quality monitoring Quality Assurance Contact Center Automated interaction analysis AI quality management Contact Center Compliance Monitoring Customer Experience Quality Management Conversational Intelligence Five9 Intelligent CX Platform

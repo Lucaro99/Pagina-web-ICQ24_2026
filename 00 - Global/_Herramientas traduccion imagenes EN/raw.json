@@ -1,0 +1,58 @@
+[
+ [
+  "<b>Agente:</b> Entiendo, reviso el cobro y le ofrezco un <span class=\"kw b\">cambio de plan</span>.",
+  "<b>Agent:</b> I understand. I'll review the charge and offer you a <span class=\"kw b\">plan change</span>."
+ ],
+ [
+  "<b>Cliente:</b> Tengo un problema con mi <span class=\"kw b\">factura</span> de este mes y quiero <span class=\"kw y\">cancelar</span> el servicio.",
+  "<b>Customer:</b> There's a problem with this month's <span class=\"kw b\">bill</span> and I want to <span class=\"kw y\">cancel</span> my service."
+ ],
+ [
+  "“Me llegó un <mark class=\"b\">cobro doble</mark>… es la <mark>segunda vez</mark>, estoy pensando en <mark class=\"r\">cancelar</mark>.”",
+  "“I got a <mark class=\"b\">double charge</mark>… this is the <mark>second time</mark>. I'm thinking about <mark class=\"r\">canceling</mark>.”"
+ ],
+ [
+  ">8,5<",
+  ">8.5<"
+ ],
+ [
+  ">28/11 · $ 420.000<",
+  ">11/28 · $420,000<"
+ ],
+ [
+  ">6.210<",
+  ">6,210<"
+ ],
+ [
+  ">3.940<",
+  ">3,940<"
+ ],
+ [
+  ">24.580<",
+  ">24,580<"
+ ],
+ [
+  ">12.480<",
+  ">12,480<"
+ ],
+ [
+  ">1.870<",
+  ">1,870<"
+ ],
+ [
+  ">1.248<",
+  ">1,248<"
+ ],
+ [
+  "<span>Feb</span><span>Mar</span><span>Abr</span>",
+  "<span>Feb</span><span>MARZO_X</span><span>Abr</span>"
+ ],
+ [
+  ">#A-20931 · 28/11<",
+  ">#A-20931 · 11/28<"
+ ],
+ [
+  ">28/11 · 09:02<",
+  ">11/28 · 9:02 a.m.<"
+ ]
+]

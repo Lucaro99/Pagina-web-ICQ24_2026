@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>AA_Flujo_Analiza</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<link rel="stylesheet" href="flujos.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="1300" data-seq-step="500">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win" style="left:60px;top:230px;width:900px">
+    <div class="win-h" style="margin-bottom:18px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-brain"></i></div><h3>Conversation analysis<small>Intent and context detected</small></h3></div>
+    </div>
+    <div class="hl" style="font-size:24px;font-weight:500;line-height:1.45">
+      “I got a <mark class="b">double charge</mark>… this is the <mark>second time</mark>. I'm thinking about <mark class="r">canceling</mark>.”
+    </div>
+    <div class="li" data-seq="0"><span class="i"><i class="fa-solid fa-bullseye"></i></span><div><b>Intent</b><small>Billing complaint</small></div><span class="tag">Billing</span></div>
+    <div class="li" data-seq="1"><span class="i y"><i class="fa-solid fa-face-frown"></i></span><div><b>Sentiment</b><small>Upset customer</small></div><span class="tag yellow">Negative</span></div>
+    <div class="li" data-seq="2"><span class="i r"><i class="fa-solid fa-triangle-exclamation"></i></span><div><b>Risk</b><small>Possible cancellation</small></div><span class="tag" style="background:#fdecea;color:#c2321f;border-color:#f8c9c3">High</span></div>
+  </div>
+  <div class="card fl" style="left:940px;top:40px;width:430px;display:flex;align-items:center;gap:24px">
+    <svg width="150" height="150" viewBox="0 0 150 150" style="flex-shrink:0">
+      <circle cx="75" cy="75" r="60" stroke="#e8eef8" stroke-width="18" fill="none"/>
+      <circle cx="75" cy="75" r="60" stroke="#0263e2" stroke-width="18" fill="none" stroke-linecap="round" stroke-dasharray="354 377" transform="rotate(-90 75 75)"/>
+      <text x="75" y="86" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="32" fill="#0f172a">94%</text>
+    </svg>
+    <div class="t-title" style="line-height:1.2">AI<br/>confidence</div>
+  </div>
+  <div class="card fl" style="left:960px;top:880px;width:410px;display:flex;gap:22px;align-items:center">
+    <div class="ico md" style="background:var(--green)"><i class="fa-solid fa-bolt"></i></div>
+    <div><div class="t-title">While they talk</div><div class="t-sub">Without waiting for month-end</div></div>
+  </div>
+</div>
+</body>
+<script src="anim.js"></script>
+</html>

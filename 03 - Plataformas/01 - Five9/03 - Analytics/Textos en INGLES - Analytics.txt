@@ -1,0 +1,533 @@
+TEXTOS EN INGLÉS (EE. UU.) — Analytics
+Formato de la ventana de traducción de Odoo · vista: Five9-Analytics-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="eyebrow">FIVE9 ANALYTICS</span>
+EN: <span class="eyebrow">FIVE9 ANALYTICS</span>
+
+002
+ES: <span class="text-icqBlue">Five9 Analytics:</span> Convierte conversaciones en decisiones operativas que mejoran CX y operaciones.
+EN: <span class="text-icqBlue">Five9 Analytics:</span> Turn conversations into operational decisions that improve CX and operations.
+
+003
+ES: Muchos Contact Centers tienen datos, pero <strong class="text-slate-900 font-bold">no visibilidad accionable</strong>.
+EN: Many contact centers have data, but <strong class="text-slate-900 font-bold">not actionable visibility</strong>.
+
+004
+ES: Five9 Analytics permite analizar <strong style="color:#0f172a;font-weight:700">100% de las interacciones</strong> de voz y canales digitales para entender por qué contactan tus clientes, dónde se generan fricciones y qué acciones priorizar para reducir AHT, <strong style="color:#0263e2;font-weight:700">elevar CSAT</strong> y optimizar la operación.
+EN: Five9 Analytics lets you analyze <strong style="color:#0f172a;font-weight:700">100% of voice and digital interactions</strong> to understand why your customers contact you, where friction occurs, and which actions to prioritize to reduce AHT, <strong style="color:#0263e2;font-weight:700">raise CSAT</strong>, and optimize the operation.
+
+005
+ES: <span>Descubre qué dicen realmente tus clientes</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover what your customers are really saying</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 Analytics Speech and Interaction Analytics para Contact Center
+EN: Five9 Analytics: speech and interaction analytics for the contact center
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Análisis de voz y canales digitales en un solo modelo</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Identificación automática de motivos de contacto</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Insights accionables para reducir AHT y mejorar CSAT</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Visibilidad operativa en tiempo real</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Voice and digital channel analysis in a single model</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Automatic identification of contact reasons</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Actionable insights to reduce AHT and improve CSAT</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Real-time operational visibility</span> </span>
+
+008
+ES: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Análisis de voz y canales digitales en un solo modelo</span>
+EN: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Voice and digital channel analysis in a single model</span>
+
+009
+ES: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Identificación automática de motivos de contacto</span>
+EN: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Automatic identification of contact reasons</span>
+
+010
+ES: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Insights accionables para reducir AHT y mejorar CSAT</span>
+EN: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Actionable insights to reduce AHT and improve CSAT</span>
+
+011
+ES: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Visibilidad operativa en tiempo real</span>
+EN: <i class="fa-solid fa-check text-icqBlue text-xs flex-shrink-0" aria-hidden="true"/> <span>Real-time operational visibility</span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: Cuando existen datos, pero no <span class="text-icqBlue">visibilidad real de la operación</span>
+EN: When you have data, but no <span class="text-icqBlue">real visibility into the operation</span>
+
+014
+ES: Muchas organizaciones cuentan con grandes volúmenes de información, pero enfrentan el mismo problema:
+EN: Many organizations have large volumes of information, yet face the same problem:
+
+015
+ES: KPIs dispersos entre herramientas y canales
+EN: KPIs scattered across tools and channels
+
+016
+ES: Análisis basados en muestras limitadas
+EN: Analysis based on limited samples
+
+017
+ES: Dificultad para identificar causas raíz
+EN: Difficulty identifying root causes
+
+018
+ES: Decisiones reactivas y tardías
+EN: Reactive, late decisions
+
+019
+ES: Poca conexión entre datos, acciones y resultados
+EN: Little connection between data, actions, and results
+
+020
+ES: Sin un modelo integrado, los datos se quedan en reportes y <strong class="text-slate-900 font-bold">no generan impacto real</strong>.
+EN: Without an integrated model, data stays in reports and <strong class="text-slate-900 font-bold">never creates real impact</strong>.
+
+021
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+022
+ES: ¿Qué es <span class="text-icqBlue">Five9 Analytics?</span>
+EN: What is <span class="text-icqBlue">Five9 Analytics?</span>
+
+023 (texto alternativo de imagen)
+ES: Five9 Analytics Dashboard y Visualización Operativa en Acción
+EN: Five9 Analytics dashboard and operational visualization in action
+
+024
+ES: <strong class="text-slate-900 font-bold">Five9 Analytics</strong> es la capacidad de <strong class="text-slate-900 font-bold">Five9</strong> que combina <strong class="text-slate-900 font-bold">Speech Analytics, Interaction Analytics y Reporting</strong> para analizar automáticamente interacciones omnicanal mediante IA y NLP.
+EN: <strong class="text-slate-900 font-bold">Five9 Analytics</strong> is the capability of <strong class="text-slate-900 font-bold">Five9</strong> that combines <strong class="text-slate-900 font-bold">Speech Analytics, Interaction Analytics, and Reporting</strong> to automatically analyze omnichannel interactions using AI and NLP.
+
+025
+ES: Conecta <strong class="text-slate-900 font-bold">voz del cliente</strong>, <strong class="text-slate-900 font-bold">desempeño del agente</strong> y <strong class="text-slate-900 font-bold">métricas operativas</strong> en un único modelo analítico para convertir información en decisiones accionables.
+EN: It connects <strong class="text-slate-900 font-bold">the voice of the customer</strong>, <strong class="text-slate-900 font-bold">agent performance</strong>, and <strong class="text-slate-900 font-bold">operational metrics</strong> in a single analytics model to turn information into actionable decisions.
+
+026
+ES: No es solo visualización de datos.
+EN: It's not just data visualization.
+
+027
+ES: Es inteligencia aplicada a la operación del Contact Center.
+EN: It's intelligence applied to contact center operations.
+
+028
+ES: <span>Evalúa la visibilidad real de los motivos de contacto en tu operación</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Assess how much real visibility you have into contact reasons in your operation</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+029
+ES: <span class="eyebrow">FLUJO ANALÍTICO OPERATIVO</span>
+EN: <span class="eyebrow">OPERATIONAL ANALYTICS FLOW</span>
+
+030
+ES: Cómo funciona <span class="text-icqBlue">Five9 Analytics</span>
+EN: How <span class="text-icqBlue">Five9 Analytics works</span>
+
+031
+ES: De conversaciones aisladas a inteligencia operativa
+EN: From isolated conversations to operational intelligence
+
+032
+ES: Five9 Analytics captura y procesa todas las interacciones para:
+EN: Five9 Analytics captures and processes every interaction to:
+
+033 (texto alternativo de imagen)
+ES: Analiza conversaciones de voz y canales digitales
+EN: Analyze voice and digital conversations
+
+034 (texto alternativo de imagen)
+ES: Detecta tendencias, comportamientos y desviaciones
+EN: Detect trends, behaviors, and deviations
+
+035 (texto alternativo de imagen)
+ES: Identifica causas raíz que impactan AHT, CSAT y FCR
+EN: Identify root causes that impact AHT, CSAT, and FCR
+
+036 (texto alternativo de imagen)
+ES: Monitorea la operación en tiempo real
+EN: Monitor the operation in real time
+
+037 (texto alternativo de imagen)
+ES: Prioriza acciones de mejora continua en CX y eficiencia
+EN: Prioritize continuous improvement actions for CX and efficiency
+
+038
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analiza conversaciones de voz y canales digitales</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analyze voice and digital conversations</span> </span>
+
+039
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Detecta tendencias, comportamientos y desviaciones</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Detect trends, behaviors, and deviations</span> </span>
+
+040
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Identifica causas raíz que impactan AHT, CSAT y FCR</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Identify root causes that impact AHT, CSAT, and FCR</span> </span>
+
+041
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Monitorea la operación en tiempo real</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Monitor the operation in real time</span> </span>
+
+042
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Prioriza acciones de mejora continua en CX y eficiencia</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Prioritize continuous improvement actions for CX and efficiency</span> </span>
+
+043
+ES: El resultado: pasar de reportes descriptivos a una gestión basada en insights accionables.
+EN: The result: moving from descriptive reports to insight-driven management.
+
+044
+ES: <span class="eyebrow">CAPACIDADES CLAVE</span>
+EN: <span class="eyebrow">KEY CAPABILITIES</span>
+
+045
+ES: Capacidades que convierten <span class="text-icqBlue">conversaciones en insights</span>
+EN: Capabilities that turn <span class="text-icqBlue">conversations into insights</span>
+
+046 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+047 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+048 (igual)
+ES: Speech Analytics
+EN: Speech Analytics
+
+049
+ES: Análisis automático de llamadas para identificar temas, sentimiento, riesgos y oportunidades.
+EN: Automatic call analysis to identify topics, sentiment, risks, and opportunities.
+
+050
+ES: Interaction Analytics omnicanal
+EN: Omnichannel Interaction Analytics
+
+051
+ES: Visibilidad equivalente en chat, email y canales digitales.
+EN: The same visibility across chat, email, and digital channels.
+
+052
+ES: Detección de motivos de contacto
+EN: Contact reason detection
+
+053
+ES: Identificación precisa de por qué contactan los clientes y qué procesos generan fricción.
+EN: Precise identification of why customers reach out and which processes create friction.
+
+054
+ES: Alertas y monitoreo inteligente
+EN: Smart alerts and monitoring
+
+055
+ES: Detección temprana de desviaciones, riesgos o tendencias negativas.
+EN: Early detection of deviations, risks, or negative trends.
+
+056
+ES: Integración con calidad y desempeño
+EN: Integration with quality and performance
+
+057
+ES: Conexión directa con Quality Management, coaching y KPIs operativos.
+EN: Direct connection to Quality Management, coaching, and operational KPIs.
+
+058
+ES: <span class="eyebrow text-icqBlue">VISIBILIDAD OPERATIVA</span>
+EN: <span class="eyebrow text-icqBlue">OPERATIONAL VISIBILITY</span>
+
+059
+ES: La falta de visibilidad operativa que <span class="text-icqBlue">Five9 Analytics elimina</span>
+EN: The lack of operational visibility that <span class="text-icqBlue">Five9 Analytics eliminates</span>
+
+060
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Desconocimiento de las causas reales de contacto</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Not knowing the real reasons for contact</span>
+
+061
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Mejora lenta por falta de evidencia confiable</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Slow improvement due to a lack of reliable evidence</span>
+
+062
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Riesgos de cumplimiento detectados tarde</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Compliance risks detected too late</span>
+
+063
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Decisiones basadas en intuición</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Decisions based on gut feeling</span>
+
+064
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Dificultad para priorizar automatización o mejoras</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Difficulty prioritizing automation or improvements</span>
+
+065
+ES: <span class="eyebrow"> BENEFICIOS ESTRATÉGICOS </span>
+EN: <span class="eyebrow"> STRATEGIC BENEFITS </span>
+
+066
+ES: Beneficios estratégicos <span class="text-icqBlue">para tu operación</span>
+EN: Strategic benefits <span class="text-icqBlue">for your operation</span>
+
+067
+ES: Experiencia del Cliente
+EN: Customer Experience
+
+068
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Identificación temprana de fricciones</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Early identification of friction</span>
+
+069
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejora continua del journey</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Continuous journey improvement</span>
+
+070
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Incremento sostenido de CSAT y FCR</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Sustained increase in CSAT and FCR</span>
+
+071
+ES: Operación
+EN: Operations
+
+072
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reducción de contactos repetitivos</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer repeat contacts</span>
+
+073
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Priorización correcta de automatización</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Smarter automation priorities</span>
+
+074
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Enfoque operativo más eficiente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>A more efficient operational focus</span>
+
+075
+ES: Dirección e IT
+EN: Leadership &amp; IT
+
+076
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Visibilidad real de la voz del cliente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Real visibility into the voice of the customer</span>
+
+077
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Decisiones basadas en evidencia</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Evidence-based decisions</span>
+
+078
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor control y previsibilidad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater control and predictability</span>
+
+079 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+080 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+081 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+082 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+083 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+084
+ES: <span class="eyebrow"> KPIS Y RESULTADOS </span>
+EN: <span class="eyebrow"> KPIS &amp; RESULTS </span>
+
+085
+ES: Resultados medibles cuando la analítica <span class="text-icqBlue">se usa correctamente</span>
+EN: Measurable results when analytics <span class="text-icqBlue">is used the right way</span>
+
+086
+ES: En implementaciones enterprise, la analítica avanzada suele generar*:
+EN: In enterprise implementations, advanced analytics typically delivers*:
+
+087 (igual)
+ES: 10–30 %
+EN: 10–30 %
+
+088
+ES: de reducción
+EN: reduction
+
+089
+ES: en contactos repetitivos
+EN: in repeat contacts
+
+090
+ES: Mejoras sostenidas
+EN: Sustained improvements
+
+091
+ES: en CSAT y FCR
+EN: in CSAT and FCR
+
+092
+ES: Identificación más rápida
+EN: Faster identification
+
+093
+ES: de causas raíz
+EN: of root causes
+
+094
+ES: Reducción de riesgos
+EN: Reduced
+
+095
+ES: operativos y de cumplimiento
+EN: operational and compliance risks
+
+096
+ES: Mayor efectividad
+EN: Greater effectiveness
+
+097
+ES: en programas de mejora continua
+EN: in continuous improvement programs
+
+098 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+099 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+100
+ES: *Rangos orientativos; el impacto depende del alcance y la adopción.
+EN: *Indicative ranges; impact depends on scope and adoption.
+
+101
+ES: Five9 Analytics convierte la información en un activo estratégico, no en reportes aislados.
+EN: Five9 Analytics turns information into a strategic asset, not isolated reports.
+
+102
+ES: <span>Descubre cómo transformar datos en resultados</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>Discover how to turn data into results</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+103
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+104
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Analítica IA</span>
+EN: Frequently asked questions about <span class="text-icqBlue">AI Analytics</span>
+
+105
+ES: <span>¿Qué es Five9 Analytics?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Five9 Analytics?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+106
+ES: Five9 Analytics utiliza Speech Analytics, Interaction Analytics y NLP para analizar conversaciones omnicanal y generar insights operativos.
+EN: Five9 Analytics uses Speech Analytics, Interaction Analytics, and NLP to analyze omnichannel conversations and generate operational insights.
+
+107
+ES: <span>¿Qué analiza Five9 Analytics?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What does Five9 Analytics analyze?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+108
+ES: Analiza llamadas, chats, emails y otros canales digitales para identificar intención, sentimiento y causas raíz.
+EN: It analyzes calls, chats, emails, and other digital channels to identify intent, sentiment, and root causes.
+
+109
+ES: <span>¿Five9 Analytics utiliza inteligencia artificial?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 Analytics use artificial intelligence?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+110
+ES: Sí. Utiliza IA y procesamiento de lenguaje natural para automatizar análisis conversacional.
+EN: Yes. It uses AI and natural language processing to automate conversation analysis.
+
+111
+ES: <span>¿Qué beneficios ofrece implementar Speech Analytics?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are the benefits of implementing Speech Analytics?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+112
+ES: Ayuda a reducir AHT, mejorar CSAT, identificar riesgos y optimizar decisiones operativas.
+EN: It helps reduce AHT, improve CSAT, identify risks, and optimize operational decisions.
+
+113
+ES: <span>¿Five9 Analytics se integra con otras capacidades de Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 Analytics integrate with other Five9 capabilities?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+114
+ES: Sí. Se integra con Quality Management, WFO, Omnicanal, Agent Assist e IVAs.
+EN: Yes. It integrates with Quality Management, WFO, Omnichannel, Agent Assist, and IVAs.
+
+115 (texto alternativo de imagen)
+ES: Five9 Analytics con ICQ24
+EN: Five9 Analytics with ICQ24
+
+116
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+117
+ES: Five9 Analytics <span class="text-icqBlue">con ICQ24</span>
+EN: Five9 Analytics <span class="text-icqBlue">with ICQ24</span>
+
+118
+ES: Insights diseñados para accionar, no solo para reportar
+EN: Insights designed for action, not just reporting
+
+119
+ES: En ICQ24 no solo habilitamos dashboards.
+EN: At ICQ24, we don't just enable dashboards.
+
+120
+ES: Diseñamos modelos de analítica con IA alineados a procesos, KPIs y <strong style="color:#ffffff;font-weight:700">objetivos de negocio</strong>, conectando datos con <strong style="color:#ffffff;font-weight:700">decisiones reales</strong> en la operación.
+EN: We design AI-powered analytics models aligned with processes, KPIs, and <strong style="color:#ffffff;font-weight:700">business goals</strong>, connecting data to <strong style="color:#ffffff;font-weight:700">real operational decisions</strong>.
+
+121
+ES: El objetivo es claro: menos intuición, más decisiones basadas en datos.
+EN: The goal is clear: less guesswork, more data-driven decisions.
+
+122
+ES: <span>Agenda una demo personalizada de Five9 Analytics</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Schedule a personalized Five9 Analytics demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+123
+ES: ¿Qué es Five9 Analytics?
+EN: What is Five9 Analytics?
+
+124
+ES: Five9 Analytics utiliza Speech Analytics, Interaction Analytics y NLP para analizar conversaciones omnicanal y generar insights operativos en Contact Centers enterprise.
+EN: Five9 Analytics uses Speech Analytics, Interaction Analytics, and NLP to analyze omnichannel conversations and generate operational insights for enterprise contact centers.
+
+125
+ES: ¿Para qué sirve Speech Analytics en Contact Center?
+EN: What is Speech Analytics used for in a contact center?
+
+126
+ES: Permite analizar el 100% de las llamadas y canales digitales, detectar motivos de contacto, reducir AHT y mejorar CSAT basándose en evidencia.
+EN: It lets you analyze 100% of calls and digital channels, detect contact reasons, reduce AHT, and improve CSAT based on evidence.
+
+127
+ES: ¿Cómo ayuda Five9 Analytics a reducir causas de fricción?
+EN: How does Five9 Analytics help reduce sources of friction?
+
+128
+ES: Identifica causas raíz de contacto repetitivo, evalúa sentimiento e intención, y prioriza oportunidades de automatización e iniciativas de calidad.
+EN: It identifies the root causes of repeat contacts, evaluates sentiment and intent, and prioritizes automation opportunities and quality initiatives.

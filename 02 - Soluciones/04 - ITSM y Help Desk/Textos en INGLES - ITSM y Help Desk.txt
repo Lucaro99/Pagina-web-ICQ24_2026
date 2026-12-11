@@ -1,0 +1,737 @@
+TEXTOS EN INGLÉS (EE. UU.) — ITSM y Help Desk
+Formato de la ventana de traducción de Odoo · vista: soluciones-itsm-mesa-de-ayuda-gestion-proyectos-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="hero-eyebrow">ITSM · MESA DE AYUDA · GESTIÓN DE PROYECTOS</span>
+EN: <span class="hero-eyebrow">ITSM · HELP DESK · PROJECT MANAGEMENT</span>
+
+002
+ES: Transforma la forma en que tu organización gestiona servicios, soporte y proyectos <span class="accent">con mayor control y visibilidad.</span>
+EN: Transform how your organization manages services, support, and projects <span class="accent">with greater control and visibility.</span>
+
+003
+ES: Integra <strong style="color:#0f172a;font-weight:700">la gestión de servicios TI, Mesa de Ayuda y proyectos</strong> en flujos de trabajo conectados. Con <strong style="color:#0263e2;font-weight:700">Atlassian</strong>, automatiza procesos, mejora la colaboración y <strong style="color:#0f172a;font-weight:700">gana visibilidad</strong> sobre las prioridades, el desempeño y los resultados de tu operación.
+EN: Bring <strong style="color:#0f172a;font-weight:700">IT service management, help desk, and projects</strong> together in connected workflows. With <strong style="color:#0263e2;font-weight:700">Atlassian</strong>, automate processes, improve collaboration, and <strong style="color:#0f172a;font-weight:700">gain visibility</strong> into your operation's priorities, performance, and results.
+
+004
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimiza tu operación
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimize your operation
+
+005
+ES: Explora Atlassian  →
+EN: Explore Atlassian →
+
+006 (texto alternativo de imagen)
+ES: Gestión de servicios TI, mesa de ayuda y proyectos
+EN: IT service management, help desk, and project management
+
+007
+ES: <span class="eyebrow">RETOS DE SERVICIOS Y GESTIÓN DEL TRABAJO</span>
+EN: <span class="eyebrow">SERVICE &amp; WORK MANAGEMENT CHALLENGES</span>
+
+008
+ES: Cuando el trabajo se dispersa, <span class="accent">la organización pierde capacidad de avanzar.</span>
+EN: When work gets scattered, <span class="accent">your organization loses its ability to move forward.</span>
+
+009
+ES: Solicitudes, proyectos y procesos <strong style="color:#0f172a;font-weight:700">gestionados de forma aislada</strong> generan fricción, dificultan el seguimiento y limitan la capacidad de respuesta. Sin <strong style="color:#0f172a;font-weight:700">visibilidad, prioridades claras y equipos conectados</strong>, la operación pierde <strong style="color:#0f172a;font-weight:700">eficiencia y control</strong>.
+EN: Requests, projects, and processes <strong style="color:#0f172a;font-weight:700">managed in isolation</strong> create friction, make follow-up harder, and limit responsiveness. Without <strong style="color:#0f172a;font-weight:700">visibility, clear priorities, and connected teams</strong>, the operation loses <strong style="color:#0f172a;font-weight:700">efficiency and control</strong>.
+
+010 (igual)
+ES: 01
+EN: 01
+
+011
+ES: Solicitudes sin seguimiento.
+EN: Requests without follow-up.
+
+012 (igual)
+ES: 02
+EN: 02
+
+013
+ES: Backlog de soporte y tiempos de resolución elevados.
+EN: Support backlog and long resolution times.
+
+014 (igual)
+ES: 03
+EN: 03
+
+015
+ES: Procesos manuales y repetitivos.
+EN: Manual, repetitive processes.
+
+016 (igual)
+ES: 04
+EN: 04
+
+017
+ES: Proyectos sin visibilidad.
+EN: Projects without visibility.
+
+018 (igual)
+ES: 05
+EN: 05
+
+019
+ES: Equipos y áreas desconectadas.
+EN: Disconnected teams and departments.
+
+020 (igual)
+ES: 06
+EN: 06
+
+021
+ES: Información y conocimiento dispersos.
+EN: Scattered information and knowledge.
+
+022 (igual)
+ES: 07
+EN: 07
+
+023
+ES: Prioridades y dependencias poco claras.
+EN: Unclear priorities and dependencies.
+
+024 (igual)
+ES: 08
+EN: 08
+
+025
+ES: Falta de trazabilidad del trabajo.
+EN: No traceability of work.
+
+026 (igual)
+ES: <span class="eyebrow">ITSM · WORK MANAGEMENT · ATLASSIAN</span>
+EN: <span class="eyebrow">ITSM · WORK MANAGEMENT · ATLASSIAN</span>
+
+027
+ES: Un ecosistema de trabajo que conecta <span class="accent">servicio, ejecución y conocimiento.</span>
+EN: A work ecosystem that connects <span class="accent">service, execution, and knowledge.</span>
+
+028
+ES: Integramos el <strong>ecosistema Atlassian</strong> para estructurar la <strong>gestión de servicios TI</strong>, optimizar la <strong>mesa de ayuda</strong>, organizar proyectos y conectar equipos. Desde la atención de solicitudes y soporte interno hasta las iniciativas de negocio, articulamos procesos, información y colaboración para mejorar la <strong>visibilidad y el control de la operación</strong>.
+EN: We integrate the <strong>Atlassian ecosystem</strong> to structure <strong>IT service management</strong>, optimize your <strong>help desk</strong>, organize projects, and connect teams. From handling requests and internal support to business initiatives, we bring processes, information, and collaboration together to improve <strong>visibility and control across the operation</strong>.
+
+029
+ES: A través de <strong>Atlassian System of Work</strong>, conectamos la planificación, el servicio, la ejecución y el conocimiento con soluciones como <strong>Jira Service Management, Jira, Confluence y Rovo</strong>.
+EN: With the <strong>Atlassian System of Work</strong>, we connect planning, service, execution, and knowledge through solutions like <strong>Jira Service Management, Jira, Confluence, and Rovo</strong>.
+
+030
+ES: Descubre Atlassian System of Work  →
+EN: Discover the Atlassian System of Work →
+
+031 (texto alternativo de imagen)
+ES: Equipo ICQ24 conectando servicio, ejecución y conocimiento
+EN: ICQ24 team connecting service, execution, and knowledge
+
+032
+ES: <span class="eyebrow">GESTIÓN DE SERVICIOS TI · HELP DESK · SERVICE DESK</span>
+EN: <span class="eyebrow">IT SERVICE MANAGEMENT · HELP DESK · SERVICE DESK</span>
+
+033
+ES: Gestiona servicios TI y solicitudes <span class="accent">con mayor control y trazabilidad.</span>
+EN: Manage IT services and requests <span class="accent">with greater control and traceability.</span>
+
+034
+ES: Optimiza tu <strong style="color:#0f172a;font-weight:700">mesa de ayuda, Help Desk o Service Desk</strong> con <strong style="color:#0f172a;font-weight:700">una gestión estructurada de servicios de TI</strong>. Centraliza solicitudes e incidentes, organiza prioridades, <strong style="color:#0f172a;font-weight:700">controla SLA</strong> y conecta usuarios, agentes y equipos técnicos para mejorar la atención, la trazabilidad y <strong style="color:#0f172a;font-weight:700">los tiempos de resolución</strong>.
+EN: Optimize your <strong style="color:#0f172a;font-weight:700">help desk or service desk</strong> with <strong style="color:#0f172a;font-weight:700">structured IT service management</strong>. Centralize requests and incidents, organize priorities, <strong style="color:#0f172a;font-weight:700">track SLAs</strong>, and connect users, agents, and technical teams to improve service, traceability, and <strong style="color:#0f172a;font-weight:700">resolution times</strong>.
+
+035
+ES: ¿Qué puedes gestionar?
+EN: What can you manage?
+
+036
+ES: <span class="fl-icon"><i class="fa-solid fa-ticket" aria-hidden="true"/></span><span>Incidentes y solicitudes de servicio.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-ticket" aria-hidden="true"/></span><span>Incidents and service requests.</span>
+
+037
+ES: <span class="fl-icon"><i class="fa-solid fa-stopwatch" aria-hidden="true"/></span><span>SLA, prioridades y escalamiento.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-stopwatch" aria-hidden="true"/></span><span>SLAs, priorities, and escalation.</span>
+
+038
+ES: <span class="fl-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"/></span><span>Problemas y análisis de recurrencias.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"/></span><span>Problems and recurrence analysis.</span>
+
+039
+ES: <span class="fl-icon"><i class="fa-solid fa-code-pull-request" aria-hidden="true"/></span><span>Cambios y aprobaciones.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-code-pull-request" aria-hidden="true"/></span><span>Changes and approvals.</span>
+
+040
+ES: <span class="fl-icon"><i class="fa-solid fa-laptop" aria-hidden="true"/></span><span>Activos y contexto de los servicios.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-laptop" aria-hidden="true"/></span><span>Assets and service context.</span>
+
+041
+ES: <span class="fl-icon"><i class="fa-solid fa-book" aria-hidden="true"/></span><span>Autoservicio y conocimiento.</span>
+EN: <span class="fl-icon"><i class="fa-solid fa-book" aria-hidden="true"/></span><span>Self-service and knowledge.</span>
+
+042
+ES: Con <strong>Jira Service Management</strong>, transforma tu mesa de ayuda en un Service Desk conectado. Centraliza la gestión de tickets, organiza los flujos de atención, automatiza tareas e incorpora capacidades de inteligencia artificial para facilitar la gestión, el seguimiento y la resolución de solicitudes.
+EN: With <strong>Jira Service Management</strong>, turn your help desk into a connected service desk. Centralize ticket management, organize service workflows, automate tasks, and add artificial intelligence capabilities to simplify request management, tracking, and resolution.
+
+043
+ES: Mejora tu Service Desk  →
+EN: Improve your service desk →
+
+044
+ES: Explora Jira Service Management
+EN: Explore Jira Service Management
+
+045
+ES: <span class="eyebrow">ANTES Y DESPUÉS · HELP DESK</span>
+EN: <span class="eyebrow">BEFORE &amp; AFTER · HELP DESK</span>
+
+046
+ES: De un Help Desk reactivo <span class="accent">a una mesa de ayuda conectada y eficiente.</span>
+EN: From a reactive help desk <span class="accent">to a connected, efficient service desk.</span>
+
+047
+ES: Una mesa de ayuda eficiente no se limita a recibir y cerrar tickets. Conecta solicitudes, información, prioridades y equipos para resolver con mayor contexto, trazabilidad y control.
+EN: An efficient help desk does more than receive and close tickets. It connects requests, information, priorities, and teams to resolve issues with more context, traceability, and control.
+
+048
+ES: Sin una gestión conectada
+EN: Without connected management
+
+049
+ES: Solicitudes dispersas entre correos y chats.
+EN: Requests scattered across email and chat.
+
+050
+ES: Asignaciones y seguimientos manuales.
+EN: Manual assignments and follow-ups.
+
+051
+ES: Prioridades sin contexto.
+EN: Priorities without context.
+
+052
+ES: Información y soluciones dispersas.
+EN: Scattered information and solutions.
+
+053
+ES: Escalaciones que dependen de las personas.
+EN: Escalations that depend on individuals.
+
+054
+ES: Poco control de SLA y backlog.
+EN: Little control over SLAs and backlog.
+
+055
+ES: Con Atlassian
+EN: With Atlassian
+
+056
+ES: Solicitudes centralizadas y trazables.
+EN: Centralized, traceable requests.
+
+057
+ES: Colas, prioridades y responsables definidos.
+EN: Defined queues, priorities, and owners.
+
+058
+ES: Seguimiento de SLA y automatización.
+EN: SLA tracking and automation.
+
+059
+ES: Conocimiento accesible durante la atención.
+EN: Knowledge accessible while serving users.
+
+060
+ES: Contexto de servicios, activos y cambios.
+EN: Context on services, assets, and changes.
+
+061
+ES: IA para apoyar el análisis y la resolución.
+EN: AI to support analysis and resolution.
+
+062
+ES: Una mesa de ayuda más organizada, un Help Desk con mayor trazabilidad y equipos con más capacidad para resolver.
+EN: A more organized help desk, greater traceability, and teams with more capacity to resolve issues.
+
+063
+ES: Transforma tu mesa de ayuda  →
+EN: Transform your help desk →
+
+064 (igual)
+ES: <span class="eyebrow">ENTERPRISE SERVICE MANAGEMENT · TEAMWORK GRAPH</span>
+EN: <span class="eyebrow">ENTERPRISE SERVICE MANAGEMENT · TEAMWORK GRAPH</span>
+
+065
+ES: Conecta los servicios, las personas <span class="accent">y el trabajo de toda tu organización.</span>
+EN: Connect services, people, <span class="accent">and work across your entire organization.</span>
+
+066
+ES: Extiende la gestión de servicios <strong style="color:#0f172a;font-weight:700">más allá de TI</strong>. Conecta <strong style="color:#0f172a;font-weight:700">solicitudes, equipos, información y procesos</strong> de diferentes áreas para facilitar la colaboración, mejorar la trazabilidad y dar contexto al trabajo de <strong style="color:#0f172a;font-weight:700">toda la empresa</strong>.
+EN: Extend service management <strong style="color:#0f172a;font-weight:700">beyond IT</strong>. Connect <strong style="color:#0f172a;font-weight:700">requests, teams, information, and processes</strong> from different departments to make collaboration easier, improve traceability, and give context to work <strong style="color:#0f172a;font-weight:700">across the company</strong>.
+
+067
+ES: Gestión de servicios para toda la empresa
+EN: Service management for the entire company
+
+068 (etiqueta para lectores de pantalla (no se ve))
+ES: Teamwork Graph: relaciones entre áreas, personas, solicitudes y proyectos
+EN: Teamwork Graph: relationships between departments, people, requests, and projects
+
+069 (igual)
+ES: <span class="tg-center" aria-hidden="true">Teamwork<br/>Graph</span>
+EN: <span class="tg-center" aria-hidden="true">Teamwork<br/>Graph</span>
+
+070
+ES: <i class="fa-solid fa-user-plus" aria-hidden="true"/>Recursos Humanos
+EN: <i class="fa-solid fa-user-plus" aria-hidden="true"/>Human Resources
+
+071
+ES: <span class="tg-node is-on" data-area="0" style="--x:17%;--y:9%;--mx:18%;--my:9.5%"><i class="fa-solid fa-user" aria-hidden="true"/>Colaborador</span> <span class="tg-node is-on" data-area="0" style="--x:50%;--y:7%;--mx:50%;--my:3.2%"><i class="fa-solid fa-id-badge" aria-hidden="true"/>Onboarding</span> <span class="tg-node is-on" data-area="0" style="--x:83%;--y:9%;--mx:82%;--my:9.5%"><i class="fa-solid fa-file-lines" aria-hidden="true"/>Documentos</span>
+EN: <span class="tg-node is-on" data-area="0" style="--x:17%;--y:9%;--mx:18%;--my:9.5%"><i class="fa-solid fa-user" aria-hidden="true"/>Employee</span> <span class="tg-node is-on" data-area="0" style="--x:50%;--y:7%;--mx:50%;--my:3.2%"><i class="fa-solid fa-id-badge" aria-hidden="true"/>Onboarding</span> <span class="tg-node is-on" data-area="0" style="--x:83%;--y:9%;--mx:82%;--my:9.5%"><i class="fa-solid fa-file-lines" aria-hidden="true"/>Documents</span>
+
+072
+ES: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/>Compras
+EN: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/>Procurement
+
+073
+ES: <span class="tg-node" data-area="1" style="--x:84%;--y:25%;--mx:80%;--my:22%"><i class="fa-solid fa-file-invoice" aria-hidden="true"/>Requerimiento</span> <span class="tg-node" data-area="1" style="--x:88.5%;--y:42%;--mx:83%;--my:44%"><i class="fa-solid fa-circle-check" aria-hidden="true"/>Aprobación</span> <span class="tg-node" data-area="1" style="--x:86%;--y:59%;--mx:83%;--my:54%"><i class="fa-solid fa-truck" aria-hidden="true"/>Proveedor</span>
+EN: <span class="tg-node" data-area="1" style="--x:84%;--y:25%;--mx:80%;--my:22%"><i class="fa-solid fa-file-invoice" aria-hidden="true"/>Request</span> <span class="tg-node" data-area="1" style="--x:88.5%;--y:42%;--mx:83%;--my:44%"><i class="fa-solid fa-circle-check" aria-hidden="true"/>Approval</span> <span class="tg-node" data-area="1" style="--x:86%;--y:59%;--mx:83%;--my:54%"><i class="fa-solid fa-truck" aria-hidden="true"/>Vendor</span>
+
+074
+ES: <i class="fa-solid fa-gears" aria-hidden="true"/>Operaciones
+EN: <i class="fa-solid fa-gears" aria-hidden="true"/>Operations
+
+075
+ES: <span class="tg-node" data-area="2" style="--x:85%;--y:79%;--mx:78%;--my:77%"><i class="fa-solid fa-bell-concierge" aria-hidden="true"/>Servicio interno</span> <span class="tg-node" data-area="2" style="--x:78%;--y:93%;--mx:80%;--my:87%"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"/>Proceso</span> <span class="tg-node" data-area="2" style="--x:58%;--y:85%;--mx:60%;--my:95%"><i class="fa-solid fa-building" aria-hidden="true"/>Sede</span>
+EN: <span class="tg-node" data-area="2" style="--x:85%;--y:79%;--mx:78%;--my:77%"><i class="fa-solid fa-bell-concierge" aria-hidden="true"/>Internal service</span> <span class="tg-node" data-area="2" style="--x:78%;--y:93%;--mx:80%;--my:87%"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"/>Process</span> <span class="tg-node" data-area="2" style="--x:58%;--y:85%;--mx:60%;--my:95%"><i class="fa-solid fa-building" aria-hidden="true"/>Site</span>
+
+076
+ES: <i class="fa-solid fa-laptop-code" aria-hidden="true"/>TI
+EN: <i class="fa-solid fa-laptop-code" aria-hidden="true"/>IT
+
+077
+ES: <span class="tg-node" data-area="3" style="--x:15%;--y:79%;--mx:18%;--my:77%"><i class="fa-solid fa-inbox" aria-hidden="true"/>Solicitud</span> <span class="tg-node" data-area="3" style="--x:22%;--y:93%;--mx:20%;--my:87%"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"/>Incidente</span> <span class="tg-node" data-area="3" style="--x:42%;--y:85%;--mx:38%;--my:95%"><i class="fa-solid fa-server" aria-hidden="true"/>Activo</span>
+EN: <span class="tg-node" data-area="3" style="--x:15%;--y:79%;--mx:18%;--my:77%"><i class="fa-solid fa-inbox" aria-hidden="true"/>Request</span> <span class="tg-node" data-area="3" style="--x:22%;--y:93%;--mx:20%;--my:87%"><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"/>Incident</span> <span class="tg-node" data-area="3" style="--x:42%;--y:85%;--mx:38%;--my:95%"><i class="fa-solid fa-server" aria-hidden="true"/>Asset</span>
+
+078
+ES: <i class="fa-solid fa-briefcase" aria-hidden="true"/>Equipos
+EN: <i class="fa-solid fa-briefcase" aria-hidden="true"/>Teams
+
+079
+ES: <span class="tg-node" data-area="4" style="--x:16%;--y:25%;--mx:20%;--my:22%"><i class="fa-solid fa-diagram-project" aria-hidden="true"/>Proyecto</span> <span class="tg-node" data-area="4" style="--x:12%;--y:42%;--mx:17%;--my:44%"><i class="fa-solid fa-rocket" aria-hidden="true"/>Iniciativa</span> <span class="tg-node" data-area="4" style="--x:15%;--y:59%;--mx:18%;--my:54%"><i class="fa-solid fa-link" aria-hidden="true"/>Dependencia</span>
+EN: <span class="tg-node" data-area="4" style="--x:16%;--y:25%;--mx:20%;--my:22%"><i class="fa-solid fa-diagram-project" aria-hidden="true"/>Project</span> <span class="tg-node" data-area="4" style="--x:12%;--y:42%;--mx:17%;--my:44%"><i class="fa-solid fa-rocket" aria-hidden="true"/>Initiative</span> <span class="tg-node" data-area="4" style="--x:15%;--y:59%;--mx:18%;--my:54%"><i class="fa-solid fa-link" aria-hidden="true"/>Dependency</span>
+
+080
+ES: Recursos Humanos
+EN: Human Resources
+
+081
+ES: Onboarding y solicitudes de colaboradores.
+EN: Employee onboarding and requests.
+
+082
+ES: Administración y Compras
+EN: Administration &amp; Procurement
+
+083
+ES: Requerimientos y aprobaciones.
+EN: Requests and approvals.
+
+084
+ES: Operaciones
+EN: Operations
+
+085
+ES: Servicios internos y procesos operativos.
+EN: Internal services and operational processes.
+
+086
+ES: TI
+EN: IT
+
+087
+ES: Solicitudes, soporte y servicios tecnológicos.
+EN: Requests, support, and technology services.
+
+088
+ES: Equipos de negocio
+EN: Business teams
+
+089
+ES: Procesos compartidos e iniciativas transversales.
+EN: Shared processes and cross-functional initiatives.
+
+090
+ES: Con <strong>Atlassian Teamwork Graph</strong>, las relaciones entre personas, equipos, proyectos, solicitudes, documentos y datos conectados permiten construir una visión contextual de cómo trabaja la organización, facilitando el acceso a la información, la colaboración y experiencias de IA más relevantes.
+EN: With <strong>Atlassian Teamwork Graph</strong>, the connections between people, teams, projects, requests, documents, and data build a contextual view of how your organization works — making information easier to find, collaboration smoother, and AI experiences more relevant.
+
+091
+ES: Conecta los servicios de tu empresa  →
+EN: Connect your company's services →
+
+092 (igual)
+ES: <span class="eyebrow">PROJECT MANAGEMENT · WORK MANAGEMENT</span>
+EN: <span class="eyebrow">PROJECT MANAGEMENT · WORK MANAGEMENT</span>
+
+093
+ES: Alinea equipos, prioridades y proyectos <span class="accent">con los objetivos del negocio.</span>
+EN: Align teams, priorities, and projects <span class="accent">with your business goals.</span>
+
+094
+ES: Organiza la gestión de proyectos <strong style="color:#0f172a;font-weight:700">desde la planificación hasta la entrega</strong>. Conecta <strong style="color:#0f172a;font-weight:700">tareas, equipos, prioridades y dependencias</strong> para mejorar el seguimiento de iniciativas, facilitar la coordinación y proporcionar visibilidad sobre <strong style="color:#0f172a;font-weight:700">los avances y resultados</strong>.
+EN: Manage projects <strong style="color:#0f172a;font-weight:700">from planning to delivery</strong>. Connect <strong style="color:#0f172a;font-weight:700">tasks, teams, priorities, and dependencies</strong> to improve initiative tracking, simplify coordination, and provide visibility into <strong style="color:#0f172a;font-weight:700">progress and results</strong>.
+
+095
+ES: Gestiona todo el ciclo de trabajo
+EN: Manage the entire work cycle
+
+096 (texto alternativo de imagen)
+ES: Cronograma de planificación y seguimiento de un proyecto
+EN: Project planning and tracking timeline
+
+097 (texto alternativo de imagen)
+ES: Backlog de tareas ordenado por prioridad
+EN: Task backlog ordered by priority
+
+098 (texto alternativo de imagen)
+ES: Tablero Scrum y Kanban de un modelo híbrido
+EN: Scrum and Kanban board for a hybrid model
+
+099 (texto alternativo de imagen)
+ES: Dependencias entre equipos de un proyecto
+EN: Cross-team dependencies in a project
+
+100 (texto alternativo de imagen)
+ES: Entregables con fechas y estado de avance
+EN: Deliverables with dates and progress status
+
+101 (texto alternativo de imagen)
+ES: Portafolio de proyectos para líderes y PMO
+EN: Project portfolio for leaders and PMOs
+
+102
+ES: Planificación y seguimiento de proyectos.
+EN: Project planning and tracking.
+
+103
+ES: Tareas, backlog y prioridades.
+EN: Tasks, backlog, and priorities.
+
+104
+ES: Scrum, Kanban y modelos híbridos.
+EN: Scrum, Kanban, and hybrid models.
+
+105
+ES: Coordinación de equipos y dependencias.
+EN: Team coordination and dependencies.
+
+106
+ES: Entregables, fechas y avances.
+EN: Deliverables, dates, and progress.
+
+107
+ES: Visibilidad para líderes, PMO y responsables de negocio.
+EN: Visibility for leaders, PMOs, and business owners.
+
+108
+ES: Con <strong>Jira</strong>, conecta planificación, ejecución y seguimiento. Complementa el trabajo con Confluence y Rovo para acceder al conocimiento, mantener contexto y facilitar la colaboración entre equipos.
+EN: With <strong>Jira</strong>, connect planning, execution, and tracking. Complement your work with Confluence and Rovo to access knowledge, keep context, and make collaboration across teams easier.
+
+109
+ES: Optimiza la gestión de tus proyectos  →
+EN: Optimize your project management →
+
+110
+ES: Conoce Jira
+EN: Discover Jira
+
+111
+ES: <span class="eyebrow">AUTOMATIZACIÓN · IA · ROVO</span>
+EN: <span class="eyebrow">AUTOMATION · AI · ROVO</span>
+
+112
+ES: Automatiza el trabajo y <span class="accent">convierte la IA en capacidad operativa.</span>
+EN: Automate work and <span class="accent">turn AI into operational capacity.</span>
+
+113
+ES: Automatiza <strong style="color:#0f172a;font-weight:700">actividades repetitivas</strong>, agiliza la gestión de solicitudes y utiliza <strong style="color:#0f172a;font-weight:700">inteligencia artificial</strong> para encontrar información, generar contexto y facilitar la ejecución del trabajo. Reduce tareas administrativas y libera capacidad para que los equipos se concentren en <strong style="color:#0f172a;font-weight:700">resolver, decidir y avanzar</strong>.
+EN: Automate <strong style="color:#0f172a;font-weight:700">repetitive activities</strong>, streamline request management, and use <strong style="color:#0f172a;font-weight:700">artificial intelligence</strong> to find information, build context, and make work easier to execute. Reduce administrative tasks and free up capacity so teams can focus on <strong style="color:#0f172a;font-weight:700">resolving, deciding, and moving forward</strong>.
+
+114
+ES: Automatización de procesos
+EN: Process automation
+
+115
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Asignación y enrutamiento de tareas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Task assignment and routing.</span>
+
+116
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Aprobaciones, validaciones y notificaciones.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Approvals, validations, and notifications.</span>
+
+117
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Reglas de escalamiento y seguimiento.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Escalation and follow-up rules.</span>
+
+118
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Flujos de trabajo entre equipos.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Cross-team workflows.</span>
+
+119
+ES: Inteligencia artificial aplicada
+EN: Applied artificial intelligence
+
+120
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Búsqueda contextual de información y conocimiento.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Contextual search for information and knowledge.</span>
+
+121
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Resumen de solicitudes, proyectos y actividades.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Summaries of requests, projects, and activities.</span>
+
+122
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Asistencia en tareas y gestión de contenidos.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Assistance with tasks and content management.</span>
+
+123
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Agentes de IA para apoyar procesos y acciones.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>AI agents that support processes and actions.</span>
+
+124
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Apoyo al análisis y resolución de solicitudes.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Support for request analysis and resolution.</span>
+
+125
+ES: Con <strong>Atlassian Automation y Rovo</strong>, incorpora flujos automatizados, búsqueda inteligente, asistencia y agentes de IA en la gestión de servicios y el trabajo de tus equipos.
+EN: With <strong>Atlassian Automation and Rovo</strong>, bring automated workflows, intelligent search, assistance, and AI agents into service management and your teams' work.
+
+126
+ES: Descubre la IA de Atlassian  →
+EN: Discover Atlassian AI →
+
+127
+ES: Automatiza tus procesos
+EN: Automate your processes
+
+128
+ES: <span class="eyebrow">PRODUCTIVIDAD · CONTROL · COLABORACIÓN</span>
+EN: <span class="eyebrow">PRODUCTIVITY · CONTROL · COLLABORATION</span>
+
+129
+ES: Más productividad, control y visibilidad <span class="accent">para tomar mejores decisiones.</span>
+EN: More productivity, control, and visibility <span class="accent">to make better decisions.</span>
+
+130
+ES: Productividad
+EN: Productivity
+
+131
+ES: Más capacidad para avanzar.
+EN: More capacity to move forward.
+
+132
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Menos trabajo manual.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Less manual work.</span>
+
+133
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Menor carga administrativa.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Lower administrative burden.</span>
+
+134
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Procesos más ágiles.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>More agile processes.</span>
+
+135
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Mayor capacidad de ejecución.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Greater execution capacity.</span>
+
+136
+ES: Control de servicios
+EN: Service control
+
+137
+ES: Gestiona solicitudes con mayor consistencia.
+EN: Manage requests more consistently.
+
+138
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Visibilidad de SLA y prioridades.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Visibility into SLAs and priorities.</span>
+
+139
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Mejor seguimiento de casos.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Better case tracking.</span>
+
+140
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Control del backlog.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Backlog control.</span>
+
+141
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Mayor trazabilidad.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Greater traceability.</span>
+
+142
+ES: Gestión y visibilidad
+EN: Management &amp; visibility
+
+143
+ES: Decide con información sobre el trabajo.
+EN: Make decisions with insight into the work.
+
+144
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Proyectos y avances visibles.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Visible projects and progress.</span>
+
+145
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Responsables y dependencias claras.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Clear owners and dependencies.</span>
+
+146
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Prioridades mejor alineadas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Better-aligned priorities.</span>
+
+147
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Información para tomar decisiones.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Information for decision-making.</span>
+
+148
+ES: Colaboración
+EN: Collaboration
+
+149
+ES: Conecta equipos y conocimiento.
+EN: Connect teams and knowledge.
+
+150
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Menos silos entre áreas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Fewer silos between departments.</span>
+
+151
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Coordinación del trabajo.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Coordinated work.</span>
+
+152
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Conocimiento compartido.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Shared knowledge.</span>
+
+153
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Continuidad operativa.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Operational continuity.</span>
+
+154 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+155 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+156
+ES: <strong style="color:#0f172a;font-weight:700">Una gestión de servicios TI más organizada</strong> y <strong style="color:#0f172a;font-weight:700">una gestión de proyectos conectada</strong> permiten mejorar la capacidad de respuesta, reducir fricción operativa, optimizar el trabajo de los equipos y tomar decisiones con <strong style="color:#0f172a;font-weight:700">mayor visibilidad</strong> sobre la operación.
+EN: <strong style="color:#0f172a;font-weight:700">More organized IT service management</strong> and <strong style="color:#0f172a;font-weight:700">connected project management</strong> improve responsiveness, reduce operational friction, optimize team workloads, and enable decisions with <strong style="color:#0f172a;font-weight:700">greater visibility</strong> into the operation.
+
+157
+ES: <span class="eyebrow">ITSM · MESA DE AYUDA · GESTIÓN DE SERVICIOS</span>
+EN: <span class="eyebrow">ITSM · HELP DESK · SERVICE MANAGEMENT</span>
+
+158
+ES: Preguntas frecuentes sobre <span class="accent">ITSM, Mesa de Ayuda y Gestión de Proyectos</span>
+EN: Frequently asked questions about <span class="accent">ITSM, Help Desk, and Project Management</span>
+
+159
+ES: <span class="faq-q-text">¿Qué es ITSM y cómo ayuda a mejorar la gestión de servicios TI?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is ITSM, and how does it help improve IT service management?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+160
+ES: ITSM (IT Service Management) es un enfoque para organizar, entregar y mejorar los servicios tecnológicos de una empresa. Permite estructurar solicitudes, incidentes, problemas, cambios y niveles de servicio para mejorar la eficiencia operativa, la calidad de la atención y la experiencia de los usuarios.
+EN: ITSM (IT Service Management) is an approach to organizing, delivering, and improving a company's technology services. It structures requests, incidents, problems, changes, and service levels to improve operational efficiency, service quality, and the user experience.
+
+161
+ES: <span class="faq-q-text">¿Cómo puedo optimizar mi mesa de ayuda o Help Desk?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can I optimize my help desk?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+162
+ES: Una mesa de ayuda puede optimizarse centralizando solicitudes, organizando prioridades, automatizando asignaciones, definiendo SLA, habilitando autoservicio y conectando la información necesaria para resolver casos. Plataformas como Jira Service Management permiten estructurar estos procesos y mejorar su trazabilidad.
+EN: A help desk can be optimized by centralizing requests, organizing priorities, automating assignments, defining SLAs, enabling self-service, and connecting the information needed to resolve cases. Platforms like Jira Service Management help structure these processes and improve traceability.
+
+163
+ES: <span class="faq-q-text">¿Cuál es la diferencia entre Help Desk y Service Desk?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What's the difference between a help desk and a service desk?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+164
+ES: Help Desk suele enfocarse en atender problemas, solicitudes y necesidades de soporte de los usuarios. Service Desk amplía ese enfoque hacia la gestión integral de servicios, incluyendo procesos, niveles de servicio, cambios, conocimiento, experiencia del usuario y coordinación entre equipos.
+EN: A help desk typically focuses on resolving users' issues, requests, and support needs. A service desk broadens that focus to comprehensive service management, including processes, service levels, changes, knowledge, user experience, and coordination across teams.
+
+165
+ES: <span class="faq-q-text">¿Qué es Enterprise Service Management (ESM)?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is Enterprise Service Management (ESM)?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+166
+ES: Enterprise Service Management extiende las prácticas de gestión de servicios más allá del área de TI. Permite organizar solicitudes, procesos y servicios internos de áreas como Recursos Humanos, Operaciones, Administración y Compras, facilitando la colaboración y la trazabilidad organizacional.
+EN: Enterprise Service Management extends service management practices beyond IT. It organizes requests, processes, and internal services for departments such as Human Resources, Operations, Administration, and Procurement, making collaboration and traceability easier across the organization.
+
+167
+ES: <span class="faq-q-text">¿Cómo ayuda Jira Service Management a gestionar solicitudes e incidentes?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How does Jira Service Management help manage requests and incidents?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+168
+ES: Jira Service Management permite centralizar solicitudes e incidentes, organizar colas y prioridades, gestionar SLA, automatizar flujos de atención, conectar conocimiento y facilitar la colaboración entre soporte y equipos técnicos.
+EN: Jira Service Management lets you centralize requests and incidents, organize queues and priorities, manage SLAs, automate service workflows, connect knowledge, and make collaboration between support and technical teams easier.
+
+169
+ES: <span class="faq-q-text">¿Cómo puede Jira mejorar la gestión de proyectos?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can Jira improve project management?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+170
+ES: Jira permite organizar tareas, prioridades, backlogs, entregables y dependencias, proporcionando visibilidad sobre el progreso de los proyectos. Facilita la coordinación de equipos que trabajan con Scrum, Kanban y otros modelos de gestión.
+EN: Jira lets you organize tasks, priorities, backlogs, deliverables, and dependencies, providing visibility into project progress. It makes coordination easier for teams working with Scrum, Kanban, and other management models.
+
+171
+ES: <span class="faq-q-text">¿Cómo puede la inteligencia artificial mejorar la gestión de servicios y proyectos?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can artificial intelligence improve service and project management?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+172
+ES: La IA puede facilitar la búsqueda de conocimiento, resumir información, asistir en tareas, apoyar el análisis de solicitudes y automatizar actividades. Su impacto depende de los casos de uso, la configuración, los datos y los procesos de cada organización.
+EN: AI can make knowledge easier to find, summarize information, assist with tasks, support request analysis, and automate activities. Its impact depends on each organization's use cases, configuration, data, and processes.
+
+173 (texto alternativo de imagen)
+ES: ITSM, mesa de ayuda y gestión de proyectos con ICQ24 y Atlassian
+EN: ITSM, help desk, and project management with ICQ24 and Atlassian
+
+174 (igual)
+ES: <span class="eyebrow">ICQ24 · ITSM &amp; WORK MANAGEMENT</span>
+EN: <span class="eyebrow">ICQ24 · ITSM &amp; WORK MANAGEMENT</span>
+
+175
+ES: Transforma tu mesa de ayuda, <span class="accent">servicios TI y gestión de proyectos.</span>
+EN: Transform your help desk, <span class="accent">IT services, and project management.</span>
+
+176
+ES: Conecta <strong style="color:#ffffff;font-weight:700">la gestión de servicios TI, mesa de ayuda, proyectos, procesos y equipos</strong> en un entorno que facilite la colaboración, automatice actividades y proporcione visibilidad sobre lo que realmente mueve tu operación.
+EN: Connect <strong style="color:#ffffff;font-weight:700">IT service management, help desk, projects, processes, and teams</strong> in an environment that makes collaboration easier, automates activities, and gives you visibility into what really drives your operation.
+
+177
+ES: <strong style="color:#ffffff;font-weight:700">En ICQ24</strong> te acompañamos en la optimización e implementación de <strong style="color:#ffffff;font-weight:700">soluciones Atlassian</strong> para transformar la gestión del trabajo, conectar tus equipos y convertir los retos operativos en <strong style="color:#ffffff;font-weight:700">procesos más organizados, trazables y eficientes</strong>.
+EN: <strong style="color:#ffffff;font-weight:700">At ICQ24</strong>, we support you in optimizing and implementing <strong style="color:#ffffff;font-weight:700">Atlassian solutions</strong> to transform work management, connect your teams, and turn operational challenges into <strong style="color:#ffffff;font-weight:700">more organized, traceable, and efficient processes</strong>.
+
+178
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Agenda una demo personalizada
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Schedule a personalized demo
+
+179
+ES: Explora las soluciones Atlassian  →
+EN: Explore Atlassian solutions →

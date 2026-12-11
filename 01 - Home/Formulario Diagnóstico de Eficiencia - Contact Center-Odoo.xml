@@ -1,0 +1,1154 @@
+<t name="Diagnóstico de Eficiencia · Contact Center | ICQ24" t-name="website.formulario-diagnostico-eficiencia-contact-center">
+  <t t-call="website.layout">
+    <div id="wrap" class="oe_structure">
+<style>
+      /* ICQ24: neutraliza los estilos base de Odoo solo dentro de esta página (no afecta menú ni footer) */
+      :where(#wrap) *, :where(#wrap) *::before, :where(#wrap) *::after { box-sizing: revert; }
+      :where(#wrap) h1, :where(#wrap) h2, :where(#wrap) h3, :where(#wrap) h4, :where(#wrap) h5, :where(#wrap) h6 { font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; color: revert; letter-spacing: revert; text-transform: revert; margin: revert; }
+      :where(#wrap) p, :where(#wrap) ul, :where(#wrap) ol, :where(#wrap) dl, :where(#wrap) dd, :where(#wrap) figure, :where(#wrap) blockquote, :where(#wrap) pre, :where(#wrap) address { margin: revert; }
+      :where(#wrap) ul, :where(#wrap) ol { padding-left: revert; list-style-type: revert; }
+      :where(#wrap) blockquote { padding: revert; font-style: revert; }
+      :where(#wrap) a, :where(#wrap) a:hover, :where(#wrap) a:focus { color: revert; text-decoration: revert; }
+      :where(#wrap) img, :where(#wrap) svg, :where(#wrap) video, :where(#wrap) canvas, :where(#wrap) iframe, :where(#wrap) audio { vertical-align: revert; }
+      :where(#wrap) button, :where(#wrap) input, :where(#wrap) select, :where(#wrap) optgroup, :where(#wrap) textarea { margin: revert; font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; letter-spacing: revert; text-transform: revert; border-radius: revert; color: revert; }
+      :where(#wrap) label { display: revert; }
+      :where(#wrap) header { font-size: revert; }
+      :where(#wrap) section { position: revert; }
+      :where(#wrap) iframe { border-width: 0; }
+      :where(#wrap) summary { display: revert; cursor: revert; }
+      :where(#wrap) small { font-size: revert; }
+      :where(#wrap) b, :where(#wrap) strong, :where(#wrap) dt, :where(#wrap) th { font-weight: revert; }
+      :where(#wrap) sub, :where(#wrap) sup { position: revert; font-size: revert; line-height: revert; vertical-align: revert; top: revert; bottom: revert; }
+      :where(#wrap) table { caption-side: revert; border-collapse: revert; }
+      :where(#wrap) th { text-align: revert; }
+      :where(#wrap) thead, :where(#wrap) tbody, :where(#wrap) tfoot, :where(#wrap) tr, :where(#wrap) td, :where(#wrap) th { border-color: revert; border-style: revert; border-width: revert; }
+      :where(#wrap) hr { margin: revert; color: revert; opacity: revert; }
+      :where(#wrap) code, :where(#wrap) pre, :where(#wrap) kbd, :where(#wrap) samp { font-family: revert; font-size: revert; color: revert; direction: revert; unicode-bidi: revert; }
+      :where(#wrap) fieldset, :where(#wrap) legend { min-width: revert; padding: revert; margin: revert; float: revert; width: revert; font-size: revert; line-height: revert; }
+</style>
+
+<style>
+/* Neutraliza clases de Bootstrap/Odoo con el mismo nombre */
+:where(#wrap) .btn-primary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+</style>
+    
+    
+    
+    
+    
+
+    
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&amp;display=swap"
+      rel="stylesheet" />
+
+    
+    <script
+      src="https://kit.fontawesome.com/3f2f44a158.js"
+      crossorigin="anonymous"
+    ></script>
+
+    
+    <style><![CDATA[
+      /* ==========================================================================
+         DESIGN SYSTEM – ICQ24 / FIVE9 THEME (CSS Variables & Core Overrides)
+         ========================================================================== */
+      :root {
+        --brand-primary: #0263e2;
+        --brand-primary-hover: #002d6d;
+        --brand-primary-light: #eff6ff;
+        --brand-primary-mid: #1d4ed8;
+        --navy: #0a192f;
+        --navy-dark: #0b132b;
+        --yellow: #f0ad0f;
+        --red: #ed3d2e;
+        --green: #3b935d;
+
+        --bg-white: #ffffff;
+        --bg-light: #f8fafc;
+        --bg-card: #ffffff;
+        --bg-dark: #0f172a;
+
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --text-light: #94a3b8;
+
+        --border-light: #e2e8f0;
+
+        --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        --shadow-md:
+          0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+        --shadow-lg:
+          0 10px 25px -3px rgba(0, 0, 0, 0.07),
+          0 4px 6px -2px rgba(0, 0, 0, 0.04);
+        --shadow-xl:
+          0 20px 40px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        --shadow-card: 0 4px 20px rgba(2, 99, 226, 0.1);
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: #1e293b;
+        background-color: #f8fafc;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        letter-spacing: -0.02em;
+      }
+
+      .gradient-hero {
+        background: linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.95) 0%,
+          rgba(248, 250, 252, 1) 100%
+        );
+      }
+
+      .gradient-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 50% at 50% -10%,
+          rgba(2, 99, 226, 0.09) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #0263e2;
+        letter-spacing: 0.12em;
+        background: #eff6ff;
+        padding: 6px 14px !important;
+        border-radius: 9999px;
+        border: 1px solid rgba(2, 99, 226, 0.15) !important;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 12px 28px !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 15px;
+        border-radius: 10px;
+        cursor: pointer;
+        background: #2563eb;
+        color: #ffffff;
+        border: none !important;
+        text-decoration: none;
+        transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+      }
+
+      .btn-primary:hover {
+        background: #1d4ed8;
+        transform: translateY(-2px);
+        box-shadow: 0 8px 22px rgba(37, 99, 235, 0.4);
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 12px 24px !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 9999px;
+        cursor: pointer;
+        background: transparent;
+        color: #0263e2;
+        border: 2px solid #0263e2 !important;
+        text-decoration: none;
+        transition: all 0.25s ease;
+      }
+
+      .btn-secondary:hover {
+        background: #0263e2;
+        color: #ffffff;
+        transform: translateY(-2px);
+      }
+
+      /* Card & Form Input Styling */
+      .form-card {
+        background: #ffffff;
+        border: 1px solid rgba(226, 232, 240, 0.8) !important;
+        border-radius: 24px;
+        box-shadow:
+          0 20px 45px -10px rgba(124, 58, 237, 0.12),
+          0 10px 25px -5px rgba(2, 99, 226, 0.08);
+        transition:
+          box-shadow 0.3s ease,
+          transform 0.3s ease;
+      }
+
+      .form-card:hover {
+        box-shadow:
+          0 25px 50px -12px rgba(124, 58, 237, 0.18),
+          0 12px 30px -6px rgba(2, 99, 226, 0.12);
+      }
+
+      .custom-input {
+        width: 100% !important;
+        padding: 11px 16px !important;
+        font-size: 14px;
+        font-family: "Montserrat", sans-serif;
+        color: #0f172a;
+        background-color: #ffffff;
+        border: 1px solid #cbd5e1 !important;
+        border-radius: 8px;
+        outline: none;
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .custom-input::placeholder {
+        color: #94a3b8;
+        font-weight: 400;
+      }
+
+      .custom-input:focus {
+        border-color: #3b82f6 !important;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+      }
+
+      .custom-checkbox {
+        width: 16px !important;
+        height: 16px;
+        accent-color: #2563eb;
+        border-radius: 4px;
+        cursor: pointer;
+        margin-top: 3px !important;
+        flex-shrink: 0;
+      }
+
+      /* Odoo Embedded Form Overrides */
+      .odoo-form-container iframe {
+        width: 100% !important;
+        border: none !important;
+        min-height: 480px;
+      }
+      .odoo-form-container iframe:not(#icq24-x) {
+        width: 100% !important;
+        border: none !important;
+      }
+
+      .odoo-form-container form input[type="text"],
+      .odoo-form-container form input[type="email"],
+      .odoo-form-container form input[type="tel"],
+      .odoo-form-container form select,
+      .odoo-form-container form textarea,
+      .odoo-form-container .o_website_form input,
+      .odoo-form-container .form-control {
+        width: 100% !important;
+        padding: 11px 16px !important;
+        font-size: 14px !important;
+        font-family: "Montserrat", sans-serif !important;
+        color: #0f172a !important;
+        background-color: #ffffff !important;
+        border: 1px solid #cbd5e1 !important;
+        border-radius: 8px !important;
+        outline: none !important;
+        transition:
+          border-color 0.2s ease,
+          box-shadow 0.2s ease !important;
+      }
+
+      .odoo-form-container form input[type="text"]:not(#icq24-x),
+      .odoo-form-container form input[type="email"]:not(#icq24-x),
+      .odoo-form-container form input[type="tel"]:not(#icq24-x),
+      .odoo-form-container form select:not(#icq24-x),
+      .odoo-form-container form textarea:not(#icq24-x),
+      .odoo-form-container .o_website_form input:not(#icq24-x),
+      .odoo-form-container .form-control:not(#icq24-x) {
+        width: 100% !important;
+        padding: 11px 16px !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+
+      .odoo-form-container form input:focus,
+      .odoo-form-container .form-control:focus {
+        border-color: #3b82f6 !important;
+        box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2) !important;
+      }
+
+      .odoo-form-container form input:focus:not(#icq24-x),
+      .odoo-form-container .form-control:focus:not(#icq24-x) {
+        border-color: #3b82f6 !important;
+      }
+
+      .odoo-form-container button[type="submit"],
+      .odoo-form-container .o_website_form_send,
+      .odoo-form-container .btn-primary {
+        background: #2563eb !important;
+        color: #ffffff !important;
+        font-family: "Montserrat", sans-serif !important;
+        font-weight: 700 !important;
+        padding: 12px 28px !important;
+        border-radius: 10px !important;
+        border: none !important;
+        cursor: pointer !important;
+        transition: all 0.25s ease !important;
+        box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3) !important;
+      }
+
+      .odoo-form-container button[type="submit"]:not(#icq24-x),
+      .odoo-form-container .o_website_form_send:not(#icq24-x),
+      .odoo-form-container .btn-primary:not(#icq24-x) {
+        padding: 12px 28px !important;
+        border: none !important;
+      }
+
+      .odoo-form-container button[type="submit"]:hover,
+      .odoo-form-container .o_website_form_send:hover,
+      .odoo-form-container .btn-primary:hover {
+        background: #1d4ed8 !important;
+        transform: translateY(-2px) !important;
+        box-shadow: 0 8px 22px rgba(37, 99, 235, 0.4) !important;
+      }
+
+      .grid-lines {
+        background-size: 28px 28px;
+        background-image:
+          linear-gradient(to right, rgba(0, 0, 0, 0.025) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0, 0, 0, 0.025) 1px, transparent 1px);
+      }
+    ]]></style>
+  
+<style>
+/* Tailwind 3.4.17 compilado para esta página (sin CDN). Base limitada a #wrap. */
+:where(#wrap) *, :where(#wrap) ::before, :where(#wrap) ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) ::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) *,
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  --tw-content: '';
+}
+:where(#wrap) {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+     tab-size: 4;
+  font-family: Montserrat, sans-serif;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(#wrap) hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+:where(#wrap) abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+:where(#wrap) a {
+  color: inherit;
+  text-decoration: inherit;
+}
+:where(#wrap) b,
+:where(#wrap) strong {
+  font-weight: bolder;
+}
+:where(#wrap) code,
+:where(#wrap) kbd,
+:where(#wrap) samp,
+:where(#wrap) pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+:where(#wrap) small {
+  font-size: 80%;
+}
+:where(#wrap) sub,
+:where(#wrap) sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:where(#wrap) sub {
+  bottom: -0.25em;
+}
+:where(#wrap) sup {
+  top: -0.5em;
+}
+:where(#wrap) table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:where(#wrap) button,
+:where(#wrap) input,
+:where(#wrap) optgroup,
+:where(#wrap) select,
+:where(#wrap) textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) button,
+:where(#wrap) select {
+  text-transform: none;
+}
+:where(#wrap) button,
+:where(#wrap) input:where([type='button']),
+:where(#wrap) input:where([type='reset']),
+:where(#wrap) input:where([type='submit']) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+:where(#wrap) :-moz-focusring {
+  outline: auto;
+}
+:where(#wrap) :-moz-ui-invalid {
+  box-shadow: none;
+}
+:where(#wrap) progress {
+  vertical-align: baseline;
+}
+:where(#wrap) ::-webkit-inner-spin-button,
+:where(#wrap) ::-webkit-outer-spin-button {
+  height: auto;
+}
+:where(#wrap) [type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+:where(#wrap) ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+:where(#wrap) ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+:where(#wrap) summary {
+  display: list-item;
+}
+:where(#wrap) blockquote,
+:where(#wrap) dl,
+:where(#wrap) dd,
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6,
+:where(#wrap) hr,
+:where(#wrap) figure,
+:where(#wrap) p,
+:where(#wrap) pre {
+  margin: 0;
+}
+:where(#wrap) fieldset {
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) legend {
+  padding: 0;
+}
+:where(#wrap) ol,
+:where(#wrap) ul,
+:where(#wrap) menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) dialog {
+  padding: 0;
+}
+:where(#wrap) textarea {
+  resize: vertical;
+}
+:where(#wrap) input::-moz-placeholder, :where(#wrap) textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) input::placeholder,
+:where(#wrap) textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) button,
+:where(#wrap) [role="button"] {
+  cursor: pointer;
+}
+:where(#wrap) :disabled {
+  cursor: default;
+}
+:where(#wrap) img,
+:where(#wrap) svg,
+:where(#wrap) video,
+:where(#wrap) canvas,
+:where(#wrap) audio,
+:where(#wrap) iframe,
+:where(#wrap) embed,
+:where(#wrap) object {
+  display: block;
+  vertical-align: middle;
+}
+:where(#wrap) img,
+:where(#wrap) video {
+  max-width: 100%;
+  height: auto;
+}
+:where(#wrap) [hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.absolute {
+  position: absolute
+}
+.relative {
+  position: relative
+}
+.z-10 {
+  z-index: 10
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important
+}
+.mb-1\.5 {
+  margin-bottom: 0.375rem !important
+}
+.mt-6 {
+  margin-top: 1.5rem !important
+}
+.block {
+  display: block
+}
+.flex {
+  display: flex
+}
+.inline-flex {
+  display: inline-flex
+}
+.grid {
+  display: grid
+}
+.aspect-\[5\/2\] {
+  aspect-ratio: 5/2
+}
+.h-1\.5 {
+  height: 0.375rem
+}
+.h-full {
+  height: 100%
+}
+.min-h-screen {
+  min-height: 100vh
+}
+.w-20 {
+  width: 5rem !important
+}
+.w-auto {
+  width: auto !important
+}
+.w-full {
+  width: 100% !important
+}
+.max-w-2xl {
+  max-width: 42rem
+}
+.max-w-5xl {
+  max-width: 64rem
+}
+.max-w-none {
+  max-width: none
+}
+.flex-shrink {
+  flex-shrink: 1
+}
+.flex-grow {
+  flex-grow: 1
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+.flex-col {
+  flex-direction: column
+}
+.items-start {
+  align-items: flex-start
+}
+.items-center {
+  align-items: center
+}
+.justify-center {
+  justify-content: center
+}
+.justify-between {
+  justify-content: space-between
+}
+.gap-2 {
+  gap: 0.5rem !important
+}
+.gap-2\.5 {
+  gap: 0.625rem !important
+}
+.gap-4 {
+  gap: 1rem !important
+}
+.space-y-12 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(3rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(3rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse)) !important
+}
+.overflow-hidden {
+  overflow: hidden !important
+}
+.scroll-smooth {
+  scroll-behavior: smooth
+}
+.rounded-2xl {
+  border-radius: 1rem
+}
+.rounded-full {
+  border-radius: 9999px
+}
+.rounded-xl {
+  border-radius: 0.75rem
+}
+.border {
+  border-width: 1px !important
+}
+.border-blue-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(219 234 254 / var(--tw-border-opacity, 1)) !important
+}
+.bg-blue-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 246 255 / var(--tw-bg-opacity, 1))
+}
+.bg-gradient-to-r {
+  background-image: linear-gradient(to right, var(--tw-gradient-stops))
+}
+.from-blue-600 {
+  --tw-gradient-from: #2563eb var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(37 99 235 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+.to-indigo-600 {
+  --tw-gradient-to: #4f46e5 var(--tw-gradient-to-position)
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+.p-6 {
+  padding: 1.5rem !important
+}
+.px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.px-8 {
+  padding-left: 2rem !important;
+  padding-right: 2rem !important
+}
+.py-1\.5 {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important
+}
+.py-10 {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important
+}
+.py-3\.5 {
+  padding-top: 0.875rem !important;
+  padding-bottom: 0.875rem !important
+}
+.pt-2 {
+  padding-top: 0.5rem !important
+}
+.pt-3 {
+  padding-top: 0.75rem !important
+}
+.pt-4 {
+  padding-top: 1rem !important
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+.text-\[12px\] {
+  font-size: 12px
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+.font-bold {
+  font-weight: 700
+}
+.font-extrabold {
+  font-weight: 800
+}
+.font-medium {
+  font-weight: 500
+}
+.font-semibold {
+  font-weight: 600
+}
+.uppercase {
+  text-transform: uppercase
+}
+.leading-relaxed {
+  line-height: 1.625
+}
+.tracking-widest {
+  letter-spacing: 0.1em
+}
+.text-blue-600 {
+  --tw-text-opacity: 1;
+  color: rgb(37 99 235 / var(--tw-text-opacity, 1))
+}
+.text-icqBlue {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1))
+}
+.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1))
+}
+.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1))
+}
+.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1))
+}
+.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1))
+}
+.underline {
+  text-decoration-line: underline
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+.outline {
+  outline-style: solid
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.duration-500 {
+  transition-duration: 500ms
+}
+.hover\:scale-105:hover {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:text-blue-800:hover {
+  --tw-text-opacity: 1;
+  color: rgb(30 64 175 / var(--tw-text-opacity, 1))
+}
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .sm\:p-8 {
+    padding: 2rem !important
+  }
+  .sm\:px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:px-8 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important
+  }
+  .lg\:py-16 {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important
+  }
+  .lg\:text-\[42px\] {
+    font-size: 42px
+  }
+}
+</style>
+
+
+<div class="icq24-page min-h-screen flex flex-col justify-between grid-lines">
+    
+    <main
+      class="gradient-hero relative overflow-hidden py-10 lg:py-16 flex-grow">
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-12">
+        
+        <div class="space-y-6">
+          
+          <span
+            class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-icqBlue text-xs font-bold tracking-widest uppercase">
+            Diagnóstico de eficiencia · Contact Center
+          </span>
+          
+          <h1
+            class="text-2xl sm:text-4xl lg:text-[42px] font-extrabold text-slate-900"
+            style="line-height: 1.12; letter-spacing: -0.005em; font-weight: 800">
+            Descubre qué tan eficiente es tu operación
+            <span style="color: #0263e2">y cuánto puedes optimizar</span>
+          </h1>
+          
+          <div
+            class="w-20 h-1.5 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full"></div>
+          
+          <div
+            class="prose prose-slate max-w-none text-slate-600 text-base sm:text-lg leading-relaxed space-y-4">
+            <p class="font-medium text-slate-700">
+              ¿Tu Contact Center está operando de manera eficiente o existen
+              oportunidades de mejora que aún no estás identificando?
+            </p>
+            <p>
+              Con nuestra calculadora de eficiencia podrás comparar <strong style="color:#0f172a;font-weight:700">el
+              desempeño de tu operación</strong> frente a referencias de la industria,
+              dimensionar el impacto de posibles ineficiencias y descubrir
+              <strong style="color:#0f172a;font-weight:700">oportunidades de optimización</strong> a través de la automatización, la
+              inteligencia artificial, la omnicanalidad y las soluciones de
+              Five9.
+            </p>
+            <p>
+              Completa tus datos, accede a tu diagnóstico referencial y descubre
+              dónde puede evolucionar tu operación.
+            </p>
+          </div>
+        </div>
+        
+        <div class="max-w-2xl mx-auto pt-4">
+          <div class="form-card p-6 sm:p-8">
+            
+            <div
+              class="relative overflow-hidden rounded-2xl flex items-center justify-center bg-blue-50">
+              <div class="w-full aspect-[5/2] rounded-xl overflow-hidden relative z-10">
+                <img
+                  src="https://www.icq24.com/web/image/39362-712cd456/Form_Diagnostico_Eficiencia.webp"
+                  alt="Líder de Contact Center revisando el diagnóstico de eficiencia de su operación"
+                  width="1200"
+                  height="480"
+                  class="w-full h-full object-cover hover:scale-105 transition duration-500" />
+              </div>
+            </div>
+
+            
+            
+            <div id="odoo-form-container" class="odoo-form-container mt-6">
+              <form
+                action="#"
+                method="POST"
+                class="space-y-4"
+                onsubmit="
+                  event.preventDefault();
+                  alert('Formulario listo para integración con Odoo.');
+                ">
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label
+                      class="block text-xs font-semibold text-slate-800 mb-1.5">
+                      Nombre<span class="text-slate-800">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      name="nombre"
+                      placeholder="Nombre"
+                      required="required"
+                      class="custom-input" />
+                  </div>
+
+                  <div>
+                    <label
+                      class="block text-xs font-semibold text-slate-800 mb-1.5">
+                      Apellido<span class="text-slate-800">*</span>
+                    </label>
+                    <input
+                      type="text"
+                      name="apellido"
+                      placeholder="Apellido"
+                      required="required"
+                      class="custom-input" />
+                  </div>
+                </div>
+
+                
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-slate-800 mb-1.5">
+                    Email<span class="text-slate-800">*</span>
+                  </label>
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="Email corporativo"
+                    required="required"
+                    class="custom-input" />
+                </div>
+
+                
+                <div>
+                  <label
+                    class="block text-xs font-semibold text-slate-800 mb-1.5">
+                    Empresa
+                  </label>
+                  <input
+                    type="text"
+                    name="empresa"
+                    placeholder="Empresa"
+                    class="custom-input" />
+                </div>
+
+                
+                <div class="space-y-3 pt-2">
+                  
+                  <div class="flex items-start gap-2.5">
+                    <input
+                      type="checkbox"
+                      id="terms"
+                      name="terms"
+                      required="required"
+                      class="custom-checkbox" />
+                    <label
+                      for="terms"
+                      class="text-[12px] leading-relaxed text-slate-600 font-medium">
+                      He leído y acepto los
+                      <a
+                        href="#"
+                        class="text-blue-600 underline hover:text-blue-800">términos legales</a
+                      >
+                      y las
+                      <a
+                        href="#"
+                        class="text-blue-600 underline hover:text-blue-800">políticas de privacidad</a
+                      >.
+                    </label>
+                  </div>
+
+                  
+                  <div class="flex items-start gap-2.5">
+                    <input
+                      type="checkbox"
+                      id="communications"
+                      name="communications"
+                      class="custom-checkbox" />
+                    <label
+                      for="communications"
+                      class="text-[12px] leading-relaxed text-slate-600 font-medium">
+                      Acepto recibir comunicaciones de ICQ24 por email,
+                      llamadas humanas o agentes virtuales y mensajes. Puedo
+                      revocar mi consentimiento en cualquier momento.
+                    </label>
+                  </div>
+                </div>
+
+                
+                <div class="pt-3">
+                  <button
+                    type="submit"
+                    class="btn-primary w-auto text-base font-bold py-3.5 px-8">
+                    Accede a tu diagnóstico
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+    </div>
+  </t>
+</t>

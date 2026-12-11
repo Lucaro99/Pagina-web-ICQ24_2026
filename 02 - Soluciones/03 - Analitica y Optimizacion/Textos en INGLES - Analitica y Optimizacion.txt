@@ -1,0 +1,741 @@
+TEXTOS EN INGLÉS (EE. UU.) — Analitica y Optimizacion
+Formato de la ventana de traducción de Odoo · vista: soluciones-analitica-optimizacion-operativa-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="hero-eyebrow">CX INTELLIGENCE · WFM · QUALITY · ANALYTICS</span>
+EN: <span class="hero-eyebrow">CX INTELLIGENCE · WFM · QUALITY · ANALYTICS</span>
+
+002
+ES: Convierte los datos de tu operación en inteligencia <span class="accent">que optimiza tu Contact Center</span>
+EN: Turn your operational data into intelligence <span class="accent">that optimizes your contact center</span>
+
+003
+ES: Integra <strong style="color:#0f172a;font-weight:700">analítica avanzada con IA</strong>, <strong style="color:#0263e2;font-weight:700">inteligencia conversacional</strong>, gestión de la fuerza laboral y calidad para comprender el desempeño de tu operación, identificar oportunidades y optimizar <strong style="color:#0f172a;font-weight:700">productividad, costos y CX</strong>.
+EN: Combine <strong style="color:#0f172a;font-weight:700">AI-powered advanced analytics</strong>, <strong style="color:#0263e2;font-weight:700">conversational intelligence</strong>, workforce management, and quality to understand your operation's performance, identify opportunities, and optimize <strong style="color:#0f172a;font-weight:700">productivity, costs, and CX</strong>.
+
+004
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimiza tu operación
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimize your operation
+
+005
+ES: Descubre el poder de la analítica  →
+EN: Discover the power of analytics →
+
+006 (texto alternativo de imagen)
+ES: Analítica avanzada y optimización operativa en Contact Center
+EN: Advanced analytics and operational optimization in the contact center
+
+007
+ES: <span class="eyebrow">DESAFÍOS DE INTELIGENCIA OPERATIVA</span>
+EN: <span class="eyebrow">OPERATIONAL INTELLIGENCE CHALLENGES</span>
+
+008
+ES: ¿Qué está limitando el desempeño y <span class="accent">la eficiencia de tu Contact Center?</span>
+EN: What's holding back your contact center's performance <span class="accent">and efficiency?</span>
+
+009
+ES: <strong style="color:#0f172a;font-weight:700">Los indicadores muestran resultados</strong>, pero no siempre permiten comprender qué los genera. Sin <strong style="color:#0f172a;font-weight:700">una visión integrada</strong> de interacciones, calidad, desempeño y demanda, es difícil detectar desviaciones, anticipar necesidades y tomar <strong style="color:#0f172a;font-weight:700">decisiones oportunas</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">Metrics show results</strong>, but they don't always explain what drives them. Without <strong style="color:#0f172a;font-weight:700">an integrated view</strong> of interactions, quality, performance, and demand, it's hard to detect deviations, anticipate needs, and make <strong style="color:#0f172a;font-weight:700">timely decisions</strong>.
+
+010 (igual)
+ES: 01
+EN: 01
+
+011
+ES: Visibilidad limitada
+EN: Limited visibility
+
+012 (igual)
+ES: 02
+EN: 02
+
+013
+ES: Indicadores sin contexto
+EN: Metrics without context
+
+014 (igual)
+ES: 03
+EN: 03
+
+015
+ES: Planificación imprecisa
+EN: Inaccurate planning
+
+016 (igual)
+ES: 04
+EN: 04
+
+017
+ES: Evaluación de calidad limitada
+EN: Limited quality evaluation
+
+018 (igual)
+ES: 05
+EN: 05
+
+019
+ES: Decisiones reactivas
+EN: Reactive decisions
+
+020 (igual)
+ES: 06
+EN: 06
+
+021
+ES: Datos desconectados
+EN: Disconnected data
+
+022
+ES: Sin inteligencia operativa, las organizaciones miden lo que sucede, pero pierden capacidad para anticiparse, comprender y actuar sobre ello.
+EN: Without operational intelligence, organizations can measure what happens, but they lose the ability to anticipate it, understand it, and act on it.
+
+023
+ES: <span class="eyebrow">EVOLUCIÓN DE LA INTELIGENCIA OPERATIVA</span>
+EN: <span class="eyebrow">THE EVOLUTION OF OPERATIONAL INTELLIGENCE</span>
+
+024
+ES: De la medición de indicadores <span class="accent">a la optimización basada en datos.</span>
+EN: From tracking metrics <span class="accent">to data-driven optimization.</span>
+
+025
+ES: Las métricas permiten monitorear el desempeño. La analítica avanzada con IA permite profundizar en los datos, relacionar patrones y comprender los factores que influyen en los resultados operativos.
+EN: Metrics let you monitor performance. AI-powered advanced analytics let you dig deeper into the data, connect patterns, and understand the factors that shape operational results.
+
+026
+ES: MODELO TRADICIONAL
+EN: TRADITIONAL MODEL
+
+027
+ES: Una visión parcial del desempeño
+EN: A partial view of performance
+
+028
+ES: Reportes aislados.
+EN: Siloed reports.
+
+029
+ES: Análisis manual.
+EN: Manual analysis.
+
+030
+ES: Evaluaciones por muestra.
+EN: Sample-based evaluations.
+
+031
+ES: Reacción ante desviaciones.
+EN: Reacting to deviations.
+
+032
+ES: Decisiones basadas en indicadores.
+EN: Metric-driven decisions.
+
+033
+ES: OPERACIÓN INTELIGENTE
+EN: INTELLIGENT OPERATION
+
+034
+ES: Una visión conectada para actuar
+EN: A connected view to take action
+
+035
+ES: Datos e interacciones integrados.
+EN: Integrated data and interactions.
+
+036
+ES: Insights generados con IA.
+EN: AI-generated insights.
+
+037
+ES: Análisis de patrones a escala.
+EN: Pattern analysis at scale.
+
+038
+ES: Identificación de causas y oportunidades.
+EN: Root causes and opportunities identified.
+
+039
+ES: Decisiones orientadas a resultados.
+EN: Outcome-driven decisions.
+
+040
+ES: La evolución está en pasar de monitorear indicadores a comprender qué impulsa los resultados, anticipar oportunidades y actuar con mayor precisión sobre la operación.
+EN: The evolution is moving from monitoring metrics to understanding what drives results, anticipating opportunities, and acting on your operation with greater precision.
+
+041
+ES: <span class="eyebrow">ECOSISTEMA DE INTELIGENCIA OPERATIVA</span>
+EN: <span class="eyebrow">OPERATIONAL INTELLIGENCE ECOSYSTEM</span>
+
+042
+ES: Conecta analítica, workforce y calidad <span class="accent">para optimizar el desempeño de tu operación.</span>
+EN: Connect analytics, workforce, and quality <span class="accent">to optimize your operation's performance.</span>
+
+043
+ES: Integramos <strong style="color:#0263e2;font-weight:700">analítica avanzada, gestión de la fuerza laboral y calidad</strong> para ofrecer <strong style="color:#0f172a;font-weight:700">una visión conectada del desempeño</strong> del Contact Center. Estas capacidades permiten relacionar datos, identificar oportunidades y <strong style="color:#0f172a;font-weight:700">orientar decisiones</strong> que mejoran la operación.
+EN: We integrate <strong style="color:#0263e2;font-weight:700">advanced analytics, workforce management, and quality</strong> to deliver <strong style="color:#0f172a;font-weight:700">a connected view of contact center performance</strong>. These capabilities let you correlate data, identify opportunities, and <strong style="color:#0f172a;font-weight:700">guide decisions</strong> that improve the operation.
+
+044
+ES: CAPACIDADES DE INTELIGENCIA OPERATIVA
+EN: OPERATIONAL INTELLIGENCE CAPABILITIES
+
+045
+ES: <span>01</span> Analítica con IA
+EN: <span>01</span> AI-powered analytics
+
+046
+ES: <span>02</span> Fuerza laboral
+EN: <span>02</span> Workforce
+
+047
+ES: <span>03</span> Calidad y desempeño
+EN: <span>03</span> Quality &amp; performance
+
+048
+ES: <span>04</span> Analítica operacional
+EN: <span>04</span> Operational analytics
+
+049 (igual)
+ES: <span class="cap-box-num">01 / 04</span>
+EN: <span class="cap-box-num">01 / 04</span>
+
+050
+ES: ANALÍTICA CON IA E INTELIGENCIA DE INTERACCIONES
+EN: AI-POWERED ANALYTICS &amp; INTERACTION INTELLIGENCE
+
+051
+ES: Analítica conversacional · Speech &amp; Text Analytics · AI Insights · Detección de patrones · OmniVision
+EN: Conversational analytics · Speech &amp; Text Analytics · AI Insights · Pattern detection · OmniVision
+
+052
+ES: Analiza conversaciones y datos de interacción para identificar patrones, comprender comportamientos y descubrir oportunidades de mejora.
+EN: Analyze conversations and interaction data to identify patterns, understand behaviors, and uncover improvement opportunities.
+
+053 (igual)
+ES: <span class="cap-box-num">02 / 04</span>
+EN: <span class="cap-box-num">02 / 04</span>
+
+054
+ES: GESTIÓN Y OPTIMIZACIÓN DE LA FUERZA LABORAL
+EN: WORKFORCE MANAGEMENT &amp; OPTIMIZATION
+
+055 (igual)
+ES: WFM · WFO · Forecasting · Scheduling · Intraday · Adherence
+EN: WFM · WFO · Forecasting · Scheduling · Intraday · Adherence
+
+056
+ES: Planifica la capacidad operativa, distribuye recursos según la demanda y optimiza la gestión de agentes y turnos.
+EN: Plan operational capacity, allocate resources based on demand, and optimize agent and shift management.
+
+057 (igual)
+ES: <span class="cap-box-num">03 / 04</span>
+EN: <span class="cap-box-num">03 / 04</span>
+
+058
+ES: INTELIGENCIA DE CALIDAD Y DESEMPEÑO
+EN: QUALITY &amp; PERFORMANCE INTELLIGENCE
+
+059
+ES: Quality Management · Evaluaciones con IA · Coaching · Compliance
+EN: Quality Management · AI-powered evaluations · Coaching · Compliance
+
+060
+ES: Evalúa interacciones, detecta desviaciones y convierte hallazgos de calidad en acciones de coaching y mejora del desempeño.
+EN: Evaluate interactions, detect deviations, and turn quality findings into coaching and performance improvement actions.
+
+061 (igual)
+ES: <span class="cap-box-num">04 / 04</span>
+EN: <span class="cap-box-num">04 / 04</span>
+
+062
+ES: ANALÍTICA OPERACIONAL Y BUSINESS INTELLIGENCE
+EN: OPERATIONAL ANALYTICS &amp; BUSINESS INTELLIGENCE
+
+063
+ES: Dashboards · Reporting · KPIs · Integración de datos · Operational Intelligence
+EN: Dashboards · Reporting · KPIs · Data integration · Operational Intelligence
+
+064
+ES: Centraliza indicadores y tendencias para visualizar resultados, identificar variaciones y respaldar decisiones operativas y de negocio.
+EN: Centralize metrics and trends to visualize results, identify variations, and support operational and business decisions.
+
+065 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+066 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+067
+ES: Convierte tus datos en mejores decisiones →
+EN: Turn your data into better decisions →
+
+068
+ES: <span class="eyebrow">ANALÍTICA AVANZADA CON IA PARA CONTACT CENTER</span>
+EN: <span class="eyebrow">AI-POWERED ADVANCED ANALYTICS FOR CONTACT CENTERS</span>
+
+069
+ES: Descubre qué ocurre en tus interacciones y <span class="accent">qué está impulsando los resultados.</span>
+EN: Discover what's happening in your interactions and <span class="accent">what's driving results.</span>
+
+070
+ES: Transforma conversaciones de voz y canales digitales en <strong style="color:#0f172a;font-weight:700">inteligencia accionable</strong>. La IA analiza <strong style="color:#0f172a;font-weight:700">las interacciones a escala</strong> para identificar tendencias, comprender comportamientos y descubrir factores que afectan <strong style="color:#0f172a;font-weight:700">la experiencia del cliente y el desempeño de la operación</strong>.
+EN: Turn voice and digital conversations into <strong style="color:#0f172a;font-weight:700">actionable intelligence</strong>. AI analyzes <strong style="color:#0f172a;font-weight:700">interactions at scale</strong> to identify trends, understand behaviors, and uncover the factors that affect <strong style="color:#0f172a;font-weight:700">customer experience and operational performance</strong>.
+
+071 (texto alternativo de imagen)
+ES: Motivos y tendencias de contacto en Contact Center
+EN: Contact reasons and trends in the contact center
+
+072 (texto alternativo de imagen)
+ES: Experiencia y sentimiento en interacciones omnicanal
+EN: Experience and sentiment in omnichannel interactions
+
+073 (texto alternativo de imagen)
+ES: Fricciones en el journey del cliente
+EN: Friction points in the customer journey
+
+074 (texto alternativo de imagen)
+ES: Resolución y desempeño operativo
+EN: Resolution and operational performance
+
+075 (texto alternativo de imagen)
+ES: Oportunidades de negocio y retención
+EN: Business and retention opportunities
+
+076
+ES: ¿Qué puedes descubrir a través de la analítica de interacciones?
+EN: What can you discover through interaction analytics?
+
+077
+ES: Motivos y tendencias de contacto
+EN: Contact reasons and trends
+
+078
+ES: qué consultan los clientes, qué necesitan y qué genera mayor demanda.
+EN: what customers ask about, what they need, and what drives the most demand.
+
+079
+ES: Experiencia y sentimiento
+EN: Experience and sentiment
+
+080
+ES: señales de satisfacción, frustración, esfuerzo y comportamiento.
+EN: signals of satisfaction, frustration, effort, and behavior.
+
+081
+ES: Fricciones en el journey
+EN: Journey friction
+
+082
+ES: obstáculos, transferencias, repeticiones y puntos de abandono.
+EN: obstacles, transfers, repeat contacts, and drop-off points.
+
+083
+ES: Resolución y desempeño
+EN: Resolution and performance
+
+084
+ES: patrones relacionados con FCR, recurrencia, tiempos y efectividad.
+EN: patterns related to FCR, recurrence, handling times, and effectiveness.
+
+085
+ES: Oportunidades de negocio
+EN: Business opportunities
+
+086
+ES: señales de retención, conversión, venta y mejora del servicio.
+EN: signals for retention, conversion, sales, and service improvement.
+
+087
+ES: Transforma miles de interacciones en insights que permiten comprender las necesidades de tus clientes, identificar factores que afectan la operación y descubrir oportunidades de mejora.
+EN: Turn thousands of interactions into insights that help you understand your customers' needs, identify factors that affect the operation, and uncover improvement opportunities.
+
+088
+ES: <span class="eyebrow">WORKFORCE MANAGEMENT &amp; INTELIGENCIA DE LA FUERZA LABORAL</span>
+EN: <span class="eyebrow">WORKFORCE MANAGEMENT &amp; WORKFORCE INTELLIGENCE</span>
+
+089
+ES: Optimiza la planificación y productividad de tu fuerza laboral <span class="accent">según la demanda real.</span>
+EN: Optimize workforce planning and productivity <span class="accent">based on real demand.</span>
+
+090 (igual)
+ES: <span>Workforce Management</span><span>Forecasting</span><span>Scheduling</span><span>Intraday</span>
+EN: <span>Workforce Management</span><span>Forecasting</span><span>Scheduling</span><span>Intraday</span>
+
+091
+ES: <strong style="color:#0f172a;font-weight:700">Planifica y dimensiona tu fuerza laboral</strong> a partir de <strong style="color:#0f172a;font-weight:700">la demanda, disponibilidad y desempeño</strong>. Anticipa necesidades, organiza turnos y ajusta recursos para mantener la cobertura, <strong style="color:#0f172a;font-weight:700">los niveles de servicio</strong> y la eficiencia operativa.
+EN: <strong style="color:#0f172a;font-weight:700">Plan and size your workforce</strong> based on <strong style="color:#0f172a;font-weight:700">demand, availability, and performance</strong>. Anticipate needs, organize shifts, and adjust resources to maintain coverage, <strong style="color:#0f172a;font-weight:700">service levels</strong>, and operational efficiency.
+
+092
+ES: FORECASTING
+EN: Forecasting
+
+093
+ES: Predice volúmenes, demanda por canal y requerimientos de capacidad para anticipar necesidades operativas.
+EN: Predict volumes, demand by channel, and capacity requirements to anticipate operational needs.
+
+094
+ES: SCHEDULING
+EN: Scheduling
+
+095
+ES: Organiza turnos, horarios y recursos según demanda, habilidades, disponibilidad y objetivos de servicio.
+EN: Organize shifts, schedules, and resources based on demand, skills, availability, and service goals.
+
+096 (igual)
+ES: INTRADAY MANAGEMENT
+EN: INTRADAY MANAGEMENT
+
+097
+ES: Detecta desviaciones y ajusta recursos ante cambios en volumen, adherencia o capacidad operativa.
+EN: Detect deviations and adjust resources as volume, adherence, or operational capacity changes.
+
+098 (igual)
+ES: PERFORMANCE &amp; ADHERENCE
+EN: PERFORMANCE &amp; ADHERENCE
+
+099
+ES: Monitorea ocupación, adherencia, disponibilidad y productividad para mejorar el desempeño de los equipos.
+EN: Monitor occupancy, adherence, availability, and productivity to improve team performance.
+
+100
+ES: Una planificación más precisa permite mejorar la cobertura, reducir la capacidad ociosa y mantener un mayor control sobre los costos operativos.
+EN: More accurate planning improves coverage, reduces idle capacity, and gives you greater control over operating costs.
+
+101
+ES: <span class="eyebrow">INTELIGENCIA DE CALIDAD Y DESEMPEÑO</span>
+EN: <span class="eyebrow">QUALITY &amp; PERFORMANCE INTELLIGENCE</span>
+
+102
+ES: Automatiza la evaluación de calidad <span class="accent">y mejora el desempeño a escala.</span>
+EN: Automate quality evaluation <span class="accent">and improve performance at scale.</span>
+
+103 (igual)
+ES: <span>Quality Management</span><span>AI Quality</span><span>Compliance</span><span>Coaching</span>
+EN: <span>Quality Management</span><span>AI Quality</span><span>Compliance</span><span>Coaching</span>
+
+104
+ES: La evaluación manual de <strong style="color:#0f172a;font-weight:700">una muestra limitada</strong> no siempre permite comprender la calidad real de la operación. <strong style="color:#0f172a;font-weight:700">La analítica y la IA</strong> amplían la visibilidad sobre las interacciones, detectan desviaciones y generan hallazgos que permiten mejorar la atención, el cumplimiento y <strong style="color:#0f172a;font-weight:700">el desempeño de los agentes</strong>.
+EN: Manually evaluating <strong style="color:#0f172a;font-weight:700">a limited sample</strong> doesn't always reveal the true quality of your operation. <strong style="color:#0f172a;font-weight:700">Analytics and AI</strong> expand visibility into interactions, detect deviations, and generate findings that help improve service, compliance, and <strong style="color:#0f172a;font-weight:700">agent performance</strong>.
+
+105 (texto alternativo de imagen)
+ES: Evaluación inteligente de calidad en Contact Center
+EN: Intelligent quality evaluation in the contact center
+
+106 (texto alternativo de imagen)
+ES: Calidad y compliance en interacciones omnicanal
+EN: Quality and compliance in omnichannel interactions
+
+107 (texto alternativo de imagen)
+ES: Desempeño de agentes y detección de brechas
+EN: Agent performance and gap detection
+
+108 (texto alternativo de imagen)
+ES: Coaching basado en evidencia
+EN: Evidence-based coaching
+
+109 (texto alternativo de imagen)
+ES: Mejora continua de calidad y desempeño
+EN: Continuous quality and performance improvement
+
+110
+ES: Evaluación inteligente
+EN: Intelligent evaluation
+
+111
+ES: analiza interacciones con criterios de calidad definidos y mayor cobertura.
+EN: analyzes interactions against defined quality criteria with broader coverage.
+
+112
+ES: Calidad y compliance
+EN: Quality and compliance
+
+113
+ES: identifica incumplimientos, errores, riesgos y desviaciones de protocolos.
+EN: identifies non-compliance, errors, risks, and protocol deviations.
+
+114
+ES: Desempeño de agentes
+EN: Agent performance
+
+115
+ES: reconoce fortalezas y brechas que afectan los resultados.
+EN: recognizes strengths and gaps that affect results.
+
+116
+ES: orienta acciones de mejora a partir de hallazgos reales.
+EN: guides improvement actions based on real findings.
+
+117
+ES: Mejora continua
+EN: Continuous improvement
+
+118
+ES: monitorea la evolución de la calidad, consistencia y desempeño de la atención.
+EN: tracks how service quality, consistency, and performance evolve.
+
+119
+ES: Más visibilidad sobre la calidad real del servicio. Menos dependencia de evaluaciones manuales. Más oportunidades para mejorar el desempeño de toda la operación.
+EN: More visibility into the true quality of your service. Less reliance on manual evaluations. More opportunities to improve performance across the entire operation.
+
+120
+ES: <span class="eyebrow">CICLO DE OPTIMIZACIÓN OPERATIVA</span>
+EN: <span class="eyebrow">OPERATIONAL OPTIMIZATION CYCLE</span>
+
+121
+ES: De los datos a la mejora continua <span class="accent">del Contact Center.</span>
+EN: From data to continuous <span class="accent">contact center improvement.</span>
+
+122
+ES: <strong style="color:#0f172a;font-weight:700">La inteligencia operativa</strong> conecta <strong style="color:#0f172a;font-weight:700">análisis, planificación y desempeño</strong> para identificar oportunidades, tomar decisiones y medir su impacto. Un ciclo continuo que transforma los datos de la operación en <strong style="color:#0f172a;font-weight:700">acciones concretas de mejora</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">Operational intelligence</strong> connects <strong style="color:#0f172a;font-weight:700">analysis, planning, and performance</strong> to identify opportunities, make decisions, and measure their impact. A continuous cycle that turns operational data into <strong style="color:#0f172a;font-weight:700">concrete improvement actions</strong>.
+
+123 (igual)
+ES: <span class="flow-num">01</span>
+EN: <span class="flow-num">01</span>
+
+124
+ES: OBSERVAR
+EN: OBSERVE
+
+125
+ES: Interacciones · KPIs · Demanda · Calidad · Workforce
+EN: Interactions · KPIs · Demand · Quality · Workforce
+
+126 (igual)
+ES: <span class="flow-num">02</span>
+EN: <span class="flow-num">02</span>
+
+127
+ES: ENTENDER
+EN: UNDERSTAND
+
+128
+ES: IA · Patrones · Tendencias · Causas · Insights
+EN: AI · Patterns · Trends · Root causes · Insights
+
+129 (igual)
+ES: <span class="flow-num">03</span>
+EN: <span class="flow-num">03</span>
+
+130
+ES: ACTUAR
+EN: ACT
+
+131
+ES: Decisiones · Coaching · Ajustes · Intervenciones
+EN: Decisions · Coaching · Adjustments · Interventions
+
+132 (igual)
+ES: <span class="flow-num">04</span>
+EN: <span class="flow-num">04</span>
+
+133
+ES: OPTIMIZAR
+EN: OPTIMIZE
+
+134
+ES: Productividad · Costos · CX · Calidad · Capacidad
+EN: Productivity · Costs · CX · Quality · Capacity
+
+135
+ES: <i class="fa-solid fa-arrows-rotate" aria-hidden="true"/> <span>Medir el impacto y volver a observar.</span>
+EN: <i class="fa-solid fa-arrows-rotate" aria-hidden="true"/> <span>Measure the impact and observe again.</span>
+
+136
+ES: Cada acción genera nuevos resultados que pueden medirse y analizarse. Así, la operación aprende de su desempeño, evalúa el impacto de las decisiones y encuentra nuevas oportunidades para optimizar continuamente.
+EN: Every action produces new results that can be measured and analyzed. That way, the operation learns from its performance, evaluates the impact of its decisions, and finds new opportunities to keep optimizing.
+
+137
+ES: Identifica oportunidades de mejora en tu operación →
+EN: Identify improvement opportunities in your operation →
+
+138
+ES: <span class="eyebrow">IMPACTO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">OPERATIONAL IMPACT</span>
+
+139
+ES: Inteligencia que mejora <span class="accent">cada dimensión de tu Contact Center.</span>
+EN: Intelligence that improves <span class="accent">every dimension of your contact center.</span>
+
+140
+ES: 01 · EXPERIENCIA DEL CLIENTE (CX)
+EN: 01 · CUSTOMER EXPERIENCE (CX)
+
+141
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identificación de fricciones en el journey.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identification of journey friction points.</span>
+
+142
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detección de motivos de insatisfacción.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detection of dissatisfaction drivers.</span>
+
+143
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Análisis del esfuerzo y comportamiento del cliente.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Analysis of customer effort and behavior.</span>
+
+144
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identificación de oportunidades de resolución.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identification of resolution opportunities.</span>
+
+145
+ES: 02 · PRODUCTIVIDAD Y DESEMPEÑO
+EN: 02 · PRODUCTIVITY &amp; PERFORMANCE
+
+146
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identificación de brechas de desempeño.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identification of performance gaps.</span>
+
+147
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detección de oportunidades de coaching.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detection of coaching opportunities.</span>
+
+148
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Análisis de factores que afectan la productividad.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Analysis of factors that affect productivity.</span>
+
+149
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Seguimiento de adherencia y eficiencia.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Tracking of adherence and efficiency.</span>
+
+150
+ES: 03 · COSTOS Y EFICIENCIA OPERATIVA
+EN: 03 · COSTS &amp; OPERATIONAL EFFICIENCY
+
+151
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Optimización de recursos y capacidad.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Resource and capacity optimization.</span>
+
+152
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identificación de ineficiencias operativas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Identification of operational inefficiencies.</span>
+
+153
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detección de reprocesos y contactos repetidos.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detection of rework and repeat contacts.</span>
+
+154
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Mejor aprovechamiento de la fuerza laboral.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Better use of the workforce.</span>
+
+155
+ES: 04 · CALIDAD Y DECISIONES OPERATIVAS
+EN: 04 · QUALITY &amp; OPERATIONAL DECISIONS
+
+156
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detección de errores y desviaciones de calidad.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Detection of errors and quality deviations.</span>
+
+157
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Monitoreo de estándares y compliance.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Monitoring of standards and compliance.</span>
+
+158
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Análisis de KPIs y tendencias operativas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Analysis of KPIs and operational trends.</span>
+
+159
+ES: <i class="fa-solid fa-check" aria-hidden="true"/><span>Priorización de acciones basadas en datos e insights.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/><span>Prioritization of actions based on data and insights.</span>
+
+160
+ES: <span class="eyebrow">ANALÍTICA · WORKFORCE · CALIDAD</span>
+EN: <span class="eyebrow">ANALYTICS · WORKFORCE · QUALITY</span>
+
+161
+ES: Preguntas frecuentes sobre <span class="accent">Analítica y Optimización Operativa</span>
+EN: Frequently asked questions about <span class="accent">Analytics and Operational Optimization</span>
+
+162
+ES: <span class="faq-q-text">¿Cómo ayuda la analítica avanzada con IA a optimizar un Contact Center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How does AI-powered advanced analytics help optimize a contact center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+163
+ES: La analítica avanzada con IA procesa grandes volúmenes de interacciones y datos operativos para identificar patrones, tendencias, comportamientos y oportunidades de mejora que difícilmente se detectan mediante análisis tradicionales.
+EN: AI-powered advanced analytics processes large volumes of interactions and operational data to identify patterns, trends, behaviors, and improvement opportunities that are hard to detect with traditional analysis.
+
+164
+ES: <span class="faq-q-text">¿Qué información puede descubrir la IA al analizar las interacciones con clientes?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What can AI discover by analyzing customer interactions?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+165
+ES: Permite identificar motivos de contacto, tendencias de insatisfacción, fricciones en el journey, contactos repetidos, patrones de comportamiento y oportunidades de mejora en la experiencia y resolución.
+EN: It can identify contact reasons, dissatisfaction trends, journey friction, repeat contacts, behavioral patterns, and opportunities to improve the experience and resolution.
+
+166
+ES: <span class="faq-q-text">¿Cómo identificar las causas que afectan el desempeño de un Contact Center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can you identify the causes that affect contact center performance?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+167
+ES: La analítica conecta datos de interacciones, KPIs, calidad y desempeño para detectar patrones y posibles factores que afectan los resultados. Esto facilita comprender las desviaciones y priorizar acciones de mejora.
+EN: Analytics connects interaction data, KPIs, quality, and performance to detect patterns and potential factors that affect results. This makes it easier to understand deviations and prioritize improvement actions.
+
+168
+ES: <span class="faq-q-text">¿Cómo reducir costos operativos sin afectar la experiencia del cliente?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can you reduce operating costs without hurting the customer experience?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+169
+ES: El análisis de demanda, productividad, contactos repetidos y capacidad operativa permite detectar ineficiencias, optimizar recursos y mejorar procesos sin comprometer la calidad de la atención.
+EN: Analyzing demand, productivity, repeat contacts, and operational capacity helps you detect inefficiencies, optimize resources, and improve processes without compromising service quality.
+
+170
+ES: <span class="faq-q-text">¿Cómo optimizar la planificación y el dimensionamiento de agentes?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can you optimize agent planning and sizing?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+171
+ES: Workforce Management utiliza pronósticos de demanda, patrones de contacto y disponibilidad para planificar turnos, dimensionar recursos y ajustar la capacidad operativa según las necesidades del Contact Center.
+EN: Workforce Management uses demand forecasts, contact patterns, and availability to plan shifts, size resources, and adjust operational capacity to the contact center's needs.
+
+172
+ES: <span class="faq-q-text">¿Cómo mejorar la calidad y el desempeño de los agentes mediante inteligencia artificial?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can artificial intelligence improve agent quality and performance?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+173
+ES: La IA amplía el análisis de interacciones, identifica desviaciones, reconoce patrones de desempeño y detecta oportunidades de coaching, permitiendo impulsar mejoras en la calidad y consistencia del servicio.
+EN: AI expands interaction analysis, identifies deviations, recognizes performance patterns, and detects coaching opportunities, helping drive improvements in service quality and consistency.
+
+174 (texto alternativo de imagen)
+ES: Inteligencia Operativa ICQ24 para Contact Center
+EN: ICQ24 Operational Intelligence for contact centers
+
+175
+ES: <span class="eyebrow">INTELIGENCIA OPERATIVA ICQ24</span>
+EN: <span class="eyebrow">ICQ24 OPERATIONAL INTELLIGENCE</span>
+
+176
+ES: Entiende más de tu operación. Optimiza el desempeño. <span class="accent">Mejora continuamente.</span>
+EN: Understand your operation better. Optimize performance. <span class="accent">Improve continuously.</span>
+
+177
+ES: Una operación eficiente no depende únicamente de medir resultados, sino de comprender qué los genera, anticipar necesidades y actuar sobre las oportunidades de mejora.
+EN: An efficient operation doesn't depend only on measuring results — it depends on understanding what drives them, anticipating needs, and acting on improvement opportunities.
+
+178
+ES: <strong style="color:#ffffff;font-weight:700">En ICQ24</strong> conectamos datos, analítica avanzada, inteligencia de interacciones, workforce management y calidad para transformar el desempeño de tu Contact Center en decisiones que impulsan <strong style="color:#ffffff;font-weight:700">productividad, eficiencia y experiencia del cliente</strong>.
+EN: <strong style="color:#ffffff;font-weight:700">At ICQ24</strong>, we connect data, advanced analytics, interaction intelligence, workforce management, and quality to turn your contact center's performance into decisions that drive <strong style="color:#ffffff;font-weight:700">productivity, efficiency, and customer experience</strong>.
+
+179
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimiza la inteligencia de tu operación
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Optimize your operation's intelligence
+
+180
+ES: Hablemos de tus retos operativos  →
+EN: Let's talk about your operational challenges →

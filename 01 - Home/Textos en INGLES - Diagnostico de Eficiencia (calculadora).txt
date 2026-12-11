@@ -1,0 +1,417 @@
+TEXTOS EN INGLÉS (EE. UU.) — Diagnostico de Eficiencia (calculadora)
+Formato de la ventana de traducción de Odoo · vista: Diagnostico_Eficiencia_Five9_v14-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: Diagnóstico referencial · Contact Center
+EN: Reference assessment · Contact Center
+
+002
+ES: ¿Qué tan eficiente es hoy tu operación de <span class="hl">Contact Center</span>?
+EN: How efficient is your <span class="hl">contact center</span>operation today?
+
+003
+ES: Evalúa qué tan eficiente es tu operación frente a <strong style="color:#0f172a;font-weight:700">los estándares de la industria</strong>, identifica las ineficiencias que pueden estar impactando tus costos y desempeño, y descubre <strong style="color:#0263e2;font-weight:700">cuánto podrías optimizar con Five9</strong> mediante automatización, omnicanalidad, inteligencia artificial y tecnologías que potencian la productividad y la gestión de tu Contact Center.
+EN: Assess how efficient your operation is compared to <strong style="color:#0f172a;font-weight:700">industry standards</strong>, identify the inefficiencies that may be affecting your costs and performance, and discover <strong style="color:#0263e2;font-weight:700">how much you could optimize with Five9</strong> through automation, omnichannel, artificial intelligence, and technologies that boost your contact center's productivity and management.
+
+004
+ES: <strong>Ejercicio referencial.</strong> No usa precios, licencias, plazos ni datos comerciales de Five9. Los resultados son estimaciones basadas en benchmarks de mercado y supuestos del modelo; el análisis personalizado lo realiza el equipo de ICQ24.
+EN: <strong>Reference exercise.</strong> It does not use Five9 pricing, licensing, timelines, or commercial data. Results are estimates based on market benchmarks and model assumptions; the personalized analysis is carried out by the ICQ24 team.
+
+005 (etiqueta para lectores de pantalla (no se ve))
+ES: Cómo funciona
+EN: How it works
+
+006
+ES: <span class="step-n" aria-hidden="true">1</span>Ingresa tus datos
+EN: <span class="step-n" aria-hidden="true">1</span>Enter your data
+
+007
+ES: <span class="step-n" aria-hidden="true">2</span>Revisa tu semáforo
+EN: <span class="step-n" aria-hidden="true">2</span>Review your scorecard
+
+008
+ES: <span class="step-n" aria-hidden="true">3</span>Descarga tu informe
+EN: <span class="step-n" aria-hidden="true">3</span>Download your report
+
+009
+ES: <small>Tu semáforo · ejemplo</small><span class="ui-dots"><i/><i/><i/></span>
+EN: <small>Your scorecard · example</small><span class="ui-dots"><i/><i/><i/></span>
+
+010
+ES: 14%<small>Ineficiencia moderada</small>
+EN: 14%<small>Moderate inefficiency</small>
+
+011
+ES: <i style="background:#f0ad0f"/>AHT<b>Atención</b>
+EN: <i style="background:#f0ad0f"/>AHT<b>Needs attention</b>
+
+012
+ES: <i style="background:#f0ad0f"/>FCR<b>Atención</b>
+EN: <i style="background:#f0ad0f"/>FCR<b>Needs attention</b>
+
+013
+ES: <i style="background:#3b935d"/>Rotación<b>En rango</b>
+EN: <i style="background:#3b935d"/>Attrition<b>On target</b>
+
+014
+ES: <i style="background:#f0ad0f"/>SLA<b>Atención</b>
+EN: <i style="background:#f0ad0f"/>SLA<b>Needs attention</b>
+
+015
+ES: <small>Potencial con Five9</small><b>15%</b><span class="ui-spark"><i style="height:35%"/><i style="height:55%"/><i style="height:45%"/><i style="height:70%"/><i style="height:100%"/></span>
+EN: <small>Potential with Five9</small><b>15%</b><span class="ui-spark"><i style="height:35%"/><i style="height:55%"/><i style="height:45%"/><i style="height:70%"/><i style="height:100%"/></span>
+
+016
+ES: <small>Costo mensual</small>
+EN: <small>Monthly cost</small>
+
+017
+ES: <em><span>Actual</span><span>Optimizado (est.)</span></em>
+EN: <em><span>Current</span><span>Optimized (est.)</span></em>
+
+018
+ES: Tu operación actual
+EN: Your current operation
+
+019 (título al pasar el mouse)
+ES: obligatorio
+EN: required
+
+020
+ES: Datos base para calcular el costo de tu operación. Los campos con <abbr class="req" title="obligatorio">*</abbr> son obligatorios.
+EN: Baseline data to calculate your operation's cost. Fields marked with <abbr class="req" title="required">*</abbr> are required.
+
+021
+ES: <span id="ex-text">Los campos traen <strong>valores de ejemplo</strong>. Reemplázalos por los de tu operación.</span>
+EN: <span id="ex-text">The fields include <strong>sample values</strong>. Replace them with your operation's data.</span>
+
+022
+ES: Borrar todos los datos
+EN: Clear all data
+
+023
+ES: Agentes activos <abbr class="req" title="obligatorio">*</abbr>
+EN: Active agents <abbr class="req" title="required">*</abbr>
+
+024
+ES: <span class="hint" id="h-agents">Total de agentes en tu Contact Center</span>
+EN: <span class="hint" id="h-agents">Total agents in your contact center</span>
+
+025 (valor del campo · igual)
+ES: 80
+EN: 80
+
+026
+ES: <span class="sfx" aria-hidden="true">agentes</span>
+EN: <span class="sfx" aria-hidden="true">agents</span>
+
+027
+ES: Costo mensual por agente (USD) <abbr class="req" title="obligatorio">*</abbr>
+EN: Monthly cost per agent (USD) <abbr class="req" title="required">*</abbr>
+
+028
+ES: <span class="hint" id="h-salary">Salario + prestaciones + cargas laborales</span>
+EN: <span class="hint" id="h-salary">Salary + benefits + payroll costs</span>
+
+029 (valor del campo · igual)
+ES: 1200
+EN: 1200
+
+030
+ES: Interacciones totales al mes <abbr class="req" title="obligatorio">*</abbr>
+EN: Total interactions per month <abbr class="req" title="required">*</abbr>
+
+031
+ES: <span class="hint" id="h-volume">Voz, chat, WhatsApp, email y redes</span>
+EN: <span class="hint" id="h-volume">Voice, chat, WhatsApp, email, and social media</span>
+
+032 (valor del campo · igual)
+ES: 25000
+EN: 25000
+
+033
+ES: <span class="sfx" aria-hidden="true">int./mes</span>
+EN: <span class="sfx" aria-hidden="true">int./mo</span>
+
+034
+ES: Tiempo promedio por interacción (AHT)
+EN: Average handle time (AHT)
+
+035
+ES: <span class="hint" id="h-aht">En segundos (ej.: 7 min = 420)</span>
+EN: <span class="hint" id="h-aht">In seconds (e.g., 7 min = 420)</span>
+
+036 (valor del campo · igual)
+ES: 420
+EN: 420
+
+037
+ES: <span class="sfx" aria-hidden="true">seg</span>
+EN: <span class="sfx" aria-hidden="true">sec</span>
+
+038
+ES: Tipo de operación
+EN: Operation type
+
+039
+ES: <span class="hint" id="h-channel">Canal dominante en tu operación</span> <select id="f-channel" aria-describedby="h-channel"> <option value="voice">Mayoría llamadas de voz</option> <option value="blended" selected="selected">Mixta (voz + digital)</option> <option value="digital">Mayoría canales digitales</option> </select>
+EN: <span class="hint" id="h-channel">Dominant channel in your operation</span> <select id="f-channel" aria-describedby="h-channel"> <option value="voice">Mostly voice calls</option> <option value="blended" selected="selected">Mixed (voice + digital)</option> <option value="digital">Mostly digital channels</option> </select>
+
+040
+ES: Costo mensual de plataforma (USD)
+EN: Monthly platform cost (USD)
+
+041
+ES: <span class="hint" id="h-platform">Licencias, soporte e integraciones actuales</span>
+EN: <span class="hint" id="h-platform">Current licenses, support, and integrations</span>
+
+042 (valor del campo · igual)
+ES: 8000
+EN: 8000
+
+043
+ES: Indicadores de fricción operativa
+EN: Operational friction indicators
+
+044
+ES: Con estos datos el semáforo compara tu operación con el estándar de la industria. Si no tienes un dato, déjalo vacío: se marcará como “sin dato”, nunca como eficiente.
+EN: With this data, the scorecard compares your operation with the industry standard. If you don't have a value, leave it blank: it will be marked as "no data," never as efficient.
+
+045
+ES: Tasa de recontacto (%)
+EN: Recontact rate (%)
+
+046
+ES: <span class="hint" id="h-recontact">Clientes que vuelven por el mismo tema (100% − FCR)</span>
+EN: <span class="hint" id="h-recontact">Customers who come back about the same issue (100% − FCR)</span>
+
+047 (valor del campo · igual)
+ES: 28
+EN: 28
+
+048
+ES: Rotación anual de agentes (%)
+EN: Annual agent attrition (%)
+
+049
+ES: <span class="hint" id="h-turnover">Agentes que salen del equipo en un año</span>
+EN: <span class="hint" id="h-turnover">Agents who leave the team within a year</span>
+
+050 (valor del campo · igual)
+ES: 35
+EN: 35
+
+051
+ES: Costo de reemplazar un agente (USD)
+EN: Cost to replace an agent (USD)
+
+052
+ES: <span class="hint" id="h-training">Selección, contratación y capacitación. Si no lo sabes, déjalo vacío</span>
+EN: <span class="hint" id="h-training">Recruiting, hiring, and training. If you don't know, leave it blank</span>
+
+053 (valor del campo · igual)
+ES: 2500
+EN: 2500
+
+054
+ES: Impacto mensual de backlog y SLA (USD)
+EN: Monthly backlog and SLA impact (USD)
+
+055
+ES: <span class="hint" id="h-sla">Abandono, backlog, SLA incumplidos o retrabajo. Opcional</span>
+EN: <span class="hint" id="h-sla">Abandonment, backlog, missed SLAs, or rework. Optional</span>
+
+056 (valor del campo · igual)
+ES: 3000
+EN: 3000
+
+057
+ES: Interacciones atendidas por un agente humano
+EN: Interactions handled by a human agent
+
+058 (igual)
+ES: <output class="rv" id="humanLabel" for="f-human">70%</output>
+EN: <output class="rv" id="humanLabel" for="f-human">70%</output>
+
+059
+ES: <span class="hint" id="h-human">¿Qué porcentaje de tus interacciones necesita hoy que un agente las atienda? Un valor alto indica poca automatización.</span>
+EN: <span class="hint" id="h-human">What percentage of your interactions currently needs an agent to handle it? A high value indicates little automation.</span>
+
+060 (valor del campo · igual)
+ES: 70
+EN: 70
+
+061
+ES: <span>20% · muy automatizado</span><span>100% · todo pasa por un agente</span>
+EN: <span>20% · highly automated</span><span>100% · everything goes to an agent</span>
+
+062
+ES: Tu resultado
+EN: Your result
+
+063
+ES: <span class="badge-ex" id="badge-ex">Ejemplo con datos de referencia</span>
+EN: <span class="badge-ex" id="badge-ex">Example with reference data</span>
+
+064
+ES: <i aria-hidden="true"/><span id="ps-title">Ingresa los datos de tu operación</span>
+EN: <i aria-hidden="true"/><span id="ps-title">Enter your operation's data</span>
+
+065
+ES: Completa agentes, costo por agente e interacciones para ver el diagnóstico.
+EN: Fill in agents, cost per agent, and interactions to see the assessment.
+
+066
+ES: Ineficiencia operativa actual (estimada)
+EN: Current operational inefficiency (estimated)
+
+067
+ES: <span class="kpi-stage st-none" id="kpiStage">Sin calcular</span>
+EN: <span class="kpi-stage st-none" id="kpiStage">Not calculated</span>
+
+068 (etiqueta para lectores de pantalla (no se ve))
+ES: Escala sin calcular
+EN: Scale not calculated
+
+069 (igual)
+ES: <span style="left:0">0</span><span style="left:16.667%">5</span><span style="left:33.333%">10</span><span style="left:66.667%">20</span><span style="left:100%">30%+</span>
+EN: <span style="left:0">0</span><span style="left:16.667%">5</span><span style="left:33.333%">10</span><span style="left:66.667%">20</span><span style="left:100%">30%+</span>
+
+070
+ES: Del costo mensual es sobrecosto frente al estándar: rellamadas, rotación, exceso de AHT y backlog/SLA.
+EN: Of your monthly cost is overspend compared to the standard: repeat calls, attrition, excess AHT, and backlog/SLA.
+
+071
+ES: Potencial de mejora con Five9 (estimado)
+EN: Improvement potential with Five9 (estimated)
+
+072
+ES: Del costo total que podría optimizarse (referencial).
+EN: Of your total cost that could be optimized (reference).
+
+073 (etiqueta para lectores de pantalla (no se ve))
+ES: Semáforo por área
+EN: Scorecard by area
+
+074 (etiqueta para lectores de pantalla (no se ve))
+ES: Comparativo de costo mensual estimado
+EN: Estimated monthly cost comparison
+
+075
+ES: <span>Costo operativo mensual actual</span><strong id="mCurrCost">—</strong>
+EN: <span>Current monthly operating cost —</span><strong id="mCurrCost">—</strong>
+
+076
+ES: <span>Sobrecosto frente al estándar</span><strong id="mHidden">—</strong>
+EN: <span>Overspend vs. standard —</span><strong id="mHidden">—</strong>
+
+077
+ES: <span>Costo con operación optimizada</span><strong id="mOptCost">—</strong>
+EN: <span>Cost with an optimized operation —</span><strong id="mOptCost">—</strong>
+
+078
+ES: <span>Diferencia mensual estimada</span><strong id="mMonthly">—</strong>
+EN: <span>Estimated monthly difference —</span><strong id="mMonthly">—</strong>
+
+079
+ES: <span>Diferencia anual estimada</span><strong id="mAnnual">—</strong>
+EN: <span>Estimated annual difference —</span><strong id="mAnnual">—</strong>
+
+080
+ES: Sin costos de implementación ni licencias de Five9. Estimación referencial.
+EN: Excludes Five9 implementation and licensing costs. Reference estimate.
+
+081
+ES: <span class="btn-pdf-label">Descargar informe en PDF</span>
+EN: <span class="btn-pdf-label">Download PDF report</span>
+
+082
+ES: Completa los datos obligatorios para generar el informe
+EN: Fill in the required fields to generate the report
+
+083
+ES: Ver el análisis detallado
+EN: See the detailed analysis
+
+084
+ES: ¿Dónde está la ineficiencia operativa?
+EN: Where is the operational inefficiency?
+
+085
+ES: Solo se muestran los puntos que hoy se alejan del estándar de la industria, ordenados por severidad e impacto.
+EN: Only the areas that currently fall short of the industry standard are shown, ordered by severity and impact.
+
+086
+ES: Áreas que hoy están en rango
+EN: Areas currently on target
+
+087
+ES: <strong>Cómo leer:</strong> el índice de ineficiencia mide el sobrecosto de tu operación frente al estándar de la industria. Menos de 5% es verde (eficiente), de 5% a 9% amarillo (con puntos a mejorar), de 10% a 19% naranja (moderada) y 20% o más rojo (alta). Cada área tiene además su propio semáforo (verde: en rango · amarillo: atención · rojo: crítico · gris: sin dato); si hay áreas críticas, el nivel general no puede ser verde. En cada tarjeta verás lo que ese punto te cuesta hoy, cuánto está por encima del estándar y la mejora mensual estimada con Five9.
+EN: <strong>How to read it:</strong> the inefficiency index measures your operation's overspend compared to the industry standard. Under 5% is green (efficient), 5% to 9% is yellow (some areas to improve), 10% to 19% is orange (moderate), and 20% or more is red (high). Each area also has its own indicator (green: on target · yellow: needs attention · red: critical · gray: no data); if any area is critical, the overall level can't be green. Each card shows what that area costs you today, how far it is above the standard, and the estimated monthly improvement with Five9.
+
+088
+ES: ¿Qué cambiaría en tu operación con Five9?
+EN: What would change in your operation with Five9?
+
+089
+ES: Solo los indicadores que cambiarían en tu caso. Valores referenciales de mercado; no son resultados garantizados.
+EN: Only the metrics that would change in your case. Market reference values; these are not guaranteed results.
+
+090
+ES: Diagnóstico de tu operación
+EN: Your operation's assessment
+
+091
+ES: Completa los datos de tu operación para obtener el diagnóstico.
+EN: Fill in your operation's data to get the assessment.
+
+092
+ES: ¿Qué sigue?
+EN: What's next?
+
+093
+ES: Hablar con un consultor de ICQ24
+EN: Talk to an ICQ24 consultant
+
+094
+ES: El informe se genera en tu navegador; tus datos no se envían a ningún servidor.
+EN: The report is generated in your browser; your data is never sent to any server.
+
+095 (etiqueta para lectores de pantalla (no se ve))
+ES: Fuentes y supuestos
+EN: Sources and assumptions
+
+096
+ES: Fuentes, supuestos y alcance del modelo
+EN: Model sources, assumptions, and scope
+
+097
+ES: <strong>Aviso:</strong> ejercicio de diagnóstico orientativo. No incluye precios, licencias, plazos de implementación ni compromisos de Five9, y sus resultados no constituyen una garantía. El diagnóstico real y personalizado lo realiza el equipo de ICQ24.
+EN: <strong>Disclaimer:</strong> this is an indicative assessment exercise. It does not include Five9 pricing, licensing, implementation timelines, or commitments, and its results are not a guarantee. The real, personalized assessment is carried out by the ICQ24 team.
+
+098
+ES: ICQ24 International · Five9 Partner. Diagnóstico de eficiencia operativa para Contact Center: ejercicio referencial basado en benchmarks de mercado. Tus datos se procesan solo en tu navegador.
+EN: ICQ24 International · Five9 Partner. Contact center operational efficiency assessment: a reference exercise based on market benchmarks. Your data is processed only in your browser.
+
+099
+ES: Ver resultado
+EN: See result

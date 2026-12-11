@@ -1,0 +1,97 @@
+TEXTOS EN INGLÉS (EE. UU.) — Formulario Diagnostico de Eficiencia
+Formato de la ventana de traducción de Odoo · vista: Formulario Diagnóstico de Eficiencia - Contact Center-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-icqBlue text-xs font-bold tracking-widest uppercase"> Diagnóstico de eficiencia · Contact Center </span>
+EN: <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-icqBlue text-xs font-bold tracking-widest uppercase"> Efficiency assessment · Contact Center </span>
+
+002
+ES: Descubre qué tan eficiente es tu operación <span style="color: #0263e2">y cuánto puedes optimizar</span>
+EN: Discover how efficient your operation is <span style="color: #0263e2">and how much you can optimize</span>
+
+003
+ES: ¿Tu Contact Center está operando de manera eficiente o existen oportunidades de mejora que aún no estás identificando?
+EN: Is your contact center operating efficiently, or are there improvement opportunities you haven't identified yet?
+
+004
+ES: Con nuestra calculadora de eficiencia podrás comparar <strong style="color:#0f172a;font-weight:700">el desempeño de tu operación</strong> frente a referencias de la industria, dimensionar el impacto de posibles ineficiencias y descubrir <strong style="color:#0f172a;font-weight:700">oportunidades de optimización</strong> a través de la automatización, la inteligencia artificial, la omnicanalidad y las soluciones de Five9.
+EN: With our efficiency calculator, you can compare <strong style="color:#0f172a;font-weight:700">your operation's performance</strong> against industry benchmarks, size the impact of potential inefficiencies, and discover <strong style="color:#0f172a;font-weight:700">optimization opportunities</strong> through automation, artificial intelligence, omnichannel, and Five9 solutions.
+
+005
+ES: Completa tus datos, accede a tu diagnóstico referencial y descubre dónde puede evolucionar tu operación.
+EN: Fill in your details, access your reference assessment, and discover where your operation can evolve.
+
+006 (texto alternativo de imagen)
+ES: Líder de Contact Center revisando el diagnóstico de eficiencia de su operación
+EN: Contact center leader reviewing their operation's efficiency assessment
+
+007
+ES: Nombre<span class="text-slate-800">*</span>
+EN: First name *<span class="text-slate-800">*</span>
+
+008 (texto de ayuda del campo)
+ES: Nombre
+EN: First name
+
+009
+ES: Apellido<span class="text-slate-800">*</span>
+EN: Last name *<span class="text-slate-800">*</span>
+
+010 (texto de ayuda del campo)
+ES: Apellido
+EN: Last name
+
+011
+ES: Email<span class="text-slate-800">*</span>
+EN: Email *<span class="text-slate-800">*</span>
+
+012 (texto de ayuda del campo)
+ES: Email corporativo
+EN: Work email
+
+013
+ES: Empresa
+EN: Company
+
+014
+ES: He leído y acepto los
+EN: I have read and accept the
+
+015
+ES: términos legales
+EN: legal terms
+
+016
+ES: y las
+EN: and the
+
+017
+ES: políticas de privacidad
+EN: privacy policies
+
+018
+ES: Acepto recibir comunicaciones de ICQ24 por email, llamadas humanas o agentes virtuales y mensajes. Puedo revocar mi consentimiento en cualquier momento.
+EN: I agree to receive communications from ICQ24 by email, calls from people or virtual agents, and text messages. I can withdraw my consent at any time.
+
+019
+ES: Accede a tu diagnóstico
+EN: Access your assessment

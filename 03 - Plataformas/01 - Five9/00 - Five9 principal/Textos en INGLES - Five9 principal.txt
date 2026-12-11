@@ -1,0 +1,793 @@
+TEXTOS EN INGLÉS (EE. UU.) — Five9 principal
+Formato de la ventana de traducción de Odoo · vista: five9-landing-page-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="hero-eyebrow">Five9 Cloud Contact Center Platform</span>
+EN: <span class="hero-eyebrow">Five9 Cloud Contact Center Platform</span>
+
+002
+ES: Five9: La plataforma inteligente que transforma tu Contact Center en una <span class="italic"> operación eficiente, automatizada y escalable.</span>
+EN: Five9: The intelligent platform that turns your contact center into an <span class="italic"> efficient, automated, and scalable operation.</span>
+
+003
+ES: El Contact Center moderno ya no se trata solo de atender llamadas. Las organizaciones necesitan operaciones capaces de integrar canales, automatizar interacciones, optimizar agentes y tomar decisiones basadas en datos en tiempo real. <strong style="color:#0f172a;font-weight:700">Five9 unifica CX, IA, automatización, WFO y analytics</strong> en una sola <strong style="color:#0263e2;font-weight:700">plataforma cloud</strong> diseñada para operaciones enterprise.
+EN: The modern contact center is no longer just about answering calls. Organizations need operations that can integrate channels, automate interactions, optimize agents, and make decisions based on real-time data. <strong style="color:#0f172a;font-weight:700">Five9 unifies CX, AI, automation, WFO, and analytics</strong> in a single <strong style="color:#0263e2;font-weight:700">cloud platform</strong> built for enterprise operations.
+
+004
+ES: <i class="fa-solid fa-calendar-check"/> Agenda una demo personalizada
+EN: <i class="fa-solid fa-calendar-check"/> Schedule a personalized demo
+
+005
+ES: Conoce todas las capacidades de Five9  →
+EN: Explore all Five9 capabilities →
+
+006 (texto alternativo de imagen)
+ES: Plataforma Five9 Cloud Contact Center con métricas de eficiencia
+EN: Five9 Cloud Contact Center platform with efficiency metrics
+
+007
+ES: <span class="eyebrow">Retos de negocio</span>
+EN: <span class="eyebrow">Business challenges</span>
+
+008
+ES: Cuando la operación crece, <span class="accent">la complejidad también.</span>
+EN: As your operation grows, <span class="accent">so does its complexity.</span>
+
+009
+ES: Muchas organizaciones siguen operando con <strong>herramientas desconectadas, procesos manuales y poca visibilidad operativa</strong>, generando:
+EN: Many organizations still run on <strong>disconnected tools, manual processes, and limited operational visibility</strong>, resulting in:
+
+010 (igual)
+ES: 01
+EN: 01
+
+011
+ES: Altos tiempos de espera y AHT elevado.
+EN: Long wait times and high AHT.
+
+012 (igual)
+ES: 02
+EN: 02
+
+013
+ES: Agentes sin contexto completo del cliente.
+EN: Agents without the full customer context.
+
+014 (igual)
+ES: 03
+EN: 03
+
+015
+ES: Costos operativos crecientes y falta de métricas accionables.
+EN: Rising operating costs and a lack of actionable metrics.
+
+016 (igual)
+ES: 04
+EN: 04
+
+017
+ES: Dificultad para escalar en picos de demanda.
+EN: Difficulty scaling during demand peaks.
+
+018 (igual)
+ES: 05
+EN: 05
+
+019
+ES: Experiencias inconsistentes entre canales.
+EN: Inconsistent experiences across channels.
+
+020 (igual)
+ES: 06
+EN: 06
+
+021
+ES: Baja automatización y exceso de tareas repetitivas.
+EN: Low automation and too many repetitive tasks.
+
+022
+ES: El problema no es el volumen de interacciones. <strong>Es operar sin una plataforma que conecte experiencia, automatización y datos en un mismo modelo operativo.</strong>
+EN: The problem isn't interaction volume. <strong>It's operating without a platform that connects experience, automation, and data in a single operating model.</strong>
+
+023
+ES: <span class="eyebrow">Soluciones Enterprise</span>
+EN: <span class="eyebrow">Enterprise Solutions</span>
+
+024
+ES: Five9: el <span class="accent">sistema operativo de CX</span> para empresas modernas.
+EN: Five9: The <span class="accent">CX operating system</span> for modern businesses.
+
+025 (texto alternativo de imagen)
+ES: Panel de Five9 para la gestión de la operación del Contact Center
+EN: Five9 dashboard for managing contact center operations
+
+026
+ES: <strong style="color:#0f172a;font-weight:700">Five9</strong> es <strong style="color:#0f172a;font-weight:700">la plataforma CCaaS (Contact Center as a Service)</strong> líder diseñada para centralizar y orquestar todas las interacciones del cliente desde una arquitectura cloud segura, flexible y preparada para <strong style="color:#0f172a;font-weight:700">operaciones enterprise</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">Five9</strong> is the leading <strong style="color:#0f172a;font-weight:700">CCaaS (Contact Center as a Service) platform</strong>, built to centralize and orchestrate every customer interaction on a secure, flexible cloud architecture ready for <strong style="color:#0f172a;font-weight:700">enterprise operations</strong>.
+
+027
+ES: Más que una solución de Contact Center, Five9 funciona como un ecosistema inteligente que conecta:
+EN: More than a contact center solution, Five9 works as an intelligent ecosystem that connects:
+
+028
+ES: <span>Omnicanalidad</span>
+EN: <span>Omnichannel</span>
+
+029
+ES: <span>Inteligencia Artificial</span>
+EN: <span>Artificial Intelligence</span>
+
+030
+ES: <span>Automatización</span>
+EN: <span>Automation</span>
+
+031 (igual)
+ES: <span>Workforce Optimization</span>
+EN: <span>Workforce Optimization</span>
+
+032 (igual)
+ES: <span>Analytics</span>
+EN: <span>Analytics</span>
+
+033
+ES: <span>Integraciones CRM</span>
+EN: <span>CRM Integrations</span>
+
+034
+ES: <span>Seguridad Enterprise</span>
+EN: <span>Enterprise Security</span>
+
+035
+ES: Todo desde una sola plataforma escalable y completamente medible.
+EN: All from a single, scalable, and fully measurable platform.
+
+036
+ES: Transforma tu Operación con Five9  →
+EN: Transform your operation with Five9 →
+
+037
+ES: <span class="eyebrow">Cómo trabaja Five9</span>
+EN: <span class="eyebrow">How Five9 works</span>
+
+038
+ES: Cómo Five9 transforma la operación <span class="accent">del Contact Center.</span>
+EN: How Five9 transforms <span class="accent">contact center operations.</span>
+
+039
+ES: Un modelo operativo diseñado para automatizar, optimizar y escalar.
+EN: An operating model designed to automate, optimize, and scale.
+
+040
+ES: Gestión de Canales
+EN: Channel Management
+
+041
+ES: Omnicanalidad unificada
+EN: Unified omnichannel
+
+042
+ES: Gestiona <strong style="color:#0f172a;font-weight:700">voz, chat, email, SMS y canales digitales</strong> desde una sola plataforma. Tus agentes operan con <strong style="color:#0f172a;font-weight:700">una visión 360° del cliente</strong> sin importar por qué canal llegue la interacción, garantizando <strong style="color:#0f172a;font-weight:700">continuidad de contexto</strong> y experiencias consistentes en cada punto de contacto.
+EN: Manage <strong style="color:#0f172a;font-weight:700">voice, chat, email, SMS, and digital channels</strong> from a single platform. Your agents work with <strong style="color:#0f172a;font-weight:700">a 360° view of the customer</strong> no matter which channel the interaction comes from, ensuring <strong style="color:#0f172a;font-weight:700">continuous context</strong> and consistent experiences at every touchpoint.
+
+043
+ES: Inteligencia Artificial
+EN: Artificial Intelligence
+
+044
+ES: IA aplicada al CX
+EN: AI applied to CX
+
+045
+ES: Automatiza conversaciones, asiste agentes y optimiza decisiones operativas en <strong style="color:#0f172a;font-weight:700">tiempo real</strong>. Five9 integra <strong style="color:#0263e2;font-weight:700">IVAs, Agent Assist y Genius AI</strong> para reducir carga operativa, mejorar la calidad de atención y escalar la capacidad <strong style="color:#0f172a;font-weight:700">sin aumentar headcount</strong>.
+EN: Automate conversations, assist agents, and optimize operational decisions in <strong style="color:#0f172a;font-weight:700">real time</strong>. Five9 integrates <strong style="color:#0263e2;font-weight:700">IVAs, Agent Assist, and Genius AI</strong> to reduce operational workload, improve service quality, and scale capacity <strong style="color:#0f172a;font-weight:700">without adding headcount</strong>.
+
+046
+ES: Gestión de Talento
+EN: Talent Management
+
+047 (igual)
+ES: Workforce Optimization
+EN: Workforce Optimization
+
+048
+ES: Forecasting, calidad, monitoreo y desempeño alineados a <strong style="color:#0f172a;font-weight:700">productividad y SLAs</strong>. <strong style="color:#0263e2;font-weight:700">Five9 WFO</strong> te permite planificar capacidad, evaluar calidad en tiempo real, hacer <strong style="color:#0f172a;font-weight:700">coaching basado en datos</strong> y mantener el desempeño de tu operación siempre al nivel que el negocio requiere.
+EN: Forecasting, quality, monitoring, and performance aligned with <strong style="color:#0f172a;font-weight:700">productivity and SLAs</strong>. <strong style="color:#0263e2;font-weight:700">Five9 WFO</strong> lets you plan capacity, evaluate quality in real time, deliver <strong style="color:#0f172a;font-weight:700">data-driven coaching</strong>, and keep your operation performing at the level the business demands.
+
+049
+ES: Automatización
+EN: Automation
+
+050
+ES: Automatización inteligente
+EN: Intelligent automation
+
+051
+ES: Reduce tareas repetitivas y optimiza <strong style="color:#0f172a;font-weight:700">campañas outbound</strong> con <strong style="color:#0263e2;font-weight:700">IA y marcación predictiva</strong>. Five9 automatiza flujos de trabajo, enrutamiento inteligente y procesos operativos, liberando a tus agentes para enfocarse en <strong style="color:#0f172a;font-weight:700">interacciones de mayor valor</strong> y complejidad.
+EN: Reduce repetitive tasks and optimize <strong style="color:#0f172a;font-weight:700">outbound campaigns</strong> with <strong style="color:#0263e2;font-weight:700">AI and predictive dialing</strong>. Five9 automates workflows, intelligent routing, and operational processes, freeing your agents to focus on <strong style="color:#0f172a;font-weight:700">higher-value, more complex interactions</strong>.
+
+052
+ES: Datos &amp; Decisiones
+EN: Data &amp; Decisions
+
+053 (igual)
+ES: Analytics &amp; Insights
+EN: Analytics &amp; Insights
+
+054
+ES: Convierte conversaciones y métricas operativas en <strong style="color:#0f172a;font-weight:700">decisiones accionables</strong>. <strong style="color:#0263e2;font-weight:700">Five9 Analytics</strong> transforma datos de voz, chat y canales digitales en reportes en tiempo real e históricos que permiten a la dirección y operación actuar con <strong style="color:#0f172a;font-weight:700">visibilidad total del negocio</strong>.
+EN: Turn conversations and operational metrics into <strong style="color:#0f172a;font-weight:700">actionable decisions</strong>. <strong style="color:#0263e2;font-weight:700">Five9 Analytics</strong> transforms voice, chat, and digital channel data into real-time and historical reports that give leadership and operations <strong style="color:#0f172a;font-weight:700">full visibility into the business</strong>.
+
+055
+ES: Ecosistema
+EN: Ecosystem
+
+056
+ES: Integraciones CRM
+EN: CRM Integrations
+
+057
+ES: Conecta Five9 con <strong style="color:#0263e2;font-weight:700">Salesforce, HubSpot, Microsoft Dynamics, Odoo</strong> y otros sistemas empresariales. <strong style="color:#0f172a;font-weight:700">Las integraciones nativas y vía API</strong> permiten unificar datos del cliente, automatizar flujos entre sistemas y operar con <strong style="color:#0f172a;font-weight:700">contexto completo</strong> en cada interacción.
+EN: Connect Five9 with <strong style="color:#0263e2;font-weight:700">Salesforce, HubSpot, Microsoft Dynamics, Odoo</strong>, and other enterprise systems. <strong style="color:#0f172a;font-weight:700">Native and API-based integrations</strong> let you unify customer data, automate cross-system workflows, and work with <strong style="color:#0f172a;font-weight:700">full context</strong> in every interaction.
+
+058
+ES: <span class="eyebrow">Ecosistema Five9</span>
+EN: <span class="eyebrow">Five9 Ecosystem</span>
+
+059
+ES: Un ecosistema <span class="accent">completo</span> para modernizar CX y operaciones.
+EN: A <span class="accent">complete</span> ecosystem to modernize CX and operations.
+
+060
+ES: Módulos integrados nativamente en una sola arquitectura cloud que se adapta a la escala y complejidad de tu operación.
+EN: Natively integrated modules on a single cloud architecture that adapts to the scale and complexity of your operation.
+
+061
+ES: Five9 Omnicanal
+EN: Five9 Omnichannel
+
+062
+ES: Experiencias conectadas y consistentes en todos los canales.
+EN: Connected, consistent experiences across every channel.
+
+063
+ES: Descubre más
+EN: Learn more
+
+064 (igual)
+ES: Five9 IVAs
+EN: Five9 IVAs
+
+065
+ES: Automatización conversacional con IA de voz y canales digitales.
+EN: Conversational automation with AI for voice and digital channels.
+
+066 (igual)
+ES: Five9 Agent Assist
+EN: Five9 Agent Assist
+
+067
+ES: Asistencia inteligente en tiempo real para agentes.
+EN: Real-time intelligent assistance for agents.
+
+068 (igual)
+ES: Five9 Genius AI
+EN: Five9 Genius AI
+
+069
+ES: IA generativa y agéntica para automatizar y optimizar decisiones.
+EN: Generative and agentic AI to automate and optimize decisions.
+
+070 (igual)
+ES: Five9 Analytics
+EN: Five9 Analytics
+
+071
+ES: Insights accionables desde voz y canales digitales.
+EN: Actionable insights from voice and digital channels.
+
+072
+ES: Control total de productividad, calidad y desempeño.
+EN: Full control over productivity, quality, and performance.
+
+073 (igual)
+ES: Predictive Dialer
+EN: Predictive Dialer
+
+074
+ES: Mayor productividad outbound y mejor utilización del agente.
+EN: Higher outbound productivity and better agent utilization.
+
+075 (igual)
+ES: CRM Integrations
+EN: CRM Integrations
+
+076
+ES: Datos y contexto unificados para operar con visibilidad completa.
+EN: Unified data and context to operate with complete visibility.
+
+077
+ES: <span class="eyebrow">¿Por qué Five9?</span>
+EN: <span class="eyebrow">Why Five9?</span>
+
+078
+ES: Las operaciones tradicionales <span class="accent italic">ya no escalan</span> al ritmo del negocio.
+EN: Traditional operations <span class="accent italic">can no longer scale</span> at the speed of business.
+
+079
+ES: Modelos tradicionales
+EN: Traditional models
+
+080
+ES: Herramientas aisladas
+EN: Siloed tools
+
+081
+ES: Procesos manuales
+EN: Manual processes
+
+082
+ES: Baja visibilidad operacional
+EN: Low operational visibility
+
+083
+ES: Escalabilidad limitada
+EN: Limited scalability
+
+084
+ES: Experiencias inconsistentes
+EN: Inconsistent experiences
+
+085
+ES: Datos fragmentados
+EN: Fragmented data
+
+086
+ES: Reacción operativa tardía
+EN: Slow operational response
+
+087 (igual)
+ES: Five9 Cloud CX Platform
+EN: Five9 Cloud CX Platform
+
+088
+ES: Ecosistema unificado
+EN: Unified ecosystem
+
+089
+ES: IA + automatización integrada
+EN: Built-in AI + automation
+
+090
+ES: Analytics y monitoreo en tiempo real
+EN: Real-time analytics and monitoring
+
+091
+ES: Arquitectura cloud enterprise
+EN: Enterprise cloud architecture
+
+092
+ES: Omnicanalidad conectada
+EN: Connected omnichannel
+
+093
+ES: Contexto unificado del cliente
+EN: Unified customer context
+
+094
+ES: Decisiones basadas en IA e insights
+EN: AI- and insight-driven decisions
+
+095
+ES: Las expectativas del cliente evolucionan más rápido que los modelos tradicionales de atención. <strong>Five9 permite modernizar CX sin aumentar complejidad operacional.</strong>
+EN: Customer expectations are evolving faster than traditional service models. <strong>Five9 lets you modernize CX without adding operational complexity.</strong>
+
+096
+ES: <span class="eyebrow">Escenarios de Uso Five9</span>
+EN: <span class="eyebrow">Five9 Use Cases</span>
+
+097
+ES: Cómo Five9 impacta <span class="accent">escenarios reales</span> de operación.
+EN: How Five9 impacts <span class="accent">real-world</span> operating scenarios.
+
+098
+ES: Mejor eficiencia operativa
+EN: Greater operational efficiency
+
+099
+ES: <span class="accent">Reducir saturación</span> en servicio
+EN: <span class="accent">Reduce service</span> overload
+
+100
+ES: Automatiza contactos repetitivos con IA conversacional y libera capacidad operativa para casos de mayor valor.
+EN: Automate repetitive contacts with conversational AI and free up operational capacity for higher-value cases.
+
+101
+ES: Optimización Outbound
+EN: Outbound Optimization
+
+102
+ES: <span class="accent">Mejorar productividad</span> en cobranza
+EN: <span class="accent">Improve collections</span> productivity
+
+103
+ES: Marcación predictiva y analytics para aumentar conversaciones efectivas y reducir tiempo muerto.
+EN: Predictive dialing and analytics to increase right-party conversations and reduce idle time.
+
+104
+ES: Optimización de Canales
+EN: Channel Optimization
+
+105
+ES: <span class="accent">Escalar soporte</span> omnicanal
+EN: <span class="accent">Scale omnichannel</span> support
+
+106
+ES: Centraliza canales y automatiza resolución manteniendo continuidad de contexto en cada interacción.
+EN: Centralize channels and automate resolution while keeping context across every interaction.
+
+107
+ES: Calidad Operativa
+EN: Operational Quality
+
+108
+ES: <span class="accent">Optimizar calidad</span> y desempeño
+EN: <span class="accent">Optimize quality</span> and performance
+
+109
+ES: WFO y Analytics conectados para mejorar SLAs, coaching y productividad de forma continua.
+EN: Connected WFO and Analytics to continuously improve SLAs, coaching, and productivity.
+
+110
+ES: Visibilidad del Cliente
+EN: Customer Visibility
+
+111
+ES: <span class="accent">Unificar CX y datos</span> del cliente
+EN: <span class="accent">Unify CX and customer</span> data
+
+112
+ES: Integraciones CRM + voz + analytics para operar con visibilidad completa del customer journey.
+EN: CRM integrations + voice + analytics to operate with full visibility into the customer journey.
+
+113
+ES: <i class="fa-solid fa-arrow-right-to-bracket"/> Explora cómo Five9 se adapta a tu operación  →
+EN: <i class="fa-solid fa-arrow-right-to-bracket"/> Explore how Five9 adapts to your operation →
+
+114
+ES: <span class="eyebrow">Industrias</span>
+EN: <span class="eyebrow">Industries</span>
+
+115
+ES: Five9 impulsa operaciones donde la experiencia y la eficiencia <span class="accent">no pueden fallar.</span>
+EN: Five9 powers operations where experience and efficiency <span class="accent">can't fail.</span>
+
+116
+ES: Banca y servicios financieros
+EN: Banking &amp; financial services
+
+117
+ES: Automatización segura, cumplimiento y atención de alto volumen.
+EN: Secure automation, compliance, and high-volume customer service.
+
+118
+ES: Retail y Ecommerce
+EN: Retail &amp; e-commerce
+
+119
+ES: Omnicanalidad, autoservicio y escalabilidad para operaciones dinámicas.
+EN: Omnichannel, self-service, and scalability for dynamic operations.
+
+120
+ES: Telecomunicaciones
+EN: Telecommunications
+
+121
+ES: Mayor productividad y reducción de costos en operaciones masivas.
+EN: Higher productivity and lower costs in large-scale operations.
+
+122
+ES: Salud
+EN: Healthcare
+
+123
+ES: Experiencias ágiles y seguras para operaciones críticas.
+EN: Fast, secure experiences for mission-critical operations.
+
+124
+ES: BPO y Outsourcing
+EN: BPO &amp; outsourcing
+
+125
+ES: Escalabilidad, control de SLAs y eficiencia operacional.
+EN: Scalability, SLA control, and operational efficiency.
+
+126
+ES: Seguros
+EN: Insurance
+
+127
+ES: Atención omnicanal y automatización de procesos de servicio.
+EN: Omnichannel service and automation of service processes.
+
+128
+ES: <strong>Cada operación tiene retos distintos.</strong> La solución no debería ser estándar.
+EN: <strong>Every operation faces different challenges.</strong> The solution shouldn't be one-size-fits-all.
+
+129
+ES: <i class="fa-solid fa-microscope"/> Solicita diagnóstico personalizado  →
+EN: <i class="fa-solid fa-microscope"/> Request a personalized assessment →
+
+130
+ES: <span class="eyebrow">Impactos al negocio</span>
+EN: <span class="eyebrow">Business impact</span>
+
+131
+ES: <span class="accent">Más que tecnología:</span> impacto real en CX, Operaciones y Dirección.
+EN: <span class="accent">More than technology:</span> real impact on CX, Operations, and Leadership.
+
+132
+ES: Logra mejoras medibles implementando la plataforma líder con la metodología y experiencia certificada de ICQ24.
+EN: Achieve measurable improvements by implementing the leading platform with ICQ24's certified methodology and expertise.
+
+133
+ES: <i class="fa-solid fa-star"/> Experiencia del Cliente
+EN: <i class="fa-solid fa-star"/> Customer Experience
+
+134
+ES: <span class="pill">Canales Coherentes</span> <span class="pill">Menor Tiempo de Respuesta</span> <span class="pill">Incremento en CSAT y FCR</span> <span class="pill">Atención 24/7</span>
+EN: <span class="pill">Consistent Channels</span> <span class="pill">Faster Response Times</span> <span class="pill">Higher CSAT and FCR</span> <span class="pill">24/7 Service</span>
+
+135
+ES: <i class="fa-solid fa-gears"/> Operación
+EN: <i class="fa-solid fa-gears"/> Operations
+
+136
+ES: <span class="pill">Reducción de Costo por Contacto</span> <span class="pill">+ Productividad por Agente</span> <span class="pill">Automatización de Tareas</span> <span class="pill">Escalabilidad Simple</span>
+EN: <span class="pill">Lower Cost per Contact</span> <span class="pill">+ Productivity per Agent</span> <span class="pill">Task Automation</span> <span class="pill">Effortless Scalability</span>
+
+137
+ES: <i class="fa-solid fa-sitemap"/> Dirección e IT
+EN: <i class="fa-solid fa-sitemap"/> Leadership &amp; IT
+
+138
+ES: <span class="pill">Arquitectura Cloud Segura</span> <span class="pill">Visibilidad End-to-End</span> <span class="pill">Integración Simplificada</span> <span class="pill">Previsibilidad del Negocio</span>
+EN: <span class="pill">Secure Cloud Architecture</span> <span class="pill">End-to-End Visibility</span> <span class="pill">Simplified Integration</span> <span class="pill">Business Predictability</span>
+
+139 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+140 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+141 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+142 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+143 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+144
+ES: ¿Buscas resultados que optimicen tu operación?
+EN: Looking for results that optimize your operation?
+
+145
+ES: <i class="fa-solid fa-calendar-days"/> Agenda una DEMO  →
+EN: <i class="fa-solid fa-calendar-days"/> Schedule a DEMO →
+
+146
+ES: <span class="eyebrow">Resultados de Impacto · Métricas Cloud</span>
+EN: <span class="eyebrow">Impact Results · Cloud Metrics</span>
+
+147
+ES: Resultados medibles cuando CX, IA y automatización trabajan como <span class="accent">un solo modelo operativo.</span>
+EN: Measurable results when CX, AI, and automation work as <span class="accent">a single operating model.</span>
+
+148 (texto alternativo de imagen)
+ES: Reportería de Five9 con métricas de resultados del Contact Center
+EN: Five9 reporting with contact center results metrics
+
+149 (igual)
+ES: -30%
+EN: -30%
+
+150
+ES: Reducción potencial en el AHT (Average Handling Time).
+EN: Potential reduction in AHT (Average Handle Time).
+
+151
+ES: + Adopción
+EN: + Adoption
+
+152
+ES: Mayor migración hacia autoservicio eficiente e IA conversacional.
+EN: Greater shift toward efficient self-service and conversational AI.
+
+153
+ES: + Productividad
+EN: + Productivity
+
+154
+ES: Optimización del desempeño y mayor capacidad operativa por agente.
+EN: Optimized performance and greater operational capacity per agent.
+
+155
+ES: - Costos
+EN: - Costs
+
+156
+ES: Disminución del costo operativo por contacto mediante automatización masiva.
+EN: Lower operating cost per contact through large-scale automation.
+
+157
+ES: 100% Conectado
+EN: 100% Connected
+
+158
+ES: Consistencia absoluta entre canales, flujos de datos y equipos de atención.
+EN: Complete consistency across channels, data flows, and service teams.
+
+159
+ES: Escalabilidad
+EN: Scalability
+
+160
+ES: Crecimiento transaccional fluido sin necesidad de aumentar el headcount de forma proporcional.
+EN: Seamless transaction growth without a proportional increase in headcount.
+
+161
+ES: <strong>Five9 no solo soporta la operación.</strong> La convierte en una operación inteligente, automatizada y preparada para evolucionar.
+EN: <strong>Five9 doesn't just support your operation.</strong> It turns it into an intelligent, automated operation ready to evolve.
+
+162
+ES: Descubre cuánto puede optimizar Five9 tu operación  →
+EN: Discover how much Five9 can optimize your operation →
+
+163 (igual)
+ES: <span class="eyebrow">ICQ24 + Five9</span>
+EN: <span class="eyebrow">ICQ24 + Five9</span>
+
+164
+ES: Más que implementación: una estrategia completa de <span class="italic accent">transformación operacional.</span>
+EN: More than implementation: a complete <span class="italic accent">operational transformation strategy.</span>
+
+165
+ES: <strong style="color:#0f172a;font-weight:700">En ICQ24</strong> no solo implementamos tecnología. Diseñamos modelos operativos sobre Five9 alineando automatización, IA, analytics, workforce y customer experience para asegurar impacto real en <strong style="color:#0f172a;font-weight:700">productividad, control y escalabilidad</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">At ICQ24</strong>, we don't just implement technology. We design operating models on Five9 that align automation, AI, analytics, workforce, and customer experience to ensure real impact on <strong style="color:#0f172a;font-weight:700">productivity, control, and scalability</strong>.
+
+166
+ES: Especialistas en CX enterprise
+EN: Enterprise CX specialists
+
+167
+ES: Experiencia en automatización y AI
+EN: Expertise in automation and AI
+
+168
+ES: Integración con ecosistemas empresariales
+EN: Integration with enterprise ecosystems
+
+169
+ES: Acompañamiento estratégico y operativo
+EN: Strategic and operational guidance
+
+170
+ES: Partner reconocido por Five9
+EN: Recognized Five9 partner
+
+171
+ES: <i class="fa-solid fa-calendar-check"/> Agenda una demo personalizada  →
+EN: <i class="fa-solid fa-calendar-check"/> Schedule a personalized demo
+
+172
+ES: <span class="eyebrow">Premios &amp; Credenciales</span>
+EN: <span class="eyebrow">Awards &amp; Credentials</span>
+
+173
+ES: Reconocidos por Five9 por <span class="accent">excelencia</span> y resultados.
+EN: Recognized by Five9 for <span class="accent">excellence</span> and results.
+
+174 (igual)
+ES: Global Partner Award 2023
+EN: Global Partner Award 2023
+
+175
+ES: Otorgado oficialmente por Five9 Inc.
+EN: Officially awarded by Five9 Inc.
+
+176
+ES: Partner de Excelencia Five9 2025
+EN: Five9 Partner of Excellence 2025
+
+177
+ES: Estos reconocimientos reflejan nuestro compromiso con la implementación de operaciones CX modernas, eficientes y orientadas a resultados.
+EN: These awards reflect our commitment to delivering modern, efficient, results-driven CX operations.
+
+178
+ES: <span class="eyebrow">Soporte &amp; Respuestas</span>
+EN: <span class="eyebrow">Support &amp; Answers</span>
+
+179
+ES: Preguntas frecuentes <span class="accent">sobre Five9</span>
+EN: Frequently asked questions <span class="accent">about Five9</span>
+
+180
+ES: <span class="faq-q-text">¿Qué es Five9?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is Five9?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+181
+ES: Five9 es una plataforma CCaaS que integra omnicanalidad, inteligencia artificial, automatización, analytics y workforce optimization para operaciones de Contact Center enterprise.
+EN: Five9 is a CCaaS platform that integrates omnichannel, artificial intelligence, automation, analytics, and workforce optimization for enterprise contact center operations.
+
+182
+ES: <span class="faq-q-text">¿Qué canales soporta Five9?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Which channels does Five9 support?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+183
+ES: Five9 permite gestionar voz, chat, email, SMS y canales digitales desde una sola plataforma omnicanal.
+EN: Five9 lets you manage voice, chat, email, SMS, and digital channels from a single omnichannel platform.
+
+184
+ES: <span class="faq-q-text">¿Five9 incluye inteligencia artificial?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Does Five9 include artificial intelligence?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+185
+ES: Sí. Five9 integra IVAs, Agent Assist, Analytics, Genius AI y automatización conversacional.
+EN: Yes. Five9 integrates IVAs, Agent Assist, Analytics, Genius AI, and conversational automation.
+
+186
+ES: <span class="faq-q-text">¿Five9 se integra con CRM?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Does Five9 integrate with CRMs?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+187
+ES: Sí. Five9 cuenta con integraciones nativas con Salesforce, HubSpot, Microsoft Dynamics, Odoo y otros sistemas empresariales.
+EN: Yes. Five9 offers native integrations with Salesforce, HubSpot, Microsoft Dynamics, Odoo, and other enterprise systems.
+
+188
+ES: <span class="faq-q-text">¿Qué beneficios operativos ofrece Five9?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What operational benefits does Five9 offer?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+189
+ES: Five9 ayuda a reducir AHT, automatizar interacciones, mejorar productividad y optimizar la experiencia del cliente.
+EN: Five9 helps reduce AHT, automate interactions, improve productivity, and optimize the customer experience.
+
+190
+ES: <span class="faq-q-text">¿Por qué implementar Five9 con ICQ24?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Why implement Five9 with ICQ24?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+191
+ES: ICQ24 diseña modelos operativos completos sobre Five9, alineando tecnología, procesos y experiencia del cliente para asegurar impacto real en el negocio.
+EN: ICQ24 designs complete operating models on Five9, aligning technology, processes, and customer experience to ensure real business impact.
+
+192
+ES: ¿Tienes alguna otra duda sobre la compatibilidad o implementación?
+EN: Have any other questions about compatibility or implementation?
+
+193
+ES: <i class="fa-solid fa-calendar-check"/> Agenda una DEMO  →
+EN: <i class="fa-solid fa-calendar-check"/> Schedule a DEMO →

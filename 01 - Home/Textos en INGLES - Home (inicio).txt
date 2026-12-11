@@ -1,0 +1,1113 @@
+TEXTOS EN INGLÉS (EE. UU.) — Home (inicio)
+Formato de la ventana de traducción de Odoo · vista: index_v2-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: Transforma tu <span class="text-icqBlue">Contact Center</span> en una operación que
+EN: Transform your <span class="text-icqBlue">contact center</span> into an operation that
+
+002
+ES: <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>Escala</span> </span> <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>con</span> </span> <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>IA.</span> <span class="hero-tw-cursor" aria-hidden="true"/> </span>
+EN: <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>Scales</span> </span> <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>with</span> </span> <span class="hero-tw-badge text-xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-[54px]"> <span>AI.</span> <span class="hero-tw-cursor" aria-hidden="true"/> </span>
+
+003
+ES: <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-microchip text-icqBlue text-xs sm:text-sm"/> <span>IA</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-gears text-icqBlue text-xs sm:text-sm"/> <span>Automatización</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-comments text-icqBlue text-xs sm:text-sm"/> <span>Omnicanalidad</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-chart-line text-icqBlue text-xs sm:text-sm"/> <span>Analítica</span> </span>
+EN: <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-microchip text-icqBlue text-xs sm:text-sm"/> <span>AI</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-gears text-icqBlue text-xs sm:text-sm"/> <span>Automation</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-comments text-icqBlue text-xs sm:text-sm"/> <span>Omnichannel</span> </span> <span class="w-[2.5px] h-3.5 sm:h-4 bg-icqBlue rounded-full inline-block select-none hidden xs:inline-block sm:inline-block" aria-hidden="true"/> <span class="inline-flex items-center gap-1.5 whitespace-nowrap"> <i class="fa-solid fa-chart-line text-icqBlue text-xs sm:text-sm"/> <span>Analytics</span> </span>
+
+004
+ES: Lleva tu negocio a <strong style="color:#0f172a;font-weight:700">un nuevo nivel de CX</strong>, con eficiencia, productividad e inteligencia.
+EN: Take your business to <strong style="color:#0f172a;font-weight:700">a new level of CX</strong>, with efficiency, productivity, and intelligence.
+
+005
+ES: <span>Descubre cómo transformar tu operación →</span>
+EN: <span>Discover how to transform your operation →</span>
+
+006
+ES: <span>Evalúa la eficiencia de tu operación →</span>
+EN: <span>Assess your operation's efficiency →</span>
+
+007
+ES: <span class="text-xs sm:text-sm font-semibold text-slate-500 mb-3 block text-center"> Implementamos &amp; somos partners de </span>
+EN: <span class="text-xs sm:text-sm font-semibold text-slate-500 mb-3 block text-center"> We implement &amp; partner with </span>
+
+008 (texto alternativo de imagen · igual)
+ES: Atlassian
+EN: Atlassian
+
+009 (texto alternativo de imagen · igual)
+ES: Odoo
+EN: Odoo
+
+010 (texto alternativo de imagen · igual)
+ES: Khomp
+EN: Khomp
+
+011 (texto alternativo de imagen · igual)
+ES: Verint
+EN: Verint
+
+012 (texto alternativo de imagen · igual)
+ES: Five9
+EN: Five9
+
+013 (etiqueta para lectores de pantalla (no se ve))
+ES: Indicadores clave y alcance internacional ICQ24
+EN: ICQ24 key metrics and international reach
+
+014
+ES: <span class="font-extrabold text-icqBlue text-sm sm:text-base">100+</span> <span class="font-semibold text-white">Implementaciones exitosas</span> <span class="text-slate-400 font-normal">en LATAM y Estados Unidos</span>
+EN: <span class="font-extrabold text-icqBlue text-sm sm:text-base">100+</span> <span class="font-semibold text-white">Successful implementations</span> <span class="text-slate-400 font-normal">in LATAM and the United States</span>
+
+015
+ES: <span class="font-extrabold text-icqBlue text-sm sm:text-base">10+</span> <span class="font-semibold text-white">Años de experiencia</span> <span class="text-slate-400 font-normal">como socio estratégico</span>
+EN: <span class="font-extrabold text-icqBlue text-sm sm:text-base">10+</span> <span class="font-semibold text-white">Years of experience</span> <span class="text-slate-400 font-normal">as a strategic partner</span>
+
+016
+ES: <span class="font-extrabold text-icqBlue text-sm sm:text-base">6</span> <span class="font-semibold text-white">Países con operaciones activas</span> <span class="text-slate-400 font-normal">CO · MX · US · PR · RD · LATAM</span>
+EN: <span class="font-extrabold text-icqBlue text-sm sm:text-base">6</span> <span class="font-semibold text-white">Countries with active operations</span> <span class="text-slate-400 font-normal">CO · MX · US · PR · DR · LATAM</span>
+
+017
+ES: <span class="eyebrow"> IA APLICADA A LA OPERACIÓN </span>
+EN: <span class="eyebrow"> AI APPLIED TO OPERATIONS </span>
+
+018
+ES: Lleva la IA a cada nivel de tu operación y <span class="text-icqBlue font-black">desbloquea nuevas capacidades de CX</span>
+EN: Bring AI to every level of your operation and <span class="text-icqBlue font-black">unlock new CX capabilities</span>
+
+019
+ES: Integra inteligencia en cada punto de la operación para resolver mejor, potenciar <strong style="color:#0f172a;font-weight:700">la productividad de tus equipos</strong>, <strong style="color:#0f172a;font-weight:700">convertir datos en decisiones</strong> y optimizar continuamente el CX, con control y <strong style="color:#0f172a;font-weight:700">resultados medibles</strong>.
+EN: Embed intelligence at every point of your operation to resolve more effectively, boost your <strong style="color:#0f172a;font-weight:700">teams' productivity</strong>, <strong style="color:#0f172a;font-weight:700">turn data into decisions</strong>, and continuously optimize CX — with control and <strong style="color:#0f172a;font-weight:700">measurable results</strong>.
+
+020
+ES: Cinco frentes donde la IA se convierte en capacidad operativa real
+EN: Five areas where AI becomes a real operational capability
+
+021
+ES: <span>Interactúa</span>
+EN: <span>Engage</span>
+
+022
+ES: <span>Asiste</span>
+EN: <span>Assist</span>
+
+023
+ES: <span>Entiende</span>
+EN: <span>Understand</span>
+
+024
+ES: <span>Optimiza</span>
+EN: <span>Optimize</span>
+
+025
+ES: <span>Evoluciona</span>
+EN: <span>Evolve</span>
+
+026 (título al pasar el mouse)
+ES: Interactuar
+EN: Engage
+
+027 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a Interactuar
+EN: Go to Engage
+
+028 (título al pasar el mouse)
+ES: Asistir
+EN: Assist
+
+029 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a Asistir
+EN: Go to Assist
+
+030 (título al pasar el mouse)
+ES: Entender
+EN: Understand
+
+031 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a Entender
+EN: Go to Understand
+
+032 (título al pasar el mouse)
+ES: Optimizar
+EN: Optimize
+
+033 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a Optimizar
+EN: Go to Optimize
+
+034 (título al pasar el mouse)
+ES: Evolucionar
+EN: Evolve
+
+035 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a Evolucionar
+EN: Go to Evolve
+
+036
+ES: <span>Gobernanza · Control · Seguridad</span>
+EN: <span>Governance · Control · Security</span>
+
+037
+ES: Tu navegador no soporta el formato de video.
+EN: Your browser doesn't support this video format.
+
+038 (igual)
+ES: <i class="fa-solid fa-play text-[10px] text-icqBlue"/> <span>Play</span>
+EN: <i class="fa-solid fa-play text-[10px] text-icqBlue"/> <span>Play</span>
+
+039
+ES: INTERACTÚA
+EN: Engage
+
+040
+ES: Comprende el contexto. Automatiza la resolución.
+EN: Understand the context. Automate resolution.
+
+041
+ES: La IA puede comprender solicitudes, identificar intenciones y automatizar interacciones para resolver casos con mayor velocidad y menor fricción, manteniendo el contexto cuando la atención requiere intervención humana.
+EN: AI can understand requests, identify intent, and automate interactions to resolve cases faster and with less friction, while keeping context when a case needs a human touch.
+
+042
+ES: <span class="text-blue-400 font-bold">Impacto:</span> mayor capacidad de atención, menor esfuerzo operativo y experiencias más ágiles.
+EN: <span class="text-blue-400 font-bold">Impact:</span> greater service capacity, less operational effort, and faster experiences.
+
+043
+ES: ASISTE
+EN: Assist
+
+044
+ES: Potencia a tus equipos con inteligencia en tiempo real.
+EN: Empower your teams with real-time intelligence.
+
+045
+ES: La IA proporciona contexto, conocimiento y recomendaciones durante la operación para ayudar a los equipos a resolver mejor, reducir esfuerzo y tomar decisiones más informadas en cada interacción.
+EN: AI provides context, knowledge, and recommendations during operations to help teams resolve more effectively, reduce effort, and make better-informed decisions in every interaction.
+
+046
+ES: <span class="text-blue-400 font-bold">Impacto:</span> mayor productividad, menor tiempo de resolución y equipos con más capacidad.
+EN: <span class="text-blue-400 font-bold">Impact:</span> higher productivity, shorter resolution times, and teams with more capacity.
+
+047
+ES: ENTIENDE
+EN: Understand
+
+048
+ES: Convierte cada interacción en inteligencia accionable.
+EN: Turn every interaction into actionable intelligence.
+
+049
+ES: La IA analiza conversaciones, datos y comportamiento para identificar patrones, tendencias, riesgos y oportunidades que pueden pasar desapercibidos cuando la información se analiza de forma aislada.
+EN: AI analyzes conversations, data, and behavior to identify patterns, trends, risks, and opportunities that can go unnoticed when information is analyzed in isolation.
+
+050
+ES: <span class="text-blue-400 font-bold">Impacto:</span> mayor visibilidad, detección temprana de oportunidades y decisiones basadas en información real.
+EN: <span class="text-blue-400 font-bold">Impact:</span> greater visibility, early detection of opportunities, and decisions based on real information.
+
+051
+ES: OPTIMIZA
+EN: Optimize
+
+052
+ES: Convierte la inteligencia en mejores decisiones.
+EN: Turn intelligence into better decisions.
+
+053
+ES: Los insights generados por la IA permiten detectar oportunidades y actuar sobre procesos, calidad, productividad y recursos para mejorar el desempeño de la operación.
+EN: AI-generated insights help you spot opportunities and act on processes, quality, productivity, and resources to improve operational performance.
+
+054
+ES: <span class="text-blue-400 font-bold">Impacto:</span> procesos más eficientes, mejor uso de recursos y decisiones operativas más precisas.
+EN: <span class="text-blue-400 font-bold">Impact:</span> more efficient processes, better use of resources, and more precise operational decisions.
+
+055
+ES: EVOLUCIONA
+EN: Evolve
+
+056
+ES: Haz que la operación aprenda y mejore continuamente.
+EN: Make your operation learn and improve continuously.
+
+057
+ES: La IA permite cerrar el ciclo de mejora: medir resultados, identificar nuevas oportunidades, ajustar procesos y capacidades y adaptar la operación a medida que cambian el negocio y las necesidades del cliente.
+EN: AI closes the improvement loop: measure results, identify new opportunities, adjust processes and capabilities, and adapt the operation as the business and customer needs change.
+
+058
+ES: <span class="text-blue-400 font-bold">Impacto:</span> una operación más adaptable, escalable y preparada para evolucionar continuamente.
+EN: <span class="text-blue-400 font-bold">Impact:</span> a more adaptable, scalable operation that's ready to keep evolving.
+
+059
+ES: GOBERNANZA · CONTROL · SEGURIDAD
+EN: Governance · Control · Security
+
+060
+ES: IA con control, trazabilidad y medición
+EN: AI with control, traceability, and measurement
+
+061
+ES: Cada capacidad de IA opera bajo criterios definidos de supervisión, autonomía, seguridad y desempeño, con trazabilidad de resultados y métricas alineadas a los objetivos de negocio.
+EN: Every AI capability operates under defined criteria for oversight, autonomy, security, and performance, with traceable results and metrics aligned with business goals.
+
+062
+ES: <span class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-slate-900/90 text-blue-300 border border-slate-800 font-bold text-[11px] sm:text-xs shadow-sm flex-wrap"> Control · Trazabilidad · Supervisión · Medición </span>
+EN: <span class="inline-flex items-center gap-1.5 sm:gap-2 px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-xl bg-slate-900/90 text-blue-300 border border-slate-800 font-bold text-[11px] sm:text-xs shadow-sm flex-wrap"> Control · Traceability · Oversight · Measurement </span>
+
+063 (etiqueta para lectores de pantalla (no se ve))
+ES: Navegación de etapas de IA
+EN: AI stage navigation
+
+064 (etiqueta para lectores de pantalla (no se ve))
+ES: Etapa anterior
+EN: Previous stage
+
+065
+ES: <i class="fa-solid fa-arrow-left text-[11px] sm:text-xs text-icqBlue"/> <span>Anterior</span>
+EN: <i class="fa-solid fa-arrow-left text-[11px] sm:text-xs text-icqBlue"/> <span>Previous</span>
+
+066
+ES: <span id="ia-mobile-step-name" class="text-xs sm:text-sm md:text-base font-black text-white leading-tight"> Interactúa </span> <span id="ia-mobile-step-counter" class="text-[10px] sm:text-xs font-semibold text-slate-400"> Etapa 1 de 6 </span>
+EN: <span id="ia-mobile-step-name" class="text-xs sm:text-sm md:text-base font-black text-white leading-tight"> Engage </span> <span id="ia-mobile-step-counter" class="text-[10px] sm:text-xs font-semibold text-slate-400"> Stage 1 of 6 </span>
+
+067 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente etapa
+EN: Next stage
+
+068
+ES: <span>Siguiente</span> <i class="fa-solid fa-arrow-right text-[11px] sm:text-xs"/>
+EN: <span>Next</span> <i class="fa-solid fa-arrow-right text-[11px] sm:text-xs"/>
+
+069
+ES: <span class="block mb-1 text-slate-900"> La IA no genera valor por sí sola. </span> <span class="text-icqBlue block"> El valor aparece cuando todo el ecosistema opera conectado </span>
+EN: <span class="block mb-1 text-slate-900"> AI doesn't create value on its own. </span> <span class="text-icqBlue block"> Value appears when the entire ecosystem operates as one </span>
+
+070
+ES: <span>Evalúa qué tan preparada está tu operación para aprovechar la IA</span> <span class="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
+EN: <span>Assess how ready your operation is to take advantage of AI →</span> <span class="inline-block transition-transform duration-200 group-hover:translate-x-1">→</span>
+
+071
+ES: <span class="eyebrow">NUESTRAS SOLUCIONES</span>
+EN: <span class="eyebrow">OUR SOLUTIONS</span>
+
+072
+ES: <span class="text-icqBlue font-black">Una Arquitectura operativa</span> para Contact Center, ITSM y CX orientada a resultados reales.
+EN: <span class="text-icqBlue font-black">An operational architecture</span> for contact center, ITSM, and CX focused on real results.
+
+073
+ES: Implementamos <strong style="color:#0f172a;font-weight:700">soluciones tecnológicas</strong>, con experiencia y capacidades especializadas para resolver <strong style="color:#0f172a;font-weight:700">los desafíos críticos de las operaciones</strong>, mejorar la eficiencia y convertir la tecnología en <strong style="color:#0f172a;font-weight:700">resultados medibles</strong> con control y escalabilidad.
+EN: We implement <strong style="color:#0f172a;font-weight:700">technology solutions</strong> with the expertise and specialized capabilities to solve <strong style="color:#0f172a;font-weight:700">critical operational challenges</strong>, improve efficiency, and turn technology into <strong style="color:#0f172a;font-weight:700">measurable results</strong> with control and scalability.
+
+074 (etiqueta para lectores de pantalla (no se ve))
+ES: Soluciones anteriores
+EN: Previous solutions
+
+075 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguientes soluciones
+EN: Next solutions
+
+076
+ES: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> Contact Center · Five9 · CCaaS · Omnicanalidad · IA </span>
+EN: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> Contact Center · Five9 · CCaaS · Omnichannel · AI </span>
+
+077 (texto alternativo de imagen · igual)
+ES: Contact Center &amp; CX
+EN: Contact Center &amp; CX
+
+078
+ES: Más eficiencia. Mejores experiencias.
+EN: More efficiency. Better experiences.
+
+079
+ES: Con Five9, IA y omnicanalidad, transformamos tu Contact Center para automatizar interacciones, optimizar la operación y mejorar métricas como AHT, FCR y CSAT.
+EN: With Five9, AI, and omnichannel, we transform your contact center to automate interactions, optimize the operation, and improve metrics like AHT, FCR, and CSAT.
+
+080
+ES: <span>Explora Contact Center &amp; CX</span> <i class="fa-solid fa-arrow-right text-xs"/>
+EN: <span>Explore Contact Center &amp; CX</span> <i class="fa-solid fa-arrow-right text-xs"/>
+
+081
+ES: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> IA · Automatización · Agentes Inteligentes </span>
+EN: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> AI · Automation · Intelligent Agents </span>
+
+082 (texto alternativo de imagen)
+ES: Automatización &amp; IA
+EN: Automation &amp; AI
+
+083
+ES: Automatiza más. Resuelve mejor.
+EN: Automate more. Resolve better.
+
+084
+ES: Aplicamos IA y automatización para resolver más interacciones, reducir tareas repetitivas, acelerar la resolución y aumentar la productividad de tus equipos sin aumentar recursos.
+EN: We apply AI and automation to resolve more interactions, reduce repetitive tasks, speed up resolution, and increase your teams' productivity without adding resources.
+
+085
+ES: <span>Explora Automatización &amp; IA</span> <i class="fa-solid fa-arrow-right text-xs"/>
+EN: <span>Explore Automation &amp; AI</span> <i class="fa-solid fa-arrow-right text-xs"/>
+
+086 (igual)
+ES: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> CX Intelligence · WFM · Quality · Analytics </span>
+EN: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> CX Intelligence · WFM · Quality · Analytics </span>
+
+087 (texto alternativo de imagen)
+ES: Inteligencia &amp; Optimización Operativa
+EN: Intelligence &amp; Operational Optimization
+
+088
+ES: Analítica &amp; Optimización Operativa
+EN: Analytics &amp; Operational Optimization
+
+089
+ES: Convierte datos en decisiones inteligentes.
+EN: Turn data into smart decisions.
+
+090
+ES: Integramos analítica con IA, gestión de la fuerza laboral y calidad para dar visibilidad al desempeño, optimizar recursos y mejorar productividad, costos y experiencia.
+EN: We integrate AI-powered analytics, workforce management, and quality to give you visibility into performance, optimize resources, and improve productivity, costs, and experience.
+
+091
+ES: <span>Explora Optimización de Operaciones</span> <i class="fa-solid fa-arrow-right text-xs"/>
+EN: <span>Explore Operational Optimization</span> <i class="fa-solid fa-arrow-right text-xs"/>
+
+092
+ES: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> ITSM · Help Desk · Atlassian · Automatización </span>
+EN: <span class="text-[10px] font-bold text-icqBlue uppercase tracking-wider block mb-2.5"> ITSM · Help Desk · Atlassian · Automation </span>
+
+093 (texto alternativo de imagen · igual)
+ES: ITSM &amp; Help Desk
+EN: ITSM &amp; Help Desk
+
+094
+ES: De soporte reactivo a servicios bajo control.
+EN: From reactive support to services under control.
+
+095
+ES: Estructuramos servicios, flujos y automatizaciones para reducir tiempos de resolución, mejorar SLAs y posicionar TI como un habilitador estratégico del negocio.
+EN: We structure services, workflows, and automations to reduce resolution times, improve SLAs, and position IT as a strategic business enabler.
+
+096
+ES: <span>Explora ITSM &amp; Servicios</span> <i class="fa-solid fa-arrow-right text-xs"/>
+EN: <span>Explore ITSM &amp; Services</span> <i class="fa-solid fa-arrow-right text-xs"/>
+
+097 (etiqueta para lectores de pantalla (no se ve))
+ES: Grupo 1 de soluciones
+EN: Solutions group 1
+
+098 (etiqueta para lectores de pantalla (no se ve))
+ES: Grupo 2 de soluciones
+EN: Solutions group 2
+
+099
+ES: <span class="eyebrow eyebrow-dark mb-3"> HERRAMIENTA </span>
+EN: <span class="eyebrow eyebrow-dark mb-3"> TOOL </span>
+
+100
+ES: <span class="text-icqBlue font-black">¿Qué tan eficiente es tu operación hoy?</span><br/> Descúbrelo con nuestra Calculadora de Eficiencia.
+EN: <span class="text-icqBlue font-black">How efficient is your operation today?</span><br/> Find out with our Efficiency Calculator.
+
+101
+ES: Nuestra <strong style="color:#ffffff;font-weight:700">Calculadora de Eficiencia Operativa</strong> analiza las métricas clave de tu Contact Center, detecta <strong style="color:#ffffff;font-weight:700">dónde estás perdiendo eficiencia</strong> y te muestra qué impacto tendría implementar las herramientas y automatizaciones correctas — <strong style="color:#ffffff;font-weight:700">en tu operación específica</strong>.
+EN: Our <strong style="color:#ffffff;font-weight:700">Operational Efficiency Calculator</strong> analyzes your contact center's key metrics, detects <strong style="color:#ffffff;font-weight:700">where you're losing efficiency</strong>, and shows you the impact of implementing the right tools and automations — <strong style="color:#ffffff;font-weight:700">in your specific operation</strong>.
+
+102
+ES: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Diagnóstico de eficiencia real</span>
+EN: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Real efficiency assessment</span>
+
+103
+ES: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Identifica brechas operativas</span>
+EN: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Identify operational gaps</span>
+
+104
+ES: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Estima el impacto de automatizar</span>
+EN: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Estimate the impact of automation</span>
+
+105
+ES: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>PDF exportable gratuito</span>
+EN: <span class="text-icqBlue font-black text-sm leading-none">+</span> <span>Free downloadable PDF</span>
+
+106
+ES: <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-2"> Potencial de mejora estimado </span>
+EN: <span class="text-xs font-semibold text-slate-400 uppercase tracking-wider block mb-2"> Estimated improvement potential </span>
+
+107
+ES: <span id="efficiency-percent" class="text-5xl sm:text-6xl font-black text-icqBlue tracking-tight">72%</span> <span class="text-xs sm:text-sm text-slate-500 font-medium"> de eficiencia sin aprovechar </span>
+EN: <span id="efficiency-percent" class="text-5xl sm:text-6xl font-black text-icqBlue tracking-tight">72%</span> <span class="text-xs sm:text-sm text-slate-500 font-medium"> untapped efficiency </span>
+
+108
+ES: Con la tecnología correcta, tu operación puede hacer mucho más
+EN: With the right technology, your operation can do much more
+
+109
+ES: <span class="text-slate-600">Interacciones automatizables</span> <span class="font-bold text-slate-900 text-base sm:text-lg">+68%</span>
+EN: <span class="text-slate-600">Automatable interactions</span> <span class="font-bold text-slate-900 text-base sm:text-lg">+68%</span>
+
+110
+ES: <span class="text-slate-600">Reducción potencial de AHT</span> <span class="font-bold text-slate-900 text-base sm:text-lg">-32%</span>
+EN: <span class="text-slate-600">Potential AHT reduction</span> <span class="font-bold text-slate-900 text-base sm:text-lg">-32%</span>
+
+111
+ES: <span class="text-slate-600">Mejora en contactabilidad outbound</span> <span class="font-bold text-slate-900 text-base sm:text-lg">+20%</span>
+EN: <span class="text-slate-600">Outbound contact rate improvement</span> <span class="font-bold text-slate-900 text-base sm:text-lg">+20%</span>
+
+112
+ES: Ejercicio de diagnóstico referencial. No usa precios, licencias ni datos comerciales de Five9. Los resultados se basan en benchmarks de mercado público y son estimaciones orientativas.
+EN: Reference diagnostic exercise. It does not use Five9 pricing, licensing, or commercial data. Results are based on public market benchmarks and are indicative estimates.
+
+113
+ES: <span>Medir la eficiencia de mi operación</span> <i class="fa-solid fa-arrow-right text-sm transition-transform group-hover:translate-x-1"/>
+EN: <span>Measure my operation's efficiency</span> <i class="fa-solid fa-arrow-right text-sm transition-transform group-hover:translate-x-1"/>
+
+114
+ES: <span class="eyebrow mx-auto justify-center"> BENEFICIOS PARA TU OPERACIÓN · CONTACT CENTER · ITSM · CX </span>
+EN: <span class="eyebrow mx-auto justify-center"> BENEFITS FOR YOUR OPERATION · CONTACT CENTER · ITSM · CX </span>
+
+115
+ES: <span class="text-icqBlue font-black">El impacto real</span> de implementar tecnología correctamente.
+EN: <span class="text-icqBlue font-black">The real impact</span> of implementing technology the right way.
+
+116
+ES: Logra mejoras medibles en tu Contact Center, Help Desk y CX implementando plataformas líderes con metodología y experiencia certificada.
+EN: Achieve measurable improvements in your contact center, help desk, and CX by implementing leading platforms with a certified methodology and expertise.
+
+117 (texto alternativo de imagen)
+ES: Beneficios para tu operación ICQ24
+EN: Benefits for your operation with ICQ24
+
+118 (igual)
+ES: -40%
+EN: -40%
+
+119
+ES: Reducción potencial en<br/>costo por contacto
+EN: Potential reduction in<br/>cost per contact
+
+120 (igual)
+ES: +68%
+EN: +68%
+
+121
+ES: Interacciones que pueden<br/>automatizarse con IA
+EN: Interactions that can be<br/>automated with AI
+
+122 (igual)
+ES: -55%
+EN: -55%
+
+123
+ES: Reducción en tiempos<br/>de resolución ITSM
+EN: Reduction in ITSM<br/>resolution times
+
+124 (igual)
+ES: +20%
+EN: +20%
+
+125
+ES: Más contactos productivos<br/>en campañas outbound
+EN: More productive contacts<br/>in outbound campaigns
+
+126 (etiqueta para lectores de pantalla (no se ve))
+ES: Beneficio anterior
+EN: Previous benefit
+
+127 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Slide 1
+EN: Slide 1
+
+128 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Slide 2
+EN: Slide 2
+
+129 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Slide 3
+EN: Slide 3
+
+130 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Slide 4
+EN: Slide 4
+
+131 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente beneficio
+EN: Next benefit
+
+132
+ES: ¿Buscas resultados que <span class="text-icqBlue">optimicen tu operación?</span>
+EN: Looking for results that <span class="text-icqBlue">optimize your operation?</span>
+
+133
+ES: <span>Agenda una DEMO con un experto</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+EN: <span>Schedule a DEMO with an expert</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+
+134
+ES: <span class="eyebrow mx-auto justify-center"> NUESTRA METODOLOGÍA </span>
+EN: <span class="eyebrow mx-auto justify-center"> OUR METHODOLOGY </span>
+
+135
+ES: <span class="text-icqBlue font-black">Así es como convertimos</span> tecnología en resultados reales
+EN: <span class="text-icqBlue font-black">This is how we turn</span> technology into real results
+
+136
+ES: Nuestra <strong style="color:#0f172a;font-weight:700">metodología de 4 fases</strong>, probada en proyectos enterprise, está diseñada para garantizar <strong style="color:#0f172a;font-weight:700">resultados medibles</strong> en Contact Center, ITSM y CX.
+EN: Our <strong style="color:#0f172a;font-weight:700">4-phase methodology</strong>, proven in enterprise projects, is designed to deliver <strong style="color:#0f172a;font-weight:700">measurable results</strong> in contact center, ITSM, and CX.
+
+137
+ES: Más que implementar tecnología, <strong style="color:#0f172a;font-weight:700">transformamos tu operación</strong> — dentro del alcance, a tiempo y con <strong style="color:#0f172a;font-weight:700">acompañamiento continuo</strong>.
+EN: More than implementing technology, <strong style="color:#0f172a;font-weight:700">we transform your operation</strong> — on scope, on time, and with <strong style="color:#0f172a;font-weight:700">ongoing support</strong>.
+
+138
+ES: Diagnóstico<br/>Operativo
+EN: Operational<br/>Assessment
+
+139 (igual)
+ES: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 01 </span>
+EN: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 01 </span>
+
+140
+ES: Arquitectura &amp;<br/>Diseño
+EN: Architecture &amp;<br/>Design
+
+141 (igual)
+ES: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 02 </span>
+EN: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 02 </span>
+
+142
+ES: Implementación<br/>&amp; Integración
+EN: Implementation<br/>&amp; Integration
+
+143 (igual)
+ES: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 03 </span>
+EN: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 03 </span>
+
+144
+ES: Optimización<br/>Continua
+EN: Continuous<br/>Optimization
+
+145 (igual)
+ES: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 04 </span>
+EN: <span class="methodology-num absolute right-4 top-1/2 -translate-y-1/2 text-[42px] font-black text-slate-100/70 select-none z-0 transition-all duration-300"> 04 </span>
+
+146
+ES: Más que un implementador, somos tu <span class="text-icqBlue">socio estratégico</span> para la transformación digital
+EN: More than an implementer, we're your <span class="text-icqBlue">strategic partner</span> for digital transformation
+
+147
+ES: <span>Conocé más sobre nuestra metodología</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+EN: <span>Learn more about our methodology</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+
+148
+ES: <span class="eyebrow"> CASOS DE ÉXITO </span>
+EN: <span class="eyebrow"> SUCCESS STORIES </span>
+
+149
+ES: <span class="text-icqBlue font-black">Operaciones transformadas.</span><br/>Resultados que hablan por sí solos.
+EN: <span class="text-icqBlue font-black">Transformed operations.</span><br/>Results that speak for themselves.
+
+150
+ES: Resultados reales que demuestran el impacto de nuestra implementación estratégica.
+EN: Real results that show the impact of our strategic implementation.
+
+151 (texto alternativo de imagen · igual)
+ES: SaaS Fintech
+EN: SaaS Fintech
+
+152 (igual)
+ES: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Colombia · SaaS / Fintech </span>
+EN: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Colombia · SaaS / Fintech </span>
+
+153
+ES: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> IA Generativa · Autoservicio · Soporte </span>
+EN: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> Generative AI · Self-Service · Support </span>
+
+154
+ES: Empresa SaaS reduce 75% el tiempo de búsqueda con Chatbot GenAI + Five9
+EN: SaaS company cuts search time by 75% with a GenAI chatbot + Five9
+
+155
+ES: Clientes frustrados por búsquedas ineficientes y alto volumen de tickets repetitivos. Implementamos chatbot con GenAI integrado a la base de conocimiento usando Five9 DIVA + OpenAI.
+EN: Customers were frustrated by inefficient searches and a high volume of repetitive tickets. We implemented a GenAI chatbot integrated with the knowledge base using Five9 DIVA + OpenAI.
+
+156 (etiqueta para lectores de pantalla (no se ve))
+ES: Conoce los resultados
+EN: See the results
+
+157
+ES: <span class="group-hover:underline">Conoce los resultados</span> <span class="w-8 h-8 rounded-full bg-blue-50 group-hover:bg-blue-100 text-icqBlue flex items-center justify-center transition-all duration-300 transform group-hover:scale-105 chevron-icon shadow-xs"> <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"/> </span>
+EN: <span class="group-hover:underline">See the results</span> <span class="w-8 h-8 rounded-full bg-blue-50 group-hover:bg-blue-100 text-icqBlue flex items-center justify-center transition-all duration-300 transform group-hover:scale-105 chevron-icon shadow-xs"> <i class="fa-solid fa-chevron-down text-xs transition-transform duration-300"/> </span>
+
+158 (igual)
+ES: -75%
+EN: -75%
+
+159
+ES: Tiempo de búsqueda
+EN: Search time
+
+160
+ES: Consultas repetitivas
+EN: Repetitive inquiries
+
+161 (igual)
+ES: -25%
+EN: -25%
+
+162
+ES: Costo operativo
+EN: Operating cost
+
+163 (igual)
+ES: +CX
+EN: +CX
+
+164
+ES: Acceso autónomo info
+EN: Self-service access to information
+
+165 (texto alternativo de imagen)
+ES: Multinacional
+EN: Multinational
+
+166
+ES: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Puerto Rico · Multinacional </span>
+EN: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Puerto Rico · Multinational </span>
+
+167
+ES: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> CCaaS · Autogestión · Trabajo Remoto </span>
+EN: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> CCaaS · Self-Service · Remote Work </span>
+
+168
+ES: Multinacional migra a Contact Center 100% remoto con Five9 + Agent Assist
+EN: Multinational moves to a 100% remote contact center with Five9 + Agent Assist
+
+169
+ES: Dependencia de infraestructura física limitaba escalabilidad y eficiencia. Implementamos Five9 cloud con Agent Assist (Copilot) y canales de autogestión digital para operación completamente remota.
+EN: Reliance on physical infrastructure limited scalability and efficiency. We implemented Five9 cloud with Agent Assist (Copilot) and digital self-service channels for a fully remote operation.
+
+170 (igual)
+ES: +50%
+EN: +50%
+
+171
+ES: Uso autogestión
+EN: Self-service usage
+
+172 (igual)
+ES: -30%
+EN: -30%
+
+173
+ES: AHT reducido
+EN: Reduced AHT
+
+174 (igual)
+ES: -18%
+EN: -18%
+
+175
+ES: Costos operativos
+EN: Operating costs
+
+176 (igual)
+ES: 100%
+EN: 100%
+
+177
+ES: Operación remota
+EN: Remote operation
+
+178 (texto alternativo de imagen)
+ES: Finanzas Crédito
+EN: Finance &amp; Lending
+
+179
+ES: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Colombia · Finanzas / Crédito </span>
+EN: <span class="bg-white text-icqBlue text-xs font-bold px-4 py-2 rounded-full shadow-md whitespace-nowrap"> Colombia · Finance / Lending </span>
+
+180
+ES: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> Cobranza · IVA Proactivo · Automatización </span>
+EN: <span class="text-[10px] sm:text-xs font-bold text-slate-400 uppercase mb-2 block"> Collections · Proactive IVA · Automation </span>
+
+181
+ES: Entidad financiera automatiza cobranza y libera 80% del tiempo de agentes con IVA
+EN: Financial institution automates collections and frees up 80% of agent time with an IVA
+
+182
+ES: Proceso de cobranza 100% manual, costoso y poco escalable. Implementamos IVA de cobranza proactivo que personaliza cada llamada, gestiona acuerdos de pago y transfiere solo casos complejos.
+EN: A 100% manual, costly, and hard-to-scale collections process. We implemented a proactive collections IVA that personalizes every call, manages payment arrangements, and transfers only complex cases.
+
+183 (igual)
+ES: -50%
+EN: -50%
+
+184
+ES: Costo campaña
+EN: Campaign cost
+
+185 (igual)
+ES: -80%
+EN: -80%
+
+186
+ES: Tiempo agentes liberado
+EN: Agent time freed up
+
+187 (igual)
+ES: +35%
+EN: +35%
+
+188
+ES: Acuerdos autogestión
+EN: Self-service arrangements
+
+189
+ES: Autónomo
+EN: Autonomous
+
+190
+ES: Flujos propios IVA
+EN: Custom IVA flows
+
+191 (etiqueta para lectores de pantalla (no se ve))
+ES: Caso 1
+EN: Case 1
+
+192 (etiqueta para lectores de pantalla (no se ve))
+ES: Caso 2
+EN: Case 2
+
+193 (etiqueta para lectores de pantalla (no se ve))
+ES: Caso 3
+EN: Case 3
+
+194
+ES: <span>¿Quieres conocer más casos? Hablemos</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+EN: <span>Want to see more success stories? Let's talk</span> <i class="fa-solid fa-arrow-right text-sm ml-2"/>
+
+195
+ES: <span class="eyebrow eyebrow-dark mx-auto justify-center">INDUSTRIAS</span>
+EN: <span class="eyebrow eyebrow-dark mx-auto justify-center">INDUSTRIES</span>
+
+196
+ES: <span class="text-icqBlue font-black">Especialistas en los sectores</span> donde el CX define el negocio.
+EN: <span class="text-icqBlue font-black">Specialists in the industries</span> where CX defines the business.
+
+197
+ES: Conocemos los matices operativos, regulatorios y de experiencia de cliente de cada industria — eso es lo que hace que nuestras implementaciones entreguen resultados, no solo tecnología instalada.
+EN: We understand the operational, regulatory, and customer experience nuances of each industry — that's what makes our implementations deliver results, not just installed technology.
+
+198
+ES: Seguros
+EN: Insurance
+
+199
+ES: Atención omnicanal y automatización de procesos de servicio.
+EN: Omnichannel service and automation of service processes.
+
+200
+ES: Banca y servicios financieros
+EN: Banking &amp; financial services
+
+201
+ES: Automatización segura, cumplimiento y atención de alto volumen.
+EN: Secure automation, compliance, and high-volume customer service.
+
+202
+ES: Retail y Ecommerce
+EN: Retail &amp; e-commerce
+
+203
+ES: Omnicanalidad, autoservicio y escalabilidad para operaciones dinámicas.
+EN: Omnichannel, self-service, and scalability for dynamic operations.
+
+204
+ES: Telecomunicaciones
+EN: Telecommunications
+
+205
+ES: Mayor productividad y reducción de costos en operaciones masivas.
+EN: Higher productivity and lower costs in large-scale operations.
+
+206
+ES: Salud
+EN: Healthcare
+
+207
+ES: Experiencias ágiles y seguras para operaciones críticas.
+EN: Fast, secure experiences for mission-critical operations.
+
+208
+ES: BPO y Outsourcing
+EN: BPO &amp; outsourcing
+
+209
+ES: Escalabilidad, control de SLAs y eficiencia operacional.
+EN: Scalability, SLA control, and operational efficiency.
+
+210
+ES: Cada operación tiene retos distintos. La solución no debería ser estándar.
+EN: Every operation faces different challenges. The solution shouldn't be one-size-fits-all.
+
+211
+ES: Evalúa tu operación actual y conoce dónde hay fricción, ineficiencia y oportunidades concretas de mejora con tecnología.
+EN: Assess your current operation and find out where there's friction, inefficiency, and concrete opportunities to improve with technology.
+
+212
+ES: <span>Solicita diagnóstico personalizado</span> <i class="fa-solid fa-arrow-right text-xs ml-2"/>
+EN: <span>Request a personalized assessment</span> <i class="fa-solid fa-arrow-right text-xs ml-2"/>
+
+213
+ES: <span class="eyebrow"> CASOS DE USO &amp; RECURSOS </span>
+EN: <span class="eyebrow"> USE CASES &amp; RESOURCES </span>
+
+214
+ES: <span class="text-icqBlue font-black">Guías estratégicas</span> y modelos aplicados para operaciones que quieren liderar.
+EN: <span class="text-icqBlue font-black">Strategic guides</span> and applied models for operations that want to lead.
+
+215
+ES: Contenido desarrollado por ICQ24. Recursos diseñados para ayudarte a evaluar tu operación, entender casos reales y tomar decisiones informadas sobre tecnología y transformación.
+EN: Content developed by ICQ24. Resources designed to help you assess your operation, understand real cases, and make informed decisions about technology and transformation.
+
+216 (etiqueta para lectores de pantalla (no se ve))
+ES: Recurso anterior
+EN: Previous resource
+
+217 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente recurso
+EN: Next resource
+
+218
+ES: <span class="text-xs font-semibold text-slate-500 mb-1.5 block"> Caso de Uso Aplicado </span>
+EN: <span class="text-xs font-semibold text-slate-500 mb-1.5 block"> Applied Use Case </span>
+
+219
+ES: AVIs en el área de ventas: prospecta, califica y convierte 24/7 con IA conversacional
+EN: IVAs in sales: prospect, qualify, and convert 24/7 with conversational AI
+
+220
+ES: Descubre cómo los Agentes Virtuales Inteligentes transforman la operación comercial con prospección automática y acompañamiento sin incrementar el headcount.
+EN: Discover how Intelligent Virtual Agents transform sales operations with automated prospecting and follow-up — without increasing headcount.
+
+221
+ES: <span>Explorar caso de uso</span> <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"/>
+EN: <span>Explore use case</span> <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"/>
+
+222
+ES: La falsa omnicanalidad está costando millones: modelo para una operación realmente integrada
+EN: Fake omnichannel is costing millions: a model for a truly integrated operation
+
+223
+ES: Analizamos la diferencia entre operar con silos invisibles y una arquitectura omnicanal real. Aprende a estructurar un modelo verdaderamente automatizado.
+EN: We analyze the difference between operating with invisible silos and a true omnichannel architecture. Learn how to structure a truly automated model.
+
+224
+ES: Integración Five9 + CRM en operación de cobranza: elimina silos y mejora contactabilidad
+EN: Five9 + CRM integration in a collections operation: eliminate silos and improve contact rates
+
+225
+ES: Optimiza el ciclo de recuperación de cartera. Automatiza el registro de llamadas y fortalece el control integrando tu plataforma de voz cloud con tu CRM.
+EN: Optimize your accounts receivable recovery cycle. Automate call logging and strengthen control by integrating your cloud voice platform with your CRM.
+
+226
+ES: <span class="bg-[#0263e2]/10 text-[#0263e2] border border-[#0263e2]/20 text-[11px] font-bold px-3 py-1 rounded-full inline-block"> Guía de Evaluación · Herramienta </span>
+EN: <span class="bg-[#0263e2]/10 text-[#0263e2] border border-[#0263e2]/20 text-[11px] font-bold px-3 py-1 rounded-full inline-block"> Assessment Guide · Tool </span>
+
+227
+ES: Diagnóstico Estratégico de Operaciones CX: evalúa la madurez y escalabilidad de tu Contact Center
+EN: Strategic Assessment of CX Operations: evaluate your contact center's maturity and scalability
+
+228
+ES: Herramienta gratuita de autoevaluación para identificar brechas estructurales, fricciones invisibles y oportunidades de optimización en tiempo real.
+EN: A free self-assessment tool to identify structural gaps, hidden friction, and optimization opportunities in real time.
+
+229
+ES: <span>Acceder a la Guía CX</span> <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"/>
+EN: <span>Access the CX Guide</span> <i class="fa-solid fa-arrow-right text-xs transition-transform group-hover:translate-x-1"/>
+
+230 (etiqueta para lectores de pantalla (no se ve))
+ES: Ver slide 1
+EN: View slide 1
+
+231 (etiqueta para lectores de pantalla (no se ve))
+ES: Ver slide 2
+EN: View slide 2
+
+232 (etiqueta para lectores de pantalla (no se ve))
+ES: Ver slide 3
+EN: View slide 3
+
+233 (etiqueta para lectores de pantalla (no se ve))
+ES: Ver slide 4
+EN: View slide 4
+
+234
+ES: <span>Ver todos los casos de uso y recursos</span> <i class="fa-solid fa-arrow-right text-xs"/>
+EN: <span>View all use cases and resources</span> <i class="fa-solid fa-arrow-right text-xs"/>
+
+235
+ES: <span class="eyebrow mx-auto justify-center"> BLOG &amp; RECURSOS </span>
+EN: <span class="eyebrow mx-auto justify-center"> BLOG &amp; RESOURCES </span>
+
+236
+ES: <span class="text-icqBlue font-black">Conocimiento técnico-estratégico</span><br class="hidden sm:inline"/> para líderes que deciden con datos.
+EN: <span class="text-icqBlue font-black">Technical and strategic insight</span><br class="hidden sm:inline"/> for leaders who make data-driven decisions.
+
+237
+ES: Explora las tendencias y guías de implementación escritas por nuestro equipo experto para transformar tu Contact Center e ITSM con tecnología de vanguardia.
+EN: Explore trends and implementation guides written by our expert team to transform your contact center and ITSM with cutting-edge technology.
+
+238
+ES: Automatización · IA · Contact Center
+EN: Automation · AI · Contact Center
+
+239
+ES: Cómo implementar exitosamente un sistema de automatización en atención al cliente
+EN: How to successfully implement a customer service automation system
+
+240
+ES: La automatización en atención al cliente no depende solo de la tecnología — requiere un enfoque estructurado que conecte procesos, experiencia y eficiencia operativa. Guía práctica para líderes que quieren hacerlo bien desde el inicio.
+EN: Customer service automation isn't just about technology — it requires a structured approach that connects processes, experience, and operational efficiency. A practical guide for leaders who want to get it right from the start.
+
+241 (igual)
+ES: <span class="text-slate-400">Feb 2026 · 8 min</span>
+EN: <span class="text-slate-400">Feb 2026 · 8 min</span>
+
+242
+ES: <span>Leer artículo</span> <span class="text-sm leading-none">→</span>
+EN: <span>Read article →</span> <span class="text-sm leading-none">→</span>
+
+243
+ES: Atlassian · System of Work · Productividad
+EN: Atlassian · System of Work · Productivity
+
+244
+ES: System of Work de Atlassian: el modelo que está cambiando cómo trabajan las empresas
+EN: Atlassian's System of Work: the model that's changing how companies work
+
+245
+ES: El System of Work de Atlassian es un sistema operativo empresarial que alinea personas, procesos, conocimiento y tecnología para convertir la estrategia en resultados medibles — no se trata de usar más herramientas, sino de conectarlas correctamente.
+EN: Atlassian's System of Work is an enterprise operating system that aligns people, processes, knowledge, and technology to turn strategy into measurable results — it's not about using more tools, but about connecting them the right way.
+
+246
+ES: <span class="text-slate-400">Ene 2026 · 7 min</span>
+EN: <span class="text-slate-400">Jan 2026 · 7 min</span>
+
+247
+ES: Tendencias CX · Contact Center · IA 2026
+EN: CX Trends · Contact Center · AI 2026
+
+248
+ES: Tendencias CX y Contact Centers 2026: IA avanzada, analítica emocional y el nuevo estándar de experiencia
+EN: CX and Contact Center Trends 2026: advanced AI, emotion analytics, and the new standard of experience
+
+249
+ES: En 2026, la experiencia del cliente en Contact Centers está siendo transformada por inteligencia artificial avanzada, analítica emocional y nuevas expectativas de inmediatez. ¿Tu operación está preparada para el nuevo estándar?
+EN: In 2026, the contact center customer experience is being transformed by advanced artificial intelligence, emotion analytics, and new expectations for immediacy. Is your operation ready for the new standard?
+
+250
+ES: <span class="text-slate-400">Ene 2026 · 10 min</span>
+EN: <span class="text-slate-400">Jan 2026 · 10 min</span>
+
+251 (etiqueta para lectores de pantalla (no se ve))
+ES: Artículo anterior
+EN: Previous article
+
+252 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Post 1
+EN: Post 1
+
+253 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Post 2
+EN: Post 2
+
+254 (etiqueta para lectores de pantalla (no se ve) · igual)
+ES: Post 3
+EN: Post 3
+
+255 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente artículo
+EN: Next article
+
+256
+ES: <span class="eyebrow mx-auto justify-center"> CERTIFICACIONES &amp; PARTNERS </span>
+EN: <span class="eyebrow mx-auto justify-center"> CERTIFICATIONS &amp; PARTNERS </span>
+
+257
+ES: <span class="text-icqBlue font-black">No somos un implementador más.</span><br class="hidden sm:inline"/> Somos el partner que los fabricantes certifican.
+EN: <span class="text-icqBlue font-black">We're not just another implementer.</span><br class="hidden sm:inline"/> We're the partner that vendors certify.
+
+258
+ES: Nuestras certificaciones son <strong style="color:#0f172a;font-weight:700">el respaldo técnico</strong> que garantiza implementaciones bajo <strong style="color:#0f172a;font-weight:700">estándares oficiales</strong>. Contamos con acceso a <strong style="color:#0f172a;font-weight:700">soporte prioritario</strong> y recursos avanzados para asegurar que tu tecnología funcione al máximo nivel.
+EN: Our certifications are <strong style="color:#0f172a;font-weight:700">the technical backing</strong> that guarantees implementations meet <strong style="color:#0f172a;font-weight:700">official standards</strong>. We have access to <strong style="color:#0f172a;font-weight:700">priority support</strong> and advanced resources to make sure your technology performs at its best.
+
+259 (texto alternativo de imagen · igual)
+ES: Google Cloud
+EN: Google Cloud
+
+260 (igual)
+ES: AI Partner
+EN: AI Partner
+
+261 (igual)
+ES: Global Partner
+EN: Global Partner
+
+262 (igual)
+ES: Platinum<br/>Solution Partner
+EN: Platinum<br/>Solution Partner
+
+263 (igual)
+ES: Certified Partner
+EN: Certified Partner
+
+264 (igual)
+ES: Implementation<br/>Partner
+EN: Implementation<br/>Partner
+
+265 (igual)
+ES: Official Partner
+EN: Official Partner
+
+266
+ES: <span class="eyebrow eyebrow-dark mx-auto justify-center"> Tu operación merece más que tecnología instalada </span>
+EN: <span class="eyebrow eyebrow-dark mx-auto justify-center"> Your operation deserves more than installed technology </span>
+
+267
+ES: <span class="text-icqBlue font-black">Tu operación puede hacer más,</span><br class="hidden sm:inline"/> costar menos y escalar sin límites.
+EN: <span class="text-icqBlue font-black">Your operation can do more,</span><br class="hidden sm:inline"/> cost less, and scale without limits.
+
+268
+ES: Sabemos que gestionar una operación de <strong style="color:#ffffff;font-weight:700">Contact Center, CX o TI</strong> exige responder a una demanda cambiante, <strong style="color:#ffffff;font-weight:700">mantener SLAs</strong>, optimizar recursos, conectar sistemas y <strong style="color:#ffffff;font-weight:700">potenciar a los equipos</strong>.
+EN: We know that running <strong style="color:#ffffff;font-weight:700">a contact center, CX, or IT</strong> operation means responding to changing demand, <strong style="color:#ffffff;font-weight:700">meeting SLAs</strong>, optimizing resources, connecting systems, and <strong style="color:#ffffff;font-weight:700">empowering teams</strong>.
+
+269
+ES: En ICQ24 entendemos estos desafíos y conectamos tecnología, IA, procesos y datos para convertirlos en oportunidades de mejora.
+EN: At ICQ24, we understand these challenges and connect technology, AI, processes, and data to turn them into opportunities for improvement.
+
+270
+ES: El resultado: más eficiencia, productividad y control para hacer crecer tu operación.
+EN: The result: more efficiency, productivity, and control to grow your operation.
+
+271
+ES: <span>Quiero transformar mi operación</span> <span class="text-sm transition-transform group-hover:translate-x-1">→</span>
+EN: <span>I want to transform my operation →</span> <span class="text-sm transition-transform group-hover:translate-x-1">→</span>
+
+272
+ES: <span>Medir la eficiencia de mi operación</span>
+EN: <span>Measure my operation's efficiency</span>
+
+273 (texto alternativo de imagen)
+ES: Transformación de Operaciones ICQ24
+EN: ICQ24 operational transformation

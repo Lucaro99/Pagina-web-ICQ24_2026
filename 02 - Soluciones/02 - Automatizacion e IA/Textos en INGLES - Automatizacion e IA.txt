@@ -1,0 +1,825 @@
+TEXTOS EN INGLÉS (EE. UU.) — Automatizacion e IA
+Formato de la ventana de traducción de Odoo · vista: soluciones-automatizacion-ia-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="hero-eyebrow">AUTOMATIZACIÓN &amp; INTELIGENCIA ARTIFICIAL</span>
+EN: <span class="hero-eyebrow">AUTOMATION &amp; ARTIFICIAL INTELLIGENCE</span>
+
+002
+ES: Transforma tu operación con inteligencia artificial. <span class="accent">Más capacidad, eficiencia y control.</span>
+EN: Transform your operation with artificial intelligence. <span class="accent">More capacity, efficiency, and control.</span>
+
+003
+ES: Automatiza procesos, optimiza la gestión y aprovecha <strong style="color:#0f172a;font-weight:700">nuevas capacidades de IA</strong> para mejorar la productividad, resolver más, reducir esfuerzo operativo y escalar tu negocio con <strong style="color:#0263e2;font-weight:700">mayor eficiencia</strong>.
+EN: Automate processes, optimize management, and take advantage of <strong style="color:#0f172a;font-weight:700">new AI capabilities</strong> to boost productivity, resolve more, reduce operational effort, and scale your business <strong style="color:#0263e2;font-weight:700">more efficiently</strong>.
+
+004
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Transforma tu operación con IA
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Transform your operation with AI
+
+005
+ES: Explora nuestras capacidades  →
+EN: Explore our capabilities →
+
+006 (texto alternativo de imagen)
+ES: Automatización e inteligencia artificial para operaciones empresariales
+EN: Automation and artificial intelligence for business operations
+
+007
+ES: <span class="eyebrow">RETOS OPERATIVOS</span>
+EN: <span class="eyebrow">OPERATIONAL CHALLENGES</span>
+
+008
+ES: ¿Cuánto potencial operativo está perdiendo <span class="accent">tu organización?</span>
+EN: How much operational potential is <span class="accent">your organization leaving on the table?</span>
+
+009
+ES: En el día a día, <strong style="color:#0f172a;font-weight:700">pequeñas fricciones</strong> pueden acumularse y limitar la capacidad, eficiencia y desempeño de una operación. Algunas <strong style="color:#0f172a;font-weight:700">pasan desapercibidas</strong>, hasta que su impacto se vuelve evidente.
+EN: Day to day, <strong style="color:#0f172a;font-weight:700">small points of friction</strong> can add up and limit an operation's capacity, efficiency, and performance. Some <strong style="color:#0f172a;font-weight:700">go unnoticed</strong> — until their impact becomes obvious.
+
+010 (igual)
+ES: 01
+EN: 01
+
+011
+ES: Costos por interacción.
+EN: Cost per interaction.
+
+012 (igual)
+ES: 02
+EN: 02
+
+013
+ES: Tiempos de gestión.
+EN: Handling times.
+
+014 (igual)
+ES: 03
+EN: 03
+
+015
+ES: Tareas repetitivas.
+EN: Repetitive tasks.
+
+016 (igual)
+ES: 04
+EN: 04
+
+017
+ES: Procesos fragmentados.
+EN: Fragmented processes.
+
+018 (igual)
+ES: 05
+EN: 05
+
+019
+ES: Información dispersa.
+EN: Scattered information.
+
+020 (igual)
+ES: 06
+EN: 06
+
+021
+ES: Calidad sin visibilidad.
+EN: Quality without visibility.
+
+022
+ES: <span class="eyebrow">CAPACIDADES DE INTELIGENCIA ARTIFICIAL</span>
+EN: <span class="eyebrow">ARTIFICIAL INTELLIGENCE CAPABILITIES</span>
+
+023
+ES: Nuevas capacidades para resolver, <span class="accent">automatizar y optimizar el trabajo.</span>
+EN: New capabilities to resolve, <span class="accent">automate, and optimize work.</span>
+
+024
+ES: La inteligencia artificial amplía lo que una operación puede hacer: automatizar interacciones, asistir equipos, ejecutar procesos y convertir datos en mejores decisiones.
+EN: Artificial intelligence expands what an operation can do: automate interactions, assist teams, execute processes, and turn data into better decisions.
+
+025 (texto alternativo de imagen)
+ES: IA conversacional que comprende lenguaje natural e identifica intenciones
+EN: Conversational AI that understands natural language and identifies intent
+
+026 (texto alternativo de imagen)
+ES: IA generativa y copilotos que asisten a los agentes con contexto
+EN: Generative AI and copilots that assist agents with context
+
+027 (texto alternativo de imagen)
+ES: IA agéntica que ejecuta acciones dentro de procesos definidos
+EN: Agentic AI that takes action within defined processes
+
+028 (texto alternativo de imagen)
+ES: IA analítica que identifica tendencias y oportunidades de mejora
+EN: Analytical AI that identifies trends and improvement opportunities
+
+029
+ES: IA CONVERSACIONAL
+EN: CONVERSATIONAL AI
+
+030
+ES: <span class="ia-step-kicker">Automatización de interacciones</span>
+EN: <span class="ia-step-kicker">Interaction automation</span>
+
+031
+ES: Comprende lenguaje natural, identifica intenciones y gestiona solicitudes de clientes a través de canales de voz y digitales.
+EN: Understands natural language, identifies intent, and handles customer requests across voice and digital channels.
+
+032
+ES: IA GENERATIVA &amp; COPILOTOS
+EN: GENERATIVE AI &amp; COPILOTS
+
+033
+ES: <span class="ia-step-kicker">Productividad aumentada</span>
+EN: <span class="ia-step-kicker">Augmented productivity</span>
+
+034
+ES: Genera resúmenes, recomienda respuestas, recupera conocimiento y facilita actividades con mayor contexto.
+EN: Generates summaries, suggests responses, retrieves knowledge, and supports tasks with richer context.
+
+035
+ES: IA AGÉNTICA
+EN: AGENTIC AI
+
+036
+ES: <span class="ia-step-kicker">Ejecución inteligente de procesos</span>
+EN: <span class="ia-step-kicker">Intelligent process execution</span>
+
+037
+ES: Interpreta objetivos, utiliza herramientas, consulta sistemas y ejecuta acciones dentro de procesos y permisos definidos.
+EN: Interprets goals, uses tools, queries systems, and takes action within defined processes and permissions.
+
+038
+ES: IA ANALÍTICA
+EN: ANALYTICAL AI
+
+039
+ES: <span class="ia-step-kicker">Inteligencia para la toma de decisiones</span>
+EN: <span class="ia-step-kicker">Intelligence for decision-making</span>
+
+040
+ES: Analiza datos e interacciones para identificar tendencias, comportamientos, desviaciones y oportunidades de mejora.
+EN: Analyzes data and interactions to identify trends, behaviors, deviations, and improvement opportunities.
+
+041
+ES: Cada capacidad resuelve una necesidad. Su combinación permite transformar procesos completos, no únicamente automatizar tareas aisladas.
+EN: Each capability solves a specific need. Combined, they transform entire processes — not just isolated tasks.
+
+042
+ES: <span class="eyebrow">TECNOLOGÍAS &amp; HERRAMIENTAS</span>
+EN: <span class="eyebrow">TECHNOLOGIES &amp; TOOLS</span>
+
+043
+ES: Lleva la inteligencia artificial <span class="accent">a cada punto de tu operación.</span>
+EN: Bring artificial intelligence <span class="accent">to every point of your operation.</span>
+
+044
+ES: Integramos capacidades de IA para automatizar interacciones, ampliar la productividad de los equipos, ejecutar procesos y convertir datos operativos en oportunidades de mejora.
+EN: We integrate AI capabilities to automate interactions, expand team productivity, execute processes, and turn operational data into improvement opportunities.
+
+045 (igual)
+ES: Intelligent Virtual Agents
+EN: Intelligent Virtual Agents
+
+046 (igual)
+ES: AI Agent Assist
+EN: AI Agent Assist
+
+047 (igual)
+ES: Genius AI &amp; AI Agents
+EN: Genius AI &amp; AI Agents
+
+048 (igual)
+ES: AI Quality Management
+EN: AI Quality Management
+
+049 (igual)
+ES: AI Analytics
+EN: AI Analytics
+
+050 (igual)
+ES: Intelligent Document Processing
+EN: Intelligent Document Processing
+
+051 (igual)
+ES: INTELLIGENT VIRTUAL AGENTS (IVAs)
+EN: INTELLIGENT VIRTUAL AGENTS (IVAs)
+
+052
+ES: <span class="cap-kicker">INTERACTÚAN · COMPRENDEN · RESUELVEN</span>
+EN: <span class="cap-kicker">ENGAGE · UNDERSTAND · RESOLVE</span>
+
+053
+ES: Agentes virtuales que automatizan conversaciones de voz y digitales, comprenden solicitudes, consultan información y gestionan procesos de servicio y soporte de forma natural.
+EN: Virtual agents that automate voice and digital conversations, understand requests, look up information, and handle service and support processes naturally.
+
+054
+ES: <strong>Aplicaciones:</strong> Autoservicio, consultas, transacciones, solicitudes y atención automatizada.
+EN: <strong>Use cases:</strong> Self-service, inquiries, transactions, requests, and automated customer service.
+
+055 (texto alternativo de imagen)
+ES: Intelligent Virtual Agents (IVAs) para automatización conversacional
+EN: Intelligent Virtual Agents (IVAs) for conversational automation
+
+056 (igual)
+ES: FIVE9 AI AGENT ASSIST
+EN: FIVE9 AI AGENT ASSIST
+
+057
+ES: <span class="cap-kicker">ASISTE · RECOMIENDA · AGILIZA</span>
+EN: <span class="cap-kicker">ASSIST · RECOMMEND · ACCELERATE</span>
+
+058
+ES: Copilotos inteligentes que acompañan a los agentes con respuestas sugeridas, conocimiento contextual, guías de atención y resúmenes automáticos.
+EN: Intelligent copilots that support agents with suggested responses, contextual knowledge, service guidance, and automatic summaries.
+
+059
+ES: <strong>Aplicaciones:</strong> Productividad, reducción de esfuerzo, consistencia y optimización de tiempos de gestión.
+EN: <strong>Use cases:</strong> Productivity, reduced effort, consistency, and optimized handling times.
+
+060 (texto alternativo de imagen)
+ES: Five9 AI Agent Assist asistiendo a los agentes en tiempo real
+EN: Five9 AI Agent Assist supporting agents in real time
+
+061 (igual)
+ES: FIVE9 GENIUS AI &amp; AI AGENTS
+EN: FIVE9 GENIUS AI &amp; AI AGENTS
+
+062
+ES: <span class="cap-kicker">RAZONAN · SE CONECTAN · EJECUTAN</span>
+EN: <span class="cap-kicker">REASON · CONNECT · EXECUTE</span>
+
+063
+ES: Agentes inteligentes que utilizan conocimiento, herramientas e integraciones para gestionar solicitudes y ejecutar acciones dentro de procesos empresariales.
+EN: Intelligent agents that use knowledge, tools, and integrations to handle requests and take action within business processes.
+
+064
+ES: <strong>Aplicaciones:</strong> Gestiones automatizadas, procesos de múltiples pasos, ejecución en sistemas y resolución conectada.
+EN: <strong>Use cases:</strong> Automated transactions, multi-step processes, in-system execution, and connected resolution.
+
+065 (texto alternativo de imagen)
+ES: Five9 Genius AI y AI Agents ejecutando procesos conectados
+EN: Five9 Genius AI and AI Agents executing connected processes
+
+066 (igual)
+ES: FIVE9 AI QUALITY MANAGEMENT
+EN: FIVE9 AI QUALITY MANAGEMENT
+
+067
+ES: <span class="cap-kicker">EVALÚA · DETECTA · ORIENTA</span>
+EN: <span class="cap-kicker">EVALUATE · DETECT · GUIDE</span>
+
+068
+ES: Analiza interacciones a escala para identificar comportamientos, riesgos, cumplimiento, oportunidades de coaching y aspectos que afectan la experiencia.
+EN: Analyzes interactions at scale to identify behaviors, risks, compliance issues, coaching opportunities, and factors that affect the experience.
+
+069
+ES: <strong>Aplicaciones:</strong> Calidad, compliance, coaching, monitoreo y optimización del servicio.
+EN: <strong>Use cases:</strong> Quality, compliance, coaching, monitoring, and service optimization.
+
+070 (texto alternativo de imagen)
+ES: Five9 AI Quality Management evaluando interacciones a escala
+EN: Five9 AI Quality Management evaluating interactions at scale
+
+071 (igual)
+ES: FIVE9 AI ANALYTICS
+EN: FIVE9 AI ANALYTICS
+
+072
+ES: <span class="cap-kicker">ANALIZA · DESCUBRE · GENERA INSIGHTS</span>
+EN: <span class="cap-kicker">ANALYZE · DISCOVER · GENERATE INSIGHTS</span>
+
+073
+ES: Transforma interacciones y datos operativos en información para identificar tendencias, causas, necesidades y oportunidades de mejora.
+EN: Turns interactions and operational data into insights to identify trends, root causes, needs, and improvement opportunities.
+
+074
+ES: <strong>Aplicaciones:</strong> Decisiones operativas, análisis de motivos de contacto, desempeño y optimización.
+EN: <strong>Use cases:</strong> Operational decisions, contact reason analysis, performance, and optimization.
+
+075 (texto alternativo de imagen)
+ES: Five9 AI Analytics generando insights operativos
+EN: Five9 AI Analytics generating operational insights
+
+076 (igual)
+ES: INTELLIGENT DOCUMENT PROCESSING (IDP)
+EN: INTELLIGENT DOCUMENT PROCESSING (IDP)
+
+077
+ES: <span class="cap-kicker">LEE · EXTRAE · CLASIFICA</span>
+EN: <span class="cap-kicker">READ · EXTRACT · CLASSIFY</span>
+
+078
+ES: Utiliza inteligencia artificial para interpretar documentos, extraer información, validar datos y agilizar procesos que dependen de la gestión documental.
+EN: Uses artificial intelligence to interpret documents, extract information, validate data, and speed up document-driven processes.
+
+079
+ES: <strong>Aplicaciones:</strong> Formularios, solicitudes, validaciones, Back Office y procesos administrativos.
+EN: <strong>Use cases:</strong> Forms, requests, validations, back office, and administrative processes.
+
+080 (texto alternativo de imagen)
+ES: Intelligent Document Processing (IDP) para gestión documental
+EN: Intelligent Document Processing (IDP) for document management
+
+081 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+082 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+083
+ES: Descubre cómo aplicar estas capacidades en tu operación  →
+EN: Discover how to apply these capabilities to your operation →
+
+084
+ES: <span class="eyebrow">INTEGRACIÓN &amp; ORQUESTACIÓN</span>
+EN: <span class="eyebrow">INTEGRATION &amp; ORCHESTRATION</span>
+
+085
+ES: Conecta la IA con tus sistemas y lleva la automatización <span class="accent">más allá de las tareas aisladas.</span>
+EN: Connect AI to your systems and take automation <span class="accent">beyond isolated tasks.</span>
+
+086
+ES: La IA genera mayor valor cuando puede operar con <strong style="color:#0f172a;font-weight:700">la información y las aplicaciones del negocio</strong>. Conectamos <strong style="color:#0f172a;font-weight:700">agentes, workflows, datos y sistemas</strong> para agilizar actividades y llevar procesos desde la solicitud hasta su ejecución.
+EN: AI creates more value when it can work with your <strong style="color:#0f172a;font-weight:700">business information and applications</strong>. We connect <strong style="color:#0f172a;font-weight:700">agents, workflows, data, and systems</strong> to speed up work and take processes from request to execution.
+
+087
+ES: De la solicitud a la ejecución
+EN: From request to execution
+
+088 (igual)
+ES: <span class="flow-num">01</span>
+EN: <span class="flow-num">01</span>
+
+089
+ES: Solicitud
+EN: Request
+
+090
+ES: Cliente, usuario o proceso
+EN: Customer, user, or process
+
+091 (igual)
+ES: <span class="flow-num">02</span>
+EN: <span class="flow-num">02</span>
+
+092
+ES: Inteligencia
+EN: Intelligence
+
+093
+ES: Comprende, analiza y decide
+EN: Understands, analyzes, and decides
+
+094 (igual)
+ES: <span class="flow-num">03</span>
+EN: <span class="flow-num">03</span>
+
+095
+ES: Orquestación
+EN: Orchestration
+
+096
+ES: Reglas, herramientas y workflows
+EN: Rules, tools, and workflows
+
+097 (igual)
+ES: <span class="flow-num">04</span>
+EN: <span class="flow-num">04</span>
+
+098
+ES: Sistemas
+EN: Systems
+
+099
+ES: CRM, ERP, APIs y aplicaciones
+EN: CRM, ERP, APIs, and applications
+
+100 (igual)
+ES: <span class="flow-num">05</span>
+EN: <span class="flow-num">05</span>
+
+101
+ES: Acción &amp; resultado
+EN: Action &amp; outcome
+
+102
+ES: Gestiones hechas y datos al día
+EN: Tasks completed and data up to date
+
+103
+ES: Conectamos las capacidades necesarias para ejecutar procesos reales
+EN: We connect the capabilities needed to run real processes
+
+104
+ES: Integración empresarial
+EN: Enterprise integration
+
+105
+ES: CRM, ERP, bases de conocimiento, APIs y aplicaciones corporativas.
+EN: CRM, ERP, knowledge bases, APIs, and corporate applications.
+
+106
+ES: Workflows &amp; automatización
+EN: Workflows &amp; automation
+
+107
+ES: Reglas, validaciones, tareas y acciones conectadas.
+EN: Connected rules, validations, tasks, and actions.
+
+108
+ES: Orquestación de agentes
+EN: Agent orchestration
+
+109
+ES: Coordinación entre agentes inteligentes, herramientas, sistemas y etapas del proceso.
+EN: Coordination across intelligent agents, tools, systems, and process stages.
+
+110
+ES: Ejecución end-to-end
+EN: End-to-end execution
+
+111
+ES: Procesos de múltiples pasos con menor intervención manual.
+EN: Multi-step processes with less manual intervention.
+
+112
+ES: De una IA que entrega respuestas a una operación que puede completar gestiones, actualizar información y avanzar procesos de negocio.
+EN: From AI that gives answers to an operation that can complete tasks, update information, and move business processes forward.
+
+113
+ES: Haz que la IA trabaje con tus sistemas →
+EN: Put AI to work with your systems →
+
+114
+ES: <span class="eyebrow">GOBERNANZA, SEGURIDAD &amp; CONTROL</span>
+EN: <span class="eyebrow">GOVERNANCE, SECURITY &amp; CONTROL</span>
+
+115
+ES: Escala la inteligencia artificial <span class="accent">sin perder el control de tu operación.</span>
+EN: Scale artificial intelligence <span class="accent">without losing control of your operation.</span>
+
+116
+ES: La autonomía de la IA debe estar acompañada de <strong style="color:#0f172a;font-weight:700">políticas, permisos y mecanismos de supervisión</strong> que protejan la información y aseguren que cada acción responda a <strong style="color:#0f172a;font-weight:700">las reglas del negocio</strong>.
+EN: AI autonomy must come with <strong style="color:#0f172a;font-weight:700">policies, permissions, and oversight mechanisms</strong> that protect information and ensure every action follows <strong style="color:#0f172a;font-weight:700">your business rules</strong>.
+
+117
+ES: SEGURIDAD &amp; PRIVACIDAD
+EN: SECURITY &amp; PRIVACY
+
+118
+ES: Protección de datos, accesos y uso de información según políticas y requisitos definidos.
+EN: Protection of data, access, and information use according to defined policies and requirements.
+
+119
+ES: GOBERNANZA &amp; PERMISOS
+EN: GOVERNANCE &amp; PERMISSIONS
+
+120
+ES: Alcance de actuación, herramientas autorizadas, restricciones y reglas de negocio.
+EN: Scope of action, authorized tools, restrictions, and business rules.
+
+121
+ES: SUPERVISIÓN &amp; ESCALAMIENTO
+EN: OVERSIGHT &amp; ESCALATION
+
+122
+ES: Validación humana, intervención y transferencia cuando la situación lo requiere.
+EN: Human validation, intervention, and handoff when the situation calls for it.
+
+123
+ES: MONITOREO &amp; TRAZABILIDAD
+EN: MONITORING &amp; TRACEABILITY
+
+124
+ES: Seguimiento de acciones, resultados, errores y comportamiento de las capacidades de IA.
+EN: Tracking of AI actions, outcomes, errors, and behavior.
+
+125
+ES: En ICQ24, la IA debe funcionar en condiciones reales de operación: con contexto, alcance definido, monitoreo y criterios de evaluación. <strong>No basta con que funcione en una demostración.</strong>
+EN: At ICQ24, AI has to work in real operating conditions: with context, a defined scope, monitoring, and evaluation criteria. <strong>Working in a demo isn't enough.</strong>
+
+126
+ES: <span class="eyebrow">IA A LO LARGO DE LA OPERACIÓN</span>
+EN: <span class="eyebrow">AI ACROSS THE OPERATION</span>
+
+127
+ES: La inteligencia artificial está transformando <span class="accent">cada nivel de la operación.</span>
+EN: Artificial intelligence is transforming <span class="accent">every level of the operation.</span>
+
+128
+ES: Desde la experiencia del cliente y la productividad de los equipos hasta la automatización de procesos y la toma de decisiones, la IA abre nuevas formas de trabajar, resolver y escalar.
+EN: From customer experience and team productivity to process automation and decision-making, AI opens up new ways to work, resolve, and scale.
+
+129a (tarjeta del video, abajo)
+ES: La IA en cada nivel de la operación.
+EN: AI at every level of the operation.
+
+129b (botón del video, lectores de pantalla)
+ES: Reproducir video: la IA en cada nivel de la operación
+EN: Play video: AI at every level of the operation
+
+129 (título al pasar el mouse)
+ES: Una visión de cómo la IA puede transformar la forma en que las personas, los procesos y la tecnología trabajan conectados
+EN: A look at how AI can transform the way people, processes, and technology work together
+
+130
+ES: Una visión de cómo la IA puede transformar la forma en que las personas, los procesos y la tecnología trabajan conectados.
+EN: A look at how AI can transform the way people, processes, and technology work together
+
+131
+ES: <span class="eyebrow">APLICACIONES REALES DE IA</span>
+EN: <span class="eyebrow">REAL-WORLD AI APPLICATIONS</span>
+
+132
+ES: Lleva la inteligencia artificial <span class="accent">a los procesos que más impactan tu negocio.</span>
+EN: Bring artificial intelligence <span class="accent">to the processes that matter most to your business.</span>
+
+133
+ES: La IA puede transformar distintas áreas de la operación, desde la atención y gestión comercial hasta los procesos internos, la calidad y el soporte.
+EN: AI can transform different areas of the operation, from customer service and sales to internal processes, quality, and support.
+
+134
+ES: SERVICIO AL CLIENTE &amp; CX
+EN: CUSTOMER SERVICE &amp; CX
+
+135
+ES: Automatiza consultas, solicitudes y transacciones para mejorar resolución, disponibilidad y experiencia.
+EN: Automate inquiries, requests, and transactions to improve resolution, availability, and experience.
+
+136
+ES: VENTAS &amp; GESTIÓN COMERCIAL
+EN: SALES &amp; COMMERCIAL MANAGEMENT
+
+137
+ES: Califica oportunidades, agiliza seguimientos y optimiza actividades que impulsan la conversión.
+EN: Qualify opportunities, speed up follow-ups, and optimize the activities that drive conversion.
+
+138
+ES: COBRANZA &amp; RECUPERACIÓN
+EN: COLLECTIONS &amp; RECOVERY
+
+139
+ES: Automatiza gestiones y recordatorios, optimiza contactabilidad y apoya estrategias de recuperación.
+EN: Automate outreach and reminders, improve contact rates, and support recovery strategies.
+
+140
+ES: BACK OFFICE &amp; OPERACIONES
+EN: BACK OFFICE &amp; OPERATIONS
+
+141
+ES: Procesa documentos, valida información y automatiza tareas administrativas que consumen capacidad.
+EN: Process documents, validate information, and automate administrative tasks that drain capacity.
+
+142
+ES: CALIDAD &amp; COMPLIANCE
+EN: QUALITY &amp; COMPLIANCE
+
+143
+ES: Analiza interacciones, identifica riesgos, detecta desviaciones y facilita coaching basado en datos.
+EN: Analyze interactions, identify risks, detect deviations, and enable data-driven coaching.
+
+144 (igual)
+ES: IT &amp; SERVICE MANAGEMENT
+EN: IT &amp; SERVICE MANAGEMENT
+
+145
+ES: Clasifica solicitudes, recupera conocimiento y automatiza actividades de soporte y gestión de servicios.
+EN: Classify requests, retrieve knowledge, and automate support and service management tasks.
+
+146
+ES: <span class="eyebrow">IA · ESCALABILIDAD · TRANSFORMACIÓN OPERATIVA</span>
+EN: <span class="eyebrow">AI · SCALABILITY · OPERATIONAL TRANSFORMATION</span>
+
+147
+ES: ¿Está tu operación preparada <span class="accent">para escalar con IA?</span>
+EN: Is your operation ready <span class="accent">to scale with AI?</span>
+
+148
+ES: <strong style="color:#ffffff;font-weight:700">La adopción de IA</strong> exige más que incorporar herramientas. Conoce qué debe preparar y conectar tu organización para llevar la inteligencia artificial a <strong style="color:#ffffff;font-weight:700">procesos reales</strong> y <strong style="color:#ffffff;font-weight:700">escalar su impacto</strong>.
+EN: <strong style="color:#ffffff;font-weight:700">Adopting AI</strong> takes more than adding tools. Learn what your organization needs to prepare and connect to bring artificial intelligence into <strong style="color:#ffffff;font-weight:700">real processes</strong> and <strong style="color:#ffffff;font-weight:700">scale its impact</strong>.
+
+149
+ES: Explora este caso de uso <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/>
+EN: Explore this use case <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/>
+
+150 (texto alternativo de imagen)
+ES: Caso de uso: preparar la operación para escalar con inteligencia artificial
+EN: Use case: preparing your operation to scale with artificial intelligence
+
+151
+ES: <span class="eyebrow">RESULTADOS &amp; VALOR DE NEGOCIO</span>
+EN: <span class="eyebrow">RESULTS &amp; BUSINESS VALUE</span>
+
+152
+ES: Más eficiencia en los procesos. <span class="accent">Más capacidad para el negocio.</span>
+EN: More efficient processes. <span class="accent">More capacity for the business.</span>
+
+153
+ES: La aplicación de inteligencia artificial puede contribuir a mejorar indicadores operativos, aprovechar mejor los recursos y crear experiencias más consistentes.
+EN: Applying artificial intelligence can help improve operational metrics, make better use of resources, and create more consistent experiences.
+
+154
+ES: <span class="result-kicker">COSTOS &amp; EFICIENCIA</span>
+EN: <span class="result-kicker">COSTS &amp; EFFICIENCY</span>
+
+155
+ES: Reduce el esfuerzo operativo
+EN: Reduce operational effort
+
+156
+ES: Menos tareas manuales y mejor aprovechamiento de recursos.
+EN: Fewer manual tasks and better use of resources.
+
+157
+ES: <span class="result-kicker">PRODUCTIVIDAD</span>
+EN: <span class="result-kicker">PRODUCTIVITY</span>
+
+158
+ES: Amplía la capacidad de tus equipos
+EN: Expand your teams' capacity
+
+159
+ES: Más foco en actividades de valor, menos gestión repetitiva.
+EN: More focus on high-value work, less repetitive handling.
+
+160
+ES: <span class="result-kicker">ESCALABILIDAD</span>
+EN: <span class="result-kicker">SCALABILITY</span>
+
+161
+ES: Absorbe mayor demanda
+EN: Absorb higher demand
+
+162
+ES: Más capacidad sin depender proporcionalmente de más recursos.
+EN: More capacity without a proportional increase in resources.
+
+163
+ES: <span class="result-kicker">EXPERIENCIA &amp; RESOLUCIÓN</span>
+EN: <span class="result-kicker">EXPERIENCE &amp; RESOLUTION</span>
+
+164
+ES: Mejora la resolución
+EN: Improve resolution
+
+165
+ES: Menos fricción y respuestas más consistentes.
+EN: Less friction and more consistent responses.
+
+166
+ES: <span class="result-kicker">CALIDAD &amp; CONTROL</span>
+EN: <span class="result-kicker">QUALITY &amp; CONTROL</span>
+
+167
+ES: Obtén mayor visibilidad
+EN: Gain greater visibility
+
+168
+ES: Monitoreo, cumplimiento y detección de desviaciones.
+EN: Monitoring, compliance, and deviation detection.
+
+169
+ES: <span class="result-kicker">ANALÍTICA &amp; DECISIONES</span>
+EN: <span class="result-kicker">ANALYTICS &amp; DECISIONS</span>
+
+170
+ES: Decide con mejor contexto
+EN: Decide with better context
+
+171
+ES: Tendencias, causas y oportunidades para optimizar la operación.
+EN: Trends, root causes, and opportunities to optimize the operation.
+
+172
+ES: La IA tiene valor cuando su impacto se refleja en indicadores que el negocio puede observar, medir y mejorar.
+EN: AI delivers value when its impact shows up in metrics the business can see, measure, and improve.
+
+173
+ES: <span class="eyebrow">AUTOMATIZACIÓN · IA · EFICIENCIA OPERATIVA</span>
+EN: <span class="eyebrow">AUTOMATION · AI · OPERATIONAL EFFICIENCY</span>
+
+174
+ES: Preguntas frecuentes sobre <span class="accent">Automatización e Inteligencia Artificial</span>
+EN: Frequently asked questions about <span class="accent">Automation and Artificial Intelligence</span>
+
+175
+ES: <span class="faq-q-text">¿Qué es la inteligencia artificial empresarial?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is enterprise artificial intelligence?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+176
+ES: La inteligencia artificial empresarial es el uso de tecnologías de IA para automatizar procesos, asistir a equipos, analizar información y mejorar la toma de decisiones dentro de una organización. Su aplicación permite optimizar actividades, ampliar capacidades operativas y mejorar resultados de negocio.
+EN: Enterprise artificial intelligence is the use of AI technologies to automate processes, assist teams, analyze information, and improve decision-making within an organization. It helps optimize activities, expand operational capabilities, and improve business results.
+
+177
+ES: <span class="faq-q-text">¿Cómo puede la inteligencia artificial mejorar la eficiencia operativa?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can artificial intelligence improve operational efficiency?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+178
+ES: La IA puede reducir tareas manuales y repetitivas, automatizar solicitudes, facilitar el acceso al conocimiento, agilizar la gestión de información y mejorar la capacidad de respuesta. Su impacto depende de los procesos donde se implemente, su integración con los sistemas y la forma en que se mide su desempeño.
+EN: AI can reduce manual and repetitive tasks, automate requests, make knowledge easier to access, streamline information management, and improve responsiveness. Its impact depends on the processes where it's implemented, how it integrates with your systems, and how its performance is measured.
+
+179
+ES: <span class="faq-q-text">¿Qué procesos empresariales se pueden automatizar con inteligencia artificial?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Which business processes can be automated with artificial intelligence?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+180
+ES: La inteligencia artificial puede aplicarse a atención al cliente, ventas, cobranza, procesamiento documental, Back Office, gestión de calidad, soporte IT y otros procesos que involucren información, tareas repetitivas, interacciones o flujos de trabajo.
+EN: Artificial intelligence can be applied to customer service, sales, collections, document processing, back office, quality management, IT support, and other processes that involve information, repetitive tasks, interactions, or workflows.
+
+181
+ES: <span class="faq-q-text">¿Qué diferencia existe entre un agente virtual y un agente de IA?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What's the difference between a virtual agent and an AI agent?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+182
+ES: Un agente virtual tradicional suele estar orientado a gestionar interacciones mediante diálogos, intenciones y flujos predefinidos. Un agente de IA puede utilizar modelos, contexto, herramientas e integraciones para abordar tareas y avanzar procesos con mayor flexibilidad, dentro de los límites y permisos establecidos.
+EN: A traditional virtual agent is typically designed to handle interactions through predefined dialogs, intents, and flows. An AI agent can use models, context, tools, and integrations to tackle tasks and move processes forward with greater flexibility, within established limits and permissions.
+
+183
+ES: <span class="faq-q-text">¿Qué es la IA agéntica o Agentic AI?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is agentic AI?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+184
+ES: La IA agéntica utiliza agentes capaces de interpretar objetivos, planificar acciones, utilizar herramientas y avanzar tareas o procesos con distintos niveles de autonomía. Su aplicación empresarial requiere definir objetivos, permisos, mecanismos de supervisión y límites de ejecución.
+EN: Agentic AI uses agents that can interpret goals, plan actions, use tools, and move tasks or processes forward with varying levels of autonomy. Applying it in a business requires defining goals, permissions, oversight mechanisms, and execution limits.
+
+185
+ES: <span class="faq-q-text">¿Cómo se integra la inteligencia artificial con los sistemas de una empresa?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How does artificial intelligence integrate with a company's systems?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+186
+ES: La IA puede conectarse con CRM, ERP, bases de conocimiento, APIs, workflows y otras aplicaciones empresariales para consultar información, actualizar registros, ejecutar acciones y automatizar procesos que involucran múltiples sistemas.
+EN: AI can connect to CRMs, ERPs, knowledge bases, APIs, workflows, and other business applications to look up information, update records, take action, and automate processes that span multiple systems.
+
+187
+ES: <span class="faq-q-text">¿Se puede implementar inteligencia artificial de forma segura en una operación?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Can artificial intelligence be implemented securely in an operation?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+188
+ES: Sí. La implementación empresarial de IA debe considerar privacidad, protección de datos, permisos de acceso, reglas de negocio, supervisión, trazabilidad y mecanismos de escalamiento humano. Estos controles ayudan a mantener la IA dentro del alcance autorizado de la operación.
+EN: Yes. Enterprise AI implementation must account for privacy, data protection, access permissions, business rules, oversight, traceability, and human escalation mechanisms. These controls help keep AI within the operation's authorized scope.
+
+189
+ES: <span class="faq-q-text">¿Qué soluciones de inteligencia artificial ofrece Five9?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What artificial intelligence solutions does Five9 offer?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+190
+ES: Five9 incorpora capacidades de IA para automatizar interacciones, asistir a agentes, analizar conversaciones, mejorar la calidad del servicio y habilitar experiencias de atención inteligente. Las capacidades disponibles dependen de los productos, licenciamiento y configuración de la plataforma.
+EN: Five9 includes AI capabilities to automate interactions, assist agents, analyze conversations, improve service quality, and enable intelligent customer experiences. Available capabilities depend on the products, licensing, and platform configuration.
+
+191
+ES: <span class="faq-q-text">¿Cómo ayuda ICQ24 a implementar inteligencia artificial?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How does ICQ24 help implement artificial intelligence?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+192
+ES: ICQ24 conecta capacidades de inteligencia artificial, tecnología, integración y contexto operativo para identificar oportunidades de automatización, incorporar IA a procesos empresariales y convertir las capacidades tecnológicas en mejoras de operación y negocio.
+EN: ICQ24 brings together AI capabilities, technology, integration, and operational context to identify automation opportunities, embed AI into business processes, and turn technology capabilities into operational and business improvements.
+
+193 (texto alternativo de imagen)
+ES: Automatización e inteligencia artificial con ICQ24
+EN: Automation and artificial intelligence with ICQ24
+
+194
+ES: <span class="eyebrow">ICQ24 · AUTOMATIZACIÓN &amp; IA</span>
+EN: <span class="eyebrow">ICQ24 · AUTOMATION &amp; AI</span>
+
+195
+ES: Lleva la IA a los resultados <span class="accent">que tu operación necesita.</span>
+EN: Turn AI into the results <span class="accent">your operation needs.</span>
+
+196
+ES: Automatizar, mejorar la productividad y escalar no empieza con <strong style="color:#ffffff;font-weight:700">elegir una herramienta</strong>. Empieza por identificar dónde la inteligencia artificial puede resolver <strong style="color:#ffffff;font-weight:700">un problema real</strong> y generar impacto.
+EN: Automating, improving productivity, and scaling doesn't start with <strong style="color:#ffffff;font-weight:700">choosing a tool</strong>. It starts with identifying where artificial intelligence can solve <strong style="color:#ffffff;font-weight:700">a real problem</strong> and make an impact.
+
+197
+ES: En ICQ24 conectamos capacidades de IA, tecnología y procesos para que las oportunidades de automatización se conviertan en <strong style="color:#ffffff;font-weight:700">mejoras concretas de tu operación</strong>.
+EN: At ICQ24, we connect AI capabilities, technology, and processes so automation opportunities become <strong style="color:#ffffff;font-weight:700">concrete improvements in your operation</strong>.
+
+198
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Hablemos de tu operación
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Let's talk about your operation
+
+199
+ES: Explora nuestros casos de uso de IA  →
+EN: Explore our AI use cases →

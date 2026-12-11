@@ -1,0 +1,661 @@
+TEXTOS EN INGLÉS (EE. UU.) — OmniVision
+Formato de la ventana de traducción de Odoo · vista: OmniVision-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: OmniVision es una plataforma de inteligencia conversacional desarrollada para transformar las conversaciones de los Contact Centers en información estratégica mediante inteligencia artificial. Analiza llamadas, chats, SMS y correos electrónicos para identificar tendencias, oportunidades de mejora, riesgos operativos y comportamientos de los clientes. La plataforma permite optimizar procesos de Quality Assurance, coaching de agentes, análisis conversacional, customer insights, speech analytics y experiencia del cliente mediante dashboards interactivos e inteligencia artificial. OmniVision ayuda a organizaciones que utilizan Five9, Contact Centers omnicanal, plataformas de Customer Experience y soluciones empresariales a comprender mejor cada interacción y tomar decisiones basadas en datos.
+EN: OmniVision is a conversational intelligence platform built to turn contact center conversations into strategic insight using artificial intelligence. It analyzes calls, chats, SMS, and emails to identify trends, improvement opportunities, operational risks, and customer behaviors. The platform helps optimize quality assurance, agent coaching, conversation analytics, customer insights, speech analytics, and customer experience through interactive dashboards and artificial intelligence. OmniVision helps organizations using Five9, omnichannel contact centers, customer experience platforms, and enterprise solutions better understand every interaction and make data-driven decisions.
+
+002
+ES: Inteligencia de resultados conversacionales para Five9
+EN: Conversational outcome intelligence for Five9
+
+003
+ES: <span class="text-icqBlue">OmniVision:</span> Convierte cada conversación de Five9 en inteligencia accionable.
+EN: <span class="text-icqBlue">OmniVision:</span> Turn every Five9 conversation into actionable intelligence.
+
+004
+ES: <strong style="color:#0f172a;font-weight:700">Omnivision</strong> analiza <strong style="color:#0263e2;font-weight:700">el 100 % de las interacciones</strong> de voz, chat y correo electrónico con IA para descubrir insights que optimizan la calidad, mejoran la experiencia del cliente y fortalecen <strong style="color:#0f172a;font-weight:700">el desempeño de tu Contact Center</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">OmniVision</strong> uses AI to analyze <strong style="color:#0263e2;font-weight:700">100% of voice, chat, and email interactions</strong>, uncovering insights that optimize quality, improve the customer experience, and strengthen your <strong style="color:#0f172a;font-weight:700">contact center's performance</strong>.
+
+005
+ES: Analizar mis conversaciones <i class="fa-solid fa-arrow-up-right-from-square"/>
+EN: Analyze my conversations <i class="fa-solid fa-arrow-up-right-from-square"/>
+
+006
+ES: Ver cómo funciona <i class="fa-solid fa-arrow-right"/>
+EN: See how it works <i class="fa-solid fa-arrow-right"/>
+
+007 (texto alternativo de imagen)
+ES: Soporte ICQ24
+EN: ICQ24 Support
+
+008
+ES: <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Creado para operaciones Five9</span>
+EN: <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Built for Five9 operations</span>
+
+009
+ES: <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> 100% de interacciones</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Humanos + agentes IA</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Español + inglés</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Power BI</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Tus llaves de IA</span>
+EN: <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> 100% of interactions</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Humans + AI agents</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Spanish + English</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Power BI</span> <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"/> Your own AI keys</span>
+
+010
+ES: <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider text-center">Creado para operaciones Five9</span>
+EN: <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider text-center">Built for Five9 operations</span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>100% de interacciones</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>100% of interactions</span> </span>
+
+012
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Humanos + agentes IA</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Humans + AI agents</span> </span>
+
+013
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Español + inglés</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Spanish + English</span> </span>
+
+014 (igual)
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Power BI</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Power BI</span> </span>
+
+015
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Tus llaves de IA</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Your own AI keys</span> </span>
+
+016
+ES: Del dato a la causa
+EN: From data to root cause
+
+017
+ES: Five9 muestra la operación.<br/> <span class="text-icqBlue">OmniVision explica qué está moviendo el resultado.</span>
+EN: Five9 shows you the operation.<br/> <span class="text-icqBlue">OmniVision explains what's driving the results.</span>
+
+018
+ES: Conecta el contenido de cada conversación con disposiciones, métricas, comportamiento del cliente y resultados de negocio. Ve <strong>qué ocurrió, por qué ocurrió y cuál es la próxima intervención de mayor impacto.</strong>
+EN: Connect the content of every conversation with dispositions, metrics, customer behavior, and business outcomes. See <strong>what happened, why it happened, and what the highest-impact next intervention is.</strong>
+
+019
+ES: Valida la integración Five9 <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"/>
+EN: Validate the Five9 integration <i class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"/>
+
+020
+ES: Aplicaciones de resultados
+EN: Outcome applications
+
+021
+ES: Empieza por la <span class="text-icqBlue">decisión que más importa.</span>
+EN: Start with the <span class="text-icqBlue">decision that matters most.</span>
+
+022
+ES: <strong>OmniVision</strong> no obliga a comprar una promesa genérica de IA. Cada aplicación responde una pregunta de negocio concreta sobre tus conversaciones <strong>Five9.</strong>
+EN: <strong>OmniVision</strong> doesn't ask you to buy into a generic AI promise. Each application answers a specific business question about your <strong>Five9 conversations.</strong>
+
+023
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">QA · Cumplimiento · Coaching</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">QA · Compliance · Coaching</small>
+
+024 (igual)
+ES: Quality Intelligence
+EN: Quality Intelligence
+
+025
+ES: Convierte cada interacción en evidencia de calidad, cumplimiento y oportunidades de coaching.
+EN: Turn every interaction into evidence of quality, compliance, and coaching opportunities.
+
+026
+ES: Ver con mis datos <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+EN: See it with my data <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+
+027
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Conversión · Objeciones · Ingresos</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Conversion · Objections · Revenue</small>
+
+028 (igual)
+ES: Sales Intelligence
+EN: Sales Intelligence
+
+029
+ES: Descubre objeciones, comportamientos ganadores y señales que explican la conversión.
+EN: Uncover objections, winning behaviors, and the signals that explain conversion.
+
+030
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Riesgo · Fidelización · Churn</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Risk · Loyalty · Churn</small>
+
+031 (igual)
+ES: Retention Intelligence
+EN: Retention Intelligence
+
+032
+ES: Identifica intención de cancelación, fricción y patrones que anticipan la pérdida del cliente.
+EN: Identify cancellation intent, friction, and patterns that predict customer churn.
+
+033
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">04</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Promesas · Cumplimiento · Recuperación</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">04</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Promises · Compliance · Recovery</small>
+
+034 (igual)
+ES: Collections Intelligence
+EN: Collections Intelligence
+
+035
+ES: Conecta cumplimiento, promesas de pago y estrategias de cobranza con tus resultados.
+EN: Connect compliance, promises to pay, and collection strategies to your results.
+
+036
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">05</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">FCR · Repetición · Intención</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">05</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">FCR · Repeat contacts · Intent</small>
+
+037 (igual)
+ES: Customer Intelligence
+EN: Customer Intelligence
+
+038
+ES: Ve FCR, contactos repetidos, intención y sentimiento en una historia de 90 días por cliente.
+EN: See FCR, repeat contacts, intent, and sentiment in a 90-day history for each customer.
+
+039
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">06</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Bots · Prompt · Conocimiento</small>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">06</span> <small class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Bots · Prompts · Knowledge</small>
+
+040 (igual)
+ES: Voice Agent Intelligence
+EN: Voice Agent Intelligence
+
+041
+ES: Evalúa contención, transferencias, adherencia al prompt y brechas de conocimiento con independencia.
+EN: Independently evaluate containment, transfers, prompt adherence, and knowledge gaps.
+
+042
+ES: Explorar aplicación <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+EN: Explore application <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+
+043
+ES: Convierta cada interacción en evidencia de calidad, cumplimiento y oportunidades de coaching.
+EN: Turn every interaction into evidence of quality, compliance, and coaching opportunities.
+
+044
+ES: Descubra objeciones, comportamientos ganadores y señales que explican la conversión.
+EN: Uncover objections, winning behaviors, and the signals that explain conversion.
+
+045
+ES: Identifique intención de cancelación, fricción y patrones que anticipan la pérdida del cliente.
+EN: Identify cancellation intent, friction, and patterns that predict customer churn.
+
+046
+ES: Conecte cumplimiento, promesas de pago y estrategias de cobranza con sus resultados.
+EN: Connect compliance, promises to pay, and collection strategies to your results.
+
+047
+ES: Vea FCR, contactos repetidos, intención y sentimiento en una historia de 90 días por cliente.
+EN: See FCR, repeat contacts, intent, and sentiment in a 90-day history for each customer.
+
+048
+ES: Evalúe contención, transferencias, adherencia al prompt y brechas de conocimiento con independencia.
+EN: Independently evaluate containment, transfers, prompt adherence, and knowledge gaps.
+
+049
+ES: Un ciclo de decisión
+EN: A decision cycle
+
+050
+ES: Escucha todo. Entiende por qué. <span class="text-icqBlue">Actúa mejor.</span>
+EN: Hear everything. Understand why. <span class="text-icqBlue">Act smarter.</span>
+
+051
+ES: <strong>OmniVision</strong> convierte el contenido conversacional en una cadena de evidencia que tu operación puede seguir y medir.
+EN: <strong>OmniVision</strong> turns conversation content into a chain of evidence your operation can follow and measure.
+
+052 (igual)
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span>
+
+053
+ES: Ve
+EN: See
+
+054
+ES: Analiza voz, chat y correo de Five9 junto con las conversaciones de tus agentes de voz IA.
+EN: Analyze Five9 voice, chat, and email alongside your AI voice agents' conversations.
+
+055
+ES: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Conversación + métricas Five9</span>
+EN: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Conversation + Five9 metrics</span>
+
+056 (igual)
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span>
+
+057
+ES: Explica
+EN: Explain
+
+058
+ES: Relaciona criterios, intención, sentimiento y comportamiento con calidad, resolución e ingresos.
+EN: Connect criteria, intent, sentiment, and behavior to quality, resolution, and revenue.
+
+059
+ES: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Causa raíz + correlaciones</span>
+EN: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Root cause + correlations</span>
+
+060 (igual)
+ES: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span>
+EN: <span class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span>
+
+061
+ES: Actúa
+EN: Act
+
+062
+ES: Lleva los hallazgos a scorecards, coaching, Power BI y contenido para Five9 Agent Assist.
+EN: Bring findings into scorecards, coaching, Power BI, and content for Five9 Agent Assist.
+
+063
+ES: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Decisiones + activación</span>
+EN: <span class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Decisions + activation</span>
+
+064 (etiqueta para lectores de pantalla (no se ve))
+ES: Paso anterior
+EN: Previous step
+
+065 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al paso 1
+EN: Go to step 1
+
+066 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al paso 2
+EN: Go to step 2
+
+067 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al paso 3
+EN: Go to step 3
+
+068 (etiqueta para lectores de pantalla (no se ve))
+ES: Paso siguiente
+EN: Next step
+
+069
+ES: De la llamada al negocio
+EN: From the call to the business
+
+070
+ES: Una vista común para operaciones, <span class="text-icqBlue">calidad y liderazgo.</span>
+EN: A shared view for operations, <span class="text-icqBlue">quality, and leadership.</span>
+
+071
+ES: Desde el indicador ejecutivo hasta la evidencia de una conversación individual, OmniVision conserva el vínculo entre resultado, causa y acción.
+EN: From the executive KPI down to the evidence in a single conversation, OmniVision keeps the link between outcome, cause, and action.
+
+072
+ES: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Scorecards configurables con evidencia
+EN: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Configurable scorecards with evidence
+
+073
+ES: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Inteligencia de clientes y contactos repetidos
+EN: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Customer and repeat-contact intelligence
+
+074
+ES: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-sm"> <i class="fa-solid fa-check"/> </span> Resultados hacia Power BI
+EN: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-sm"> <i class="fa-solid fa-check"/> </span> Results delivered to Power BI
+
+075
+ES: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Datos de demostración claramente identificados
+EN: <span class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs"> <i class="fa-solid fa-check"/> </span> Clearly labeled demo data
+
+076
+ES: Ver integración y arquitectura <i class="fa-solid fa-arrow-right"/>
+EN: See integration and architecture <i class="fa-solid fa-arrow-right"/>
+
+077
+ES: Humanos y agentes de voz IA
+EN: Humans and AI voice agents
+
+078
+ES: Un solo programa de calidad. <span class="text-icqBlue">Una evaluación independiente.</span>
+EN: One quality program. <span class="text-icqBlue">One independent evaluation.</span>
+
+079
+ES: Compara resolución, satisfacción y cumplimiento entre <strong style="color:#0f172a;font-weight:700">humanos y agentes de voz</strong>. Detecta <strong style="color:#0f172a;font-weight:700">contención real, transferencias evitables, fallas de prompt y brechas de conocimiento</strong> sin depender únicamente de la calificación de la plataforma del bot.
+EN: Compare resolution, satisfaction, and compliance between <strong style="color:#0f172a;font-weight:700">humans and voice agents</strong>. Detect <strong style="color:#0f172a;font-weight:700">real containment, avoidable transfers, prompt failures, and knowledge gaps</strong> without relying solely on the bot platform's own scoring.
+
+080
+ES: Explorar Voice Agent Intelligence <i class="fa-solid fa-arrow-right"/>
+EN: Explore Voice Agent Intelligence <i class="fa-solid fa-arrow-right"/>
+
+081 (igual)
+ES: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">01</span>
+EN: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">01</span>
+
+082
+ES: Contención
+EN: Containment
+
+083
+ES: ¿Resolvió o simplemente terminó? Evaluamos el verdadero resultado.
+EN: Did it resolve the issue or just end the call? We evaluate the real outcome.
+
+084 (igual)
+ES: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">02</span>
+EN: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">02</span>
+
+085
+ES: Transferencias
+EN: Transfers
+
+086
+ES: ¿Fueron necesarias o evitables? Analizamos el flujo del bot.
+EN: Were they necessary or avoidable? We analyze the bot's flow.
+
+087 (igual)
+ES: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">03</span>
+EN: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">03</span>
+
+088
+ES: Conocimiento
+EN: Knowledge
+
+089
+ES: ¿Qué preguntas no pudo responder el bot con precisión?
+EN: Which questions couldn't the bot answer accurately?
+
+090 (igual)
+ES: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">04</span>
+EN: <span class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">04</span>
+
+091
+ES: Prompt y ASR
+EN: Prompts &amp; ASR
+
+092
+ES: ¿Dónde se originó la falla? ¿Reconocimiento de voz o lógica?
+EN: Where did the failure start? Speech recognition or logic?
+
+093 (etiqueta para lectores de pantalla (no se ve))
+ES: Indicador anterior
+EN: Previous metric
+
+094 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al indicador 1
+EN: Go to metric 1
+
+095 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al indicador 2
+EN: Go to metric 2
+
+096 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al indicador 3
+EN: Go to metric 3
+
+097 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al indicador 4
+EN: Go to metric 4
+
+098 (etiqueta para lectores de pantalla (no se ve))
+ES: Indicador siguiente
+EN: Next metric
+
+099
+ES: Activo dentro de tu ecosistema
+EN: Active within your ecosystem
+
+100
+ES: El hallazgo no termina <span class="text-icqBlue">en otro dashboard.</span>
+EN: Insights don't end up <span class="text-icqBlue">in yet another dashboard.</span>
+
+101
+ES: OmniVision utiliza lo que Five9 ya produce y devuelve inteligencia a los flujos donde tu equipo trabaja.
+EN: OmniVision uses what Five9 already produces and feeds intelligence back into the workflows where your team works.
+
+102 (igual)
+ES: <span class="text-lg sm:text-xl font-bold text-white leading-none">01</span>
+EN: <span class="text-lg sm:text-xl font-bold text-white leading-none">01</span>
+
+103 (igual)
+ES: <span class="text-base sm:text-lg font-bold text-white">Five9</span>
+EN: <span class="text-base sm:text-lg font-bold text-white">Five9</span>
+
+104 (igual)
+ES: <span class="text-lg sm:text-xl font-bold text-white leading-none">02</span>
+EN: <span class="text-lg sm:text-xl font-bold text-white leading-none">02</span>
+
+105 (igual)
+ES: <span class="text-lg sm:text-xl font-extrabold text-white">OmniVision</span>
+EN: <span class="text-lg sm:text-xl font-extrabold text-white">OmniVision</span>
+
+106 (igual)
+ES: <span class="text-lg sm:text-xl font-bold text-white leading-none">03</span>
+EN: <span class="text-lg sm:text-xl font-bold text-white leading-none">03</span>
+
+107 (igual)
+ES: <span class="text-base sm:text-lg font-bold text-white">Scorecards</span>
+EN: <span class="text-base sm:text-lg font-bold text-white">Scorecards</span>
+
+108 (igual)
+ES: <span class="text-lg sm:text-xl font-bold text-white leading-none">04</span>
+EN: <span class="text-lg sm:text-xl font-bold text-white leading-none">04</span>
+
+109 (igual)
+ES: <span class="text-base sm:text-lg font-bold text-white">Agent Assist</span>
+EN: <span class="text-base sm:text-lg font-bold text-white">Agent Assist</span>
+
+110 (igual)
+ES: <span class="text-lg sm:text-xl font-bold text-white leading-none">05</span>
+EN: <span class="text-lg sm:text-xl font-bold text-white leading-none">05</span>
+
+111 (igual)
+ES: <span class="text-base sm:text-lg font-bold text-white">Power BI</span>
+EN: <span class="text-base sm:text-lg font-bold text-white">Power BI</span>
+
+112
+ES: Control empresarial
+EN: Enterprise control
+
+113
+ES: Tus datos. Tu IA.<span class="text-icqBlue"> Tus decisiones.</span>
+EN: Your data. Your AI.<span class="text-icqBlue"> Your decisions.</span>
+
+114
+ES: El control no es el titular; es <strong style="color:#0f172a;font-weight:700">la condición para operar con confianza</strong>. OmniVision se despliega donde tú decidas y mantiene la infraestructura, las llaves, la retención y el consumo <strong style="color:#0f172a;font-weight:700">bajo tu gobierno</strong>.
+EN: Control isn't the headline — it's <strong style="color:#0f172a;font-weight:700">the condition for operating with confidence</strong>. OmniVision is deployed wherever you decide and keeps infrastructure, keys, retention, and usage <strong style="color:#0f172a;font-weight:700">under your governance</strong>.
+
+115
+ES: Infraestructura
+EN: Infrastructure
+
+116
+ES: Despliegue sobre el entorno del cliente.
+EN: Deployed in the customer's environment.
+
+117 (igual)
+ES: Audio
+EN: Audio
+
+118
+ES: Referenciado desde SFTP; no duplicado en la base.
+EN: Referenced from SFTP; not duplicated in the database.
+
+119
+ES: IA
+EN: AI
+
+120
+ES: Proveedor y modelo seleccionables con tus llaves.
+EN: Choose your provider and model with your own keys.
+
+121 (igual)
+ES: BI
+EN: BI
+
+122
+ES: Acceso de solo lectura para tus tableros.
+EN: Read-only access for your dashboards.
+
+123 (etiqueta para lectores de pantalla (no se ve))
+ES: Elemento anterior
+EN: Previous item
+
+124 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al elemento 1
+EN: Go to item 1
+
+125 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al elemento 2
+EN: Go to item 2
+
+126 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al elemento 3
+EN: Go to item 3
+
+127 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al elemento 4
+EN: Go to item 4
+
+128 (etiqueta para lectores de pantalla (no se ve))
+ES: Elemento siguiente
+EN: Next item
+
+129
+ES: Beneficios
+EN: Benefits
+
+130
+ES: <span class="text-icqBlue">Resultados que se miden:</span> beneficios y ahorros al implementar OmniVision
+EN: <span class="text-icqBlue">Measurable results:</span> benefits and savings from implementing OmniVision
+
+131
+ES: Incremento en la satisfacción del cliente (CSAT/NPS) y lealtad
+EN: Higher customer satisfaction (CSAT/NPS) and loyalty
+
+132
+ES: Comprender y abordar proactivamente sus necesidades y frustraciones.
+EN: Understand and proactively address customers' needs and frustrations.
+
+133
+ES: Optimiza y mejora tu operación <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+EN: Optimize and improve your operation <i class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"/>
+
+134
+ES: Reducción de costos operativos
+EN: Lower operating costs
+
+135
+ES: Optimización del tiempo de agentes, menor necesidad de retrabajo, y resolución más eficiente de problemas.
+EN: Optimized agent time, less rework, and more efficient problem resolution.
+
+136
+ES: Mejora en la resolución en primer contacto (FCR)
+EN: Improved first contact resolution (FCR)
+
+137
+ES: Al identificar las causas raíz de las rellamadas y optimizar los procesos de resolución.
+EN: By identifying the root causes of repeat calls and optimizing resolution processes.
+
+138
+ES: Disminución de la rotación de agentes (attrition)
+EN: Lower agent attrition
+
+139
+ES: Un coaching más efectivo y un enfoque en la mejora del desempeño contribuyen a un equipo más comprometido.
+EN: More effective coaching and a focus on performance improvement help build a more engaged team.
+
+140
+ES: Optimización del esfuerzo en auditorías y cumplimiento
+EN: Streamlined audit and compliance effort
+
+141
+ES: El análisis automatizado facilita la verificación de la adherencia a protocolos y normativas.
+EN: Automated analysis makes it easier to verify adherence to protocols and regulations.
+
+142
+ES: Aumento de la eficiencia en la detección de oportunidades de venta o retención
+EN: More efficient detection of sales and retention opportunities
+
+143
+ES: Identifica patrones y palabras clave que indican potencial de negocio.
+EN: Identifies patterns and keywords that signal business potential.
+
+144
+ES: <span class="eyebrow"> Respuestas directas </span>
+EN: <span class="eyebrow"> Straight answers </span>
+
+145
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">OmniVision</span>
+EN: Frequently asked questions about <span class="text-icqBlue">OmniVision</span>
+
+146
+ES: <span>¿Qué es OmniVision?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is OmniVision?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+147
+ES: OmniVision es la solución de inteligencia de resultados conversacionales de ICQ24 para operaciones Five9. Conecta el contenido de voz, chat y correo con métricas operativas y resultados de negocio, y convierte los patrones en evidencia y acciones.
+EN: OmniVision is ICQ24's conversational outcome intelligence solution for Five9 operations. It connects voice, chat, and email content with operational metrics and business outcomes, turning patterns into evidence and action.
+
+148
+ES: <span>¿OmniVision reemplaza Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does OmniVision replace Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+149
+ES: No. Five9 continúa siendo la plataforma operativa del contact center. OmniVision trabaja alrededor de los datos y flujos que Five9 ya produce para responder preguntas específicas de calidad, ventas, retención, cobranzas, clientes y agentes de voz IA.
+EN: No. Five9 remains the contact center's operating platform. OmniVision works with the data and workflows Five9 already produces to answer specific questions about quality, sales, retention, collections, customers, and AI voice agents.
+
+150
+ES: <span>¿Necesito encuestas para estimar satisfacción?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Do I need surveys to estimate satisfaction?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+151
+ES: No. OmniVision puede estimar CSAT de 1 a 5 a partir de lo ocurrido en cada conversación analizada. Esto complementa las encuestas con una señal consistente sobre una cobertura mucho mayor.
+EN: No. OmniVision can estimate a 1-to-5 CSAT score based on what happened in each analyzed conversation. This complements surveys with a consistent signal across much broader coverage.
+
+152
+ES: <span>¿Dónde quedan mis datos y grabaciones?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Where are my data and recordings stored?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+153
+ES: OmniVision se despliega sobre la infraestructura definida con el cliente. Las grabaciones pueden referenciarse desde SFTP sin duplicar el audio en la base de datos, y el cliente conserva el control de accesos, retención y llaves de IA.
+EN: OmniVision is deployed on the infrastructure defined with the customer. Recordings can be referenced from SFTP without duplicating audio in the database, and the customer keeps control over access, retention, and AI keys.
+
+154
+ES: <span>¿Funciona en español e inglés?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does it work in Spanish and English?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+155
+ES: Sí. La transcripción, el análisis y la interfaz están diseñados para operaciones bilingües en América Latina, Puerto Rico y Estados Unidos.
+EN: Yes. Transcription, analysis, and the interface are designed for bilingual operations in Latin America, Puerto Rico, and the United States.
+
+156 (texto alternativo de imagen)
+ES: Análisis de conversaciones Five9
+EN: Five9 conversation analysis
+
+157
+ES: Empieza con evidencia
+EN: Start with evidence
+
+158
+ES: Descubre qué está <span class="text-icqBlue">moviendo tus resultados.</span>
+EN: Discover what's <span class="text-icqBlue">driving your results.</span>
+
+159
+ES: Analicemos <strong style="color:#ffffff;font-weight:700">una muestra de conversaciones Five9</strong> y conviértela en tu <strong style="color:#ffffff;font-weight:700">primera sesión de inteligencia operacional</strong>. Identificaremos oportunidades para optimizar calidad, experiencia del cliente y desempeño mediante <strong style="color:#ffffff;font-weight:700">inteligencia conversacional</strong>.
+EN: Let's analyze <strong style="color:#ffffff;font-weight:700">a sample of your Five9 conversations</strong> and turn it into your <strong style="color:#ffffff;font-weight:700">first operational intelligence session</strong>. We'll identify opportunities to optimize quality, customer experience, and performance through <strong style="color:#ffffff;font-weight:700">conversational intelligence</strong>.
+
+160
+ES: Solicita un análisis de tus conversaciones Five9. <i class="fa-solid fa-arrow-up-right-from-square"/>
+EN: Request an analysis of your Five9 conversations. <i class="fa-solid fa-arrow-up-right-from-square"/>

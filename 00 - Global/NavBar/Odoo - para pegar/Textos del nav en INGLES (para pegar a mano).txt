@@ -1,0 +1,332 @@
+TEXTOS DEL NAV EN INGLÉS (EE. UU.)
+Copia solo la línea EN y pégala donde está el texto en español (modo traducción de /en).
+
+==================== NOMBRES DEL MENÚ ====================
+ES: Soluciones
+EN: Solutions
+
+ES: Plataformas
+EN: Platforms
+
+ES: Recursos
+EN: Resources
+
+ES: Compañía
+EN: Company
+
+ES: Soporte
+EN: Support
+
+==================== MENÚ SOLUCIONES (Solutions) ====================
+ES: Áreas de impacto operativo
+EN: Operational impact areas
+
+ES: Contact Center & CX
+EN: Contact Center & CX   (igual, no se cambia)
+
+ES: Conecta canales, equipos y procesos para hacer tu operación más eficiente e inteligente.
+EN: Connect channels, teams, and processes to make your operation more efficient and intelligent.
+
+ES: Automatización & IA
+EN: Automation & AI
+
+ES: Automatiza atención y procesos con inteligencia artificial para potenciar tu operación y mejorar CX.
+EN: Automate customer service and processes with AI to boost your operation and elevate CX.
+
+ES: Inteligencia & Optimización
+EN: Intelligence & Optimization
+
+ES: Optimiza tu Contact Center con analítica, gestión de personal y control de calidad.
+EN: Optimize your contact center with analytics, workforce management, and quality management.
+
+ES: ITSM & Help Desk
+EN: ITSM & Help Desk   (igual, no se cambia)
+
+ES: Gestiona servicios TI, mesas de ayuda y proyectos con procesos más ágiles y conectados.
+EN: Manage IT services, help desks, and projects with more agile, connected processes.
+
+==================== MENÚ PLATAFORMAS (Platforms) ====================
+ES: Ecosistema tecnológico
+EN: Technology ecosystem
+
+ES: Five9
+EN: Five9   (igual, no se cambia)
+
+ES: Cloud CCaaS & IA
+EN: Cloud CCaaS & AI
+
+ES: Atlassian
+EN: Atlassian   (igual, no se cambia)
+
+ES: ITSM & Service Desk
+EN: ITSM & Service Desk   (igual, no se cambia)
+
+ES: ICQ24 Suite
+EN: ICQ24 Suite   (igual, no se cambia)
+
+ES: Propio
+EN: In-house
+
+ES: Soluciones Especializadas
+EN: Specialized Solutions
+
+ES: Verint
+EN: Verint   (igual, no se cambia)
+
+ES: Productividad y Calidad Operativa
+EN: Productivity & Operational Quality
+
+ES: Khomp
+EN: Khomp   (igual, no se cambia)
+
+ES: Infraestructura y Contactabilidad
+EN: Infrastructure & Reachability
+
+ES: Odoo
+EN: Odoo   (igual, no se cambia)
+
+ES: ERP & CRM Modular
+EN: Modular ERP & CRM
+
+ES: Five9 Intelligent Cloud Contact Center
+EN: Five9 Intelligent Cloud Contact Center   (igual, no se cambia)
+
+ES: Global Partner
+EN: Global Partner   (igual, no se cambia)
+
+ES: Automatización con IA, orquestación omnicanal y agentes virtuales de última generación.
+EN: AI-powered automation, omnichannel orchestration, and next-generation virtual agents.
+
+ES: Ver todo →
+EN: View all →
+
+ES: Agentes Virtuales Inteligentes (IVA)
+EN: Intelligent Virtual Agents (IVA)
+
+ES: Autoservicio conversacional 24/7 con IA.
+EN: 24/7 AI-powered conversational self-service.
+
+ES: AI Agent Assist
+EN: AI Agent Assist   (igual, no se cambia)
+
+ES: Guía en vivo y resúmenes automáticos para agentes.
+EN: Real-time guidance and automatic summaries for agents.
+
+ES: Analytics AI
+EN: Analytics AI   (igual, no se cambia)
+
+ES: Insights y análisis de sentimiento en tiempo real.
+EN: Real-time insights and sentiment analysis.
+
+ES: Agentic Quality Management
+EN: Agentic Quality Management   (igual, no se cambia)
+
+ES: Auditoría y control de calidad 100% automatizado.
+EN: 100% automated quality auditing and control.
+
+ES: Workforce Optimization (WFO)
+EN: Workforce Optimization (WFO)   (igual, no se cambia)
+
+ES: Eficiencia integral de tus equipos de atención.
+EN: End-to-end efficiency for your customer service teams.
+
+ES: Workforce Management (WFM)
+EN: Workforce Management (WFM)   (igual, no se cambia)
+
+ES: Pronóstico de demanda, turnos y adherencia.
+EN: Demand forecasting, scheduling, and adherence.
+
+ES: Omnicanalidad
+EN: Omnichannel
+
+ES: Voz, WhatsApp, Chat, Email en una sola pantalla.
+EN: Voice, WhatsApp, chat, and email in a single view.
+
+ES: CRM Integraciones
+EN: CRM Integrations
+
+ES: Salesforce, ServiceNow, Zendesk, Dynamics y Odoo.
+EN: Salesforce, ServiceNow, Zendesk, Dynamics, and Odoo.
+
+ES: Ecosistema Atlassian
+EN: Atlassian Ecosystem
+
+ES: Partner Platinum
+EN: Platinum Partner
+
+ES: Gestión de servicios de TI, flujos de trabajo ágiles y colaboración sin fricciones.
+EN: IT service management, agile workflows, and seamless collaboration.
+
+ES: Jira Service Management
+EN: Jira Service Management   (igual, no se cambia)
+
+ES: Mesa de ayuda moderna, SLAs, gestión de incidentes y activos con IA.
+EN: A modern service desk with SLAs and AI-powered incident and asset management.
+
+ES: Jira Software
+EN: Jira Software   (igual, no se cambia)
+
+ES: Gestión de proyectos, sprints y visibilidad para equipos operativos.
+EN: Project management, sprints, and visibility for operational teams.
+
+ES: Confluence
+EN: Confluence   (igual, no se cambia)
+
+ES: Base de conocimiento conectada y documentación de procesos.
+EN: A connected knowledge base and process documentation.
+
+ES: System of Work
+EN: System of Work   (igual, no se cambia)
+
+ES: Alineación estratégica entre TI, operaciones y negocio.
+EN: Strategic alignment across IT, operations, and the business.
+
+ES: ICQ24 Suite · Soluciones Especializadas
+EN: ICQ24 Suite · Specialized Solutions
+
+ES: Desarrollo ICQ24
+EN: Built by ICQ24
+
+ES: Soluciones que conectan canales, datos y procesos para ampliar las capacidades de tu Contact Center.
+EN: Solutions that connect channels, data, and processes to expand your contact center's capabilities.
+
+ES: OmniQ
+EN: OmniQ   (igual, no se cambia)
+
+ES: Gestiona colas y dirige cada interacción al destino adecuado.
+EN: Manage queues and route every interaction to the right destination.
+
+ES: OmniConnect
+EN: OmniConnect   (igual, no se cambia)
+
+ES: Conecta voz y canales digitales en una atención unificada.
+EN: Connect voice and digital channels into one unified customer experience.
+
+ES: OmniVision
+EN: OmniVision   (igual, no se cambia)
+
+ES: Analiza interacciones con IA e identifica sentimientos y tendencias.
+EN: Analyze interactions with AI to uncover sentiment and trends.
+
+ES: Verint Workforce Engagement
+EN: Verint Workforce Engagement   (igual, no se cambia)
+
+ES: WEM Leader
+EN: WEM Leader   (igual, no se cambia)
+
+ES: Optimiza la gestión de equipos, la calidad del servicio y el análisis de las interacciones del Contact Center.
+EN: Optimize workforce management, service quality, and contact center interaction analytics.
+
+ES: Planificación, pronóstico y gestión flexible del horario de agentes.
+EN: Planning, forecasting, and flexible agent scheduling.
+
+ES: Quality Management (QM)
+EN: Quality Management (QM)   (igual, no se cambia)
+
+ES: Evaluación integral y retroalimentación para agentes de servicio.
+EN: Comprehensive evaluation and feedback for service agents.
+
+ES: Speech Analytics
+EN: Speech Analytics   (igual, no se cambia)
+
+ES: Transcripción y extracción de valor a partir de grabaciones de voz con IA.
+EN: AI-powered transcription and insights from voice recordings.
+
+ES: QM Automático
+EN: Automated QM
+
+ES: Calificación continua de llamadas con modelos de inteligencia artificial.
+EN: Continuous call scoring with AI models.
+
+ES: Khomp | Telefonía y Contactabilidad
+EN: Khomp | Telephony & Reachability
+
+ES: Outbound AMD
+EN: Outbound AMD   (igual, no se cambia)
+
+ES: Infraestructura de voz, conectividad y clasificación inteligente de llamadas para optimizar la contactabilidad de tu operación.
+EN: Voice infrastructure, connectivity, and intelligent call classification to maximize your operation's reachability.
+
+ES: Manager One
+EN: Manager One   (igual, no se cambia)
+
+ES: Gestión y control de gateways, rutas y troncales SIP.
+EN: Management and control of gateways, routes, and SIP trunks.
+
+ES: Insights
+EN: Insights   (igual, no se cambia)
+
+ES: Analítica telefónica y métricas de completamiento de llamadas.
+EN: Telephony analytics and call completion metrics.
+
+ES: Click2Call
+EN: Click2Call   (igual, no se cambia)
+
+ES: Llamadas directas desde sitios web y aplicaciones móviles.
+EN: Direct calls from websites and mobile apps.
+
+ES: Odoo Business Management
+EN: Odoo Business Management   (igual, no se cambia)
+
+ES: ERP & CRM
+EN: ERP & CRM   (igual, no se cambia)
+
+ES: Plataforma integrada de gestión comercial, operativa y de mesa de ayuda.
+EN: An integrated platform for sales, operations, and help desk management.
+
+ES: Odoo ERP
+EN: Odoo ERP   (igual, no se cambia)
+
+ES: Facturación, compras, inventario y gestión de procesos conectados.
+EN: Invoicing, purchasing, inventory, and connected process management.
+
+ES: Odoo CRM
+EN: Odoo CRM   (igual, no se cambia)
+
+ES: Seguimiento de leads, pipelines de ventas y sincronización con Contact Center.
+EN: Lead tracking, sales pipelines, and contact center sync.
+
+ES: ¿No estás seguro de cuál plataforma necesita tu operación?
+EN: Not sure which platform your operation needs?
+
+ES: Agenda una sesión para conocer más →
+EN: Schedule a session to learn more →
+
+==================== MENÚ RECURSOS (Resources) ====================
+ES: Casos de Uso
+EN: Use Cases
+
+ES: Soluciones aplicadas a retos reales de operación y negocio.
+EN: Solutions applied to real-world operational and business challenges.
+
+ES: Blog
+EN: Blog   (igual, no se cambia)
+
+ES: Tendencias, análisis y estrategias en CX, Contact Center y tecnología.
+EN: Trends, insights, and strategies on CX, contact centers, and technology.
+
+ES: Cursos & Academia
+EN: Courses & Academy
+
+ES: Aprende a utilizar nuestras plataformas con cursos y tutoriales prácticos.
+EN: Learn how to use our platforms with hands-on courses and tutorials.
+
+==================== MENÚ COMPAÑÍA (Company) ====================
+ES: Acerca de Nosotros
+EN: About Us
+
+ES: Conoce nuestra historia, experiencia y compromiso con la transformación tecnológica de las empresas.
+EN: Discover our story, expertise, and commitment to helping businesses transform through technology.
+
+ES: Nuestro Equipo
+EN: Our Team
+
+ES: Talento especializado en tecnología, consultoría e implementación de soluciones empresariales.
+EN: Specialized talent in technology, consulting, and enterprise solution implementation.
+
+ES: Soluciones y Partners
+EN: Solutions & Partners
+
+ES: Un ecosistema de plataformas líderes y aliados tecnológicos para responder a distintos retos empresariales.
+EN: An ecosystem of leading platforms and technology partners built to solve diverse business challenges.
+

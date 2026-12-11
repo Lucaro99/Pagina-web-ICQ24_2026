@@ -1,0 +1,221 @@
+TEXTOS EN INGLÉS (EE. UU.) — Casos de Uso
+Formato de la ventana de traducción de Odoo · vista: Casos-de-Uso-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="eyebrow"> Casos de Uso ICQ24 </span>
+EN: <span class="eyebrow"> ICQ24 Use Cases </span>
+
+002
+ES: <span class="text-icqBlue"> Casos de Uso ICQ24:</span>Conocimiento estratégico para impulsar <span class="text-icqBlue"> operaciones más inteligentes</span>
+EN: <span class="text-icqBlue"> ICQ24 Use Cases:</span>Strategic knowledge to power <span class="text-icqBlue"> smarter operations</span>
+
+003
+ES: Explora <strong style="color:#0f172a;font-weight:700">casos de uso y guías aplicadas</strong> que muestran cómo <strong style="color:#0f172a;font-weight:700">resolver desafíos operativos</strong>, optimizar procesos, automatizar flujos de trabajo e integrar tecnologías para construir <strong style="color:#0f172a;font-weight:700">operaciones más eficientes, escalables</strong> y preparadas para el crecimiento.
+EN: Explore <strong style="color:#0f172a;font-weight:700">use cases and practical guides</strong> that show how to <strong style="color:#0f172a;font-weight:700">solve operational challenges</strong>, optimize processes, automate workflows, and integrate technologies to build <strong style="color:#0f172a;font-weight:700">more efficient, scalable</strong>, growth-ready operations.
+
+004
+ES: <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> Contact Center Cloud </span> <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> IA Conversacional &amp; Voicebot </span> <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> Integraciones ITSM &amp; CRM </span>
+EN: <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> Cloud Contact Center </span> <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> Conversational AI &amp; Voicebot </span> <span class="inline-flex items-center gap-2 bg-white border border-slate-200 px-3.5 py-1.5 rounded-full shadow-sm"> <i class="fa-solid fa-circle-check text-icqGreen"/> ITSM &amp; CRM Integrations </span>
+
+005 (texto de ayuda del campo)
+ES: Buscar por título, tecnología o descripción...
+EN: Search by title, technology, or description...
+
+006 (título al pasar el mouse)
+ES: Limpiar búsqueda
+EN: Clear search
+
+007
+ES: Mostrando <span id="visibleCardsNum" class="text-icqBlue font-bold">0</span> casos de uso
+EN: Showing <span id="visibleCardsNum" class="text-icqBlue font-bold">0</span> use cases
+
+008
+ES: <i class="fa-solid fa-border-all"/> Todos
+EN: <i class="fa-solid fa-border-all"/> All
+
+009
+ES: <i class="fa-solid fa-robot"/> Agentes Virtuales
+EN: <i class="fa-solid fa-robot"/> Virtual Agents
+
+010
+ES: <i class="fa-solid fa-diagram-project"/> Omnicanalidad
+EN: <i class="fa-solid fa-diagram-project"/> Omnichannel
+
+011
+ES: <i class="fa-solid fa-shield-halved"/> IA &amp; Gobernanza
+EN: <i class="fa-solid fa-shield-halved"/> AI &amp; Governance
+
+012
+ES: <i class="fa-solid fa-phone-volume"/> Voz Cloud &amp; CRM
+EN: <i class="fa-solid fa-phone-volume"/> Cloud Voice &amp; CRM
+
+013
+ES: <i class="fa-solid fa-chart-line"/> Diagnóstico CX
+EN: <i class="fa-solid fa-chart-line"/> CX Assessment
+
+014 (texto alternativo de imagen)
+ES: Cómo Maximizar la Contactabilidad en Llamadas Outbound
+EN: How to Maximize Contact Rates on Outbound Calls
+
+015
+ES: <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Llamadas Outbound </span>
+EN: <span class="absolute top-3 left-3 bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Outbound Calls </span>
+
+016
+ES: Más leads no siempre significan más ventas. Descubre cómo aumentar la contactabilidad en campañas outbound combinando velocidad de respuesta, marcación inteligente, estrategia omnicanal, presencia local y optimización basada en datos.
+EN: More leads don't always mean more sales. Discover how to increase contact rates in outbound campaigns by combining speed to lead, smart dialing, an omnichannel strategy, local presence, and data-driven optimization.
+
+017
+ES: <span class="text-xs font-semibold text-indigo-600">Contactabilidad Outbound</span>
+EN: <span class="text-xs font-semibold text-indigo-600">Outbound Contact Rates</span>
+
+018
+ES: Descubre el Caso <i class="fa-solid fa-arrow-right"/>
+EN: Read the Use Case <i class="fa-solid fa-arrow-right"/>
+
+019 (texto alternativo de imagen)
+ES: Cómo preparar tu operación para escalar con IA
+EN: How to prepare your operation to scale with AI
+
+020
+ES: <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Inteligencia Artificial </span>
+EN: <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Artificial Intelligence </span>
+
+021
+ES: Implementar IA no significa que tu operación esté preparada para aprovecharla. Descubre cómo integrar procesos, datos, sistemas y equipos para convertir la IA en una capacidad operativa que genere eficiencia, aprendizaje y resultados escalables.
+EN: Implementing AI doesn't mean your operation is ready to take advantage of it. Discover how to integrate processes, data, systems, and teams to turn AI into an operational capability that drives efficiency, learning, and scalable results.
+
+022
+ES: <span class="text-xs font-semibold text-purple-600">Escalabilidad IA</span>
+EN: <span class="text-xs font-semibold text-purple-600">Scaling AI</span>
+
+023 (texto alternativo de imagen)
+ES: Diagnóstico Estratégico de Operaciones CX
+EN: Strategic Assessment of CX Operations
+
+024
+ES: <span class="absolute top-3 left-3 bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Diagnóstico CX </span>
+EN: <span class="absolute top-3 left-3 bg-emerald-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> CX Assessment </span>
+
+025
+ES: Diagnóstico Estratégico de Operaciones CX Modernas: Evalúa la Madurez y Escalabilidad de tu Contact Center
+EN: Strategic Assessment of Modern CX Operations: Evaluate Your Contact Center's Maturity and Scalability
+
+026
+ES: Evalúa el nivel de madurez de tu operación CX e identifica las brechas que limitan su eficiencia y escalabilidad. Un diagnóstico práctico para descubrir oportunidades de mejora antes de que impacten la experiencia del cliente.
+EN: Assess the maturity of your CX operation and identify the gaps that limit its efficiency and scalability. A practical assessment to uncover improvement opportunities before they affect the customer experience.
+
+027
+ES: <span class="text-xs font-semibold text-amber-600">FCR: +28% mejora</span>
+EN: <span class="text-xs font-semibold text-amber-600">FCR: +28% improvement</span>
+
+028 (texto alternativo de imagen)
+ES: Gestión de Interacciones Complejas con Agentes de IA
+EN: Managing Complex Interactions with AI Agents
+
+029
+ES: <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Voz Cloud &amp; CRM </span>
+EN: <span class="absolute top-3 left-3 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Cloud Voice &amp; CRM </span>
+
+030
+ES: Optimiza tu operación de cobranza integrando Plataforma de Voz Cloud con CRM
+EN: Optimize your collections operation by integrating a Cloud Voice Platform with your CRM
+
+031
+ES: Conoce cómo integrar la plataforma de voz con el CRM para automatizar la gestión de cobranza, mejorar la contactabilidad y fortalecer el control del ciclo de recuperación con una operación más eficiente.
+EN: Learn how to integrate your voice platform with your CRM to automate collections management, improve contact rates, and strengthen control over the recovery cycle with a more efficient operation.
+
+032
+ES: <span class="text-xs font-semibold text-blue-600">Gestión de Cobranza</span>
+EN: <span class="text-xs font-semibold text-blue-600">Collections Management</span>
+
+033 (texto alternativo de imagen)
+ES: Modernización de CRM de Cobranzas
+EN: Collections CRM Modernization
+
+034
+ES: <span class="absolute top-3 left-3 bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> IA &amp; Gobernanza </span>
+EN: <span class="absolute top-3 left-3 bg-slate-800 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> AI &amp; Governance </span>
+
+035
+ES: IA con Gobernanza Real en la Operación: Cómo convertir la IA en resultados medibles y escalables
+EN: AI with Real Governance in Operations: How to turn AI into measurable, scalable results
+
+036
+ES: Descubre cómo una IA con contexto, trazabilidad y control puede ir más allá de automatizar tareas para identificar riesgos, encontrar causas raíz y escalar el análisis operativo. Conoce tres casos aplicados y descubre qué hace que la IA realmente genere valor en producción.
+EN: Discover how AI with context, traceability, and control can go beyond automating tasks to identify risks, find root causes, and scale operational analysis. Explore three applied cases and learn what makes AI truly create value in production.
+
+037
+ES: <span class="text-xs font-semibold text-slate-700">Control &amp; Trazabilidad</span>
+EN: <span class="text-xs font-semibold text-slate-700">Control &amp; Traceability</span>
+
+038 (texto alternativo de imagen)
+ES: Operación Omnicanal Integrada
+EN: Integrated Omnichannel Operation
+
+039
+ES: <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Omnicanalidad </span>
+EN: <span class="absolute top-3 left-3 bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Omnichannel </span>
+
+040
+ES: La falsa omnicanalidad está costando millones: Modelo para estructurar una operación realmente integrada y automatizada
+EN: Fake omnichannel is costing millions: A model for building a truly integrated, automated operation
+
+041
+ES: ¿Tu operación es realmente omnicanal o solo tiene múltiples canales? Descubre cómo identificar los silos que afectan la experiencia del cliente y qué necesitas para construir una operación integrada, automatizada y preparada para escalar.
+EN: Is your operation truly omnichannel, or does it just have multiple channels? Discover how to identify the silos that hurt the customer experience and what you need to build an integrated, automated operation that's ready to scale.
+
+042
+ES: <span class="text-xs font-semibold text-purple-600">Modelo Integrado</span>
+EN: <span class="text-xs font-semibold text-purple-600">Integrated Model</span>
+
+043 (texto alternativo de imagen)
+ES: Agentes Virtuales Inteligentes para Ventas
+EN: Intelligent Virtual Agents for Sales
+
+044
+ES: <span class="absolute top-3 left-3 bg-icqBlue text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Agentes Virtuales </span>
+EN: <span class="absolute top-3 left-3 bg-icqBlue text-white text-xs font-bold px-3 py-1 rounded-full shadow"> Virtual Agents </span>
+
+045
+ES: IA Conversacional: El nuevo modelo para construir operaciones comerciales que responden, comprenden y convierten en tiempo real
+EN: Conversational AI: The new model for building sales operations that respond, understand, and convert in real time
+
+046
+ES: Descubre cómo la IA conversacional está transformando la gestión comercial mediante IVAs capaces de comprender, calificar y ejecutar acciones en tiempo real. Un nuevo modelo para construir operaciones más inteligentes, ágiles y preparadas para escalar.
+EN: Discover how conversational AI is transforming sales management with IVAs that can understand, qualify, and take action in real time. A new model for building smarter, more agile operations that are ready to scale.
+
+047
+ES: <span class="text-xs font-semibold text-icqBlue">Prospección 24/7</span>
+EN: <span class="text-xs font-semibold text-icqBlue">24/7 Prospecting</span>
+
+048
+ES: No se encontraron casos de uso
+EN: No use cases found
+
+049
+ES: No encontramos coincidencias para la búsqueda o filtro seleccionado. Intenta buscar con otros términos.
+EN: We couldn't find any matches for the selected search or filter. Try searching with different terms.
+
+050
+ES: <i class="fa-solid fa-rotate-left"/> Restablecer Filtros
+EN: <i class="fa-solid fa-rotate-left"/> Reset Filters

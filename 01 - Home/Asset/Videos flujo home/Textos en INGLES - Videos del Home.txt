@@ -1,0 +1,55 @@
+TEXTOS DE LOS VIDEOS DEL HOME (para cambiarlos en "Imagenes flujo.ai" y volver a exportar en Premiere)
+Formato:  ESPAÑOL  →  INGLÉS (EE. UU.)
+
+== Video 1 · Interactúa
+Voz  →  Voice
+Chat  →  Chat
+Mensajería  →  Messaging
+Cliente  →  Customer
+Interacción  →  Interaction
+IA comprende  →  AI understands
+Resuelve  →  Resolves
+Escala  →  Escalates
+
+== Video 2 · Asiste
+Interacción / Equipo  →  Interaction / Team
+Capa de Inteligencia  →  Intelligence Layer
+En curso  →  In progress
+Actividad del caso  →  Case activity
+Contexto  →  Context
+Cliente Premium  →  Premium customer
+Falla de conexión  →  Connection issue
+Conocimiento  →  Knowledge
+Base de conocimientos  →  Knowledge base
+Soluciones FAQ  →  FAQ solutions
+Artículos del caso  →  Case articles
+Recomendación  →  Recommendation
+Respuesta sugerida  →  Suggested reply
+Acción  →  Action
+Asigna la tarea al operador con un clic  →  Assign the task to an agent in one click
+Enviar  →  Send
+
+== Video 3 · Entiende
+Intención  →  Intent
+Sentimiento  →  Sentiment
+Temas  →  Topics
+Comportamiento  →  Behavior
+Interacciones  →  Interactions
+Datos  →  Data
+Calidad  →  Quality
+Patrones  →  Patterns
+Insights  →  Insights
+
+== Video 4 · Optimiza
+Insight  →  Insight
+Decisión  →  Decision
+Acción  →  Action
+Resultado  →  Outcome
+
+== Video 5 · Evoluciona  /  Video 6 · Gobernanza
+Medir  →  Measure
+Aprender  →  Learn
+Ajustar  →  Adjust
+Mejorar  →  Improve
+Evolucionar  →  Evolve
+GOBERNANZA  →  GOVERNANCE

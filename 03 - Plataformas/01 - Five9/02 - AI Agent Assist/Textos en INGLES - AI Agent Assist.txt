@@ -1,0 +1,673 @@
+TEXTOS EN INGLÉS (EE. UU.) — AI Agent Assist
+Formato de la ventana de traducción de Odoo · vista: Five9-AI-Agent-Assist-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="eyebrow">FIVE9 AI AGENT ASSIST</span>
+EN: <span class="eyebrow">FIVE9 AI AGENT ASSIST</span>
+
+002
+ES: <span class="text-icqBlue">AI Agent Assist:</span> El copiloto AI que guía, asiste y acelera cada interacción en tu operación.
+EN: <span class="text-icqBlue">AI Agent Assist:</span> The AI copilot that guides, assists, and accelerates every interaction in your operation.
+
+003
+ES: Tus agentes no deberían <strong style="color:#0f172a;font-weight:700">perder tiempo buscando respuestas</strong> mientras el cliente espera.
+EN: Your agents shouldn't <strong style="color:#0f172a;font-weight:700">waste time searching for answers</strong> while the customer waits.
+
+004
+ES: Five9 AI Agent Assist <strong style="color:#0f172a;font-weight:700">escucha, analiza y guía</strong> cada interacción en <strong style="color:#0263e2;font-weight:700">tiempo real</strong> para reducir esfuerzo operativo, acelerar la resolución y mejorar la experiencia del cliente.
+EN: Five9 AI Agent Assist <strong style="color:#0f172a;font-weight:700">listens to, analyzes, and guides</strong> every interaction in <strong style="color:#0263e2;font-weight:700">real time</strong> to reduce operational effort, speed up resolution, and improve the customer experience.
+
+005
+ES: <span>Potencia el desempeño de tus agentes</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Boost your agents' performance</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 AI Agent Assist Copiloto AI para agentes de Contact Center
+EN: Five9 AI Agent Assist, the AI copilot for contact center agents
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Asistencia AI en tiempo real</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Resúmenes automáticos de conversaciones</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y ACW</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Más calidad y cumplimiento</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Real-time AI assistance</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Automatic conversation summaries</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and ACW</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Higher quality and compliance</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Asistencia AI en tiempo real</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Real-time AI assistance</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Resúmenes automáticos de conversaciones</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Automatic conversation summaries</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y ACW</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and ACW</span> </span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Más calidad y cumplimiento</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Higher quality and compliance</span> </span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: Cuando los agentes dependen de memoria y experiencia, <span class="text-icqBlue">la operación pierde consistencia</span>
+EN: When agents rely on memory and experience, <span class="text-icqBlue">the operation loses consistency</span>
+
+014
+ES: En muchas operaciones de servicio, soporte, ventas y cobranza, los agentes enfrentan desafíos recurrentes:
+EN: In many service, support, sales, and collections operations, agents face recurring challenges:
+
+015
+ES: Falta de contexto durante la interacción
+EN: Lack of context during the interaction
+
+016
+ES: Dependencia excesiva del conocimiento individual
+EN: Overreliance on individual knowledge
+
+017
+ES: Respuestas inconsistentes entre agentes
+EN: Inconsistent answers across agents
+
+018
+ES: AHT elevado por búsquedas y validaciones manuales
+EN: High AHT due to manual searches and validations
+
+019
+ES: Dificultad para cumplir procesos en tiempo real
+EN: Difficulty following processes in real time
+
+020
+ES: Trabajo administrativo excesivo posllamada
+EN: Excessive after-call administrative work
+
+021
+ES: El problema no es el agente.
+EN: The agent isn't the problem.
+
+022
+ES: Es no contar con asistencia inteligente integrada dentro de la interacción.
+EN: The problem is not having intelligent assistance built into the interaction.
+
+023
+ES: <span>Identifica dónde tus agentes pierden más tiempo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Identify where your agents lose the most time</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+024
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+025
+ES: ¿Qué es <span class="text-icqBlue">Five9 AI Agent Assist?</span>
+EN: What is <span class="text-icqBlue">Five9 AI Agent Assist?</span>
+
+026
+ES: <strong style="color:#0f172a;font-weight:700">Five9 AI Agent Assist</strong> es una capacidad impulsada por inteligencia artificial que ayuda a los agentes <strong style="color:#0f172a;font-weight:700">antes, durante y después</strong> de cada interacción mediante recomendaciones contextuales, automatización de tareas y orientación en tiempo real.
+EN: <strong style="color:#0f172a;font-weight:700">Five9 AI Agent Assist</strong> is an AI-powered capability that helps agents <strong style="color:#0f172a;font-weight:700">before, during, and after</strong> every interaction through contextual recommendations, task automation, and real-time guidance.
+
+027
+ES: Utiliza IA conversacional, procesamiento de lenguaje natural, transcripción en vivo e inteligencia generativa para comprender conversaciones y apoyar a los agentes mientras trabajan.
+EN: It uses conversational AI, natural language processing, live transcription, and generative AI to understand conversations and support agents as they work.
+
+028 (texto alternativo de imagen)
+ES: Five9 AI Agent Assist en acción
+EN: Five9 AI Agent Assist in action
+
+029
+ES: Permite:
+EN: It lets you:
+
+030
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Recomendar la mejor acción según el contexto</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Recommend the next best action based on context</span>
+
+031
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Guiar procesos mediante checklists dinámicos</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Guide processes with dynamic checklists</span>
+
+032
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Sugerir respuestas relevantes durante la interacción</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Suggest relevant responses during the interaction</span>
+
+033
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Detectar riesgos y oportunidades en tiempo real</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Detect risks and opportunities in real time</span>
+
+034
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Generar resúmenes automáticos de llamadas</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Generate automatic call summaries</span>
+
+035
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Facilitar cumplimiento de políticas y procedimientos</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Support compliance with policies and procedures</span>
+
+036
+ES: No es un chatbot para agentes.
+EN: It's not a chatbot for agents.
+
+037
+ES: Es un copiloto AI diseñado para aumentar productividad, calidad y capacidad operativa.
+EN: It's an AI copilot designed to increase productivity, quality, and operational capacity.
+
+038
+ES: <span>Explora cómo escalar conocimiento sin aumentar capacitación</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Explore how to scale knowledge without more training</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+039
+ES: <span class="eyebrow">FLUJO DE ASISTENCIA</span>
+EN: <span class="eyebrow">ASSISTANCE FLOW</span>
+
+040
+ES: Cómo funciona <span class="text-icqBlue">Five9 AI Agent Assist</span>
+EN: How <span class="text-icqBlue">Five9 AI Agent Assist works</span>
+
+041
+ES: IA que escucha, comprende y guía en tiempo real
+EN: AI that listens, understands, and guides in real time
+
+042
+ES: Durante cada interacción, AI Agent Assist actúa como una capa de inteligencia operativa para apoyar al agente en los momentos que más lo necesita.
+EN: During every interaction, AI Agent Assist acts as an operational intelligence layer that supports the agent when they need it most.
+
+043 (texto alternativo de imagen)
+ES: Transcripción en tiempo real de una llamada con AI Agent Assist
+EN: Real-time call transcription with AI Agent Assist
+
+044 (texto alternativo de imagen)
+ES: Análisis de intención, sentimiento y riesgo durante la conversación
+EN: Intent, sentiment, and risk analysis during the conversation
+
+045 (texto alternativo de imagen)
+ES: Siguiente mejor acción y artículo recomendado por la IA al agente
+EN: Next best action and AI-recommended article for the agent
+
+046 (texto alternativo de imagen)
+ES: Checklist de cumplimiento que guía al agente durante la llamada
+EN: Compliance checklist guiding the agent during the call
+
+047 (texto alternativo de imagen)
+ES: Resumen automático de la llamada guardado en el CRM
+EN: Automatic call summary saved to the CRM
+
+048
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Escucha y transcribe la conversación</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Captura automáticamente la interacción en tiempo real para comprender el contexto completo.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Listens to and transcribes the conversation</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Automatically captures the interaction in real time to understand the full context.</span> </span>
+
+049
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analiza intención y contexto</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Detecta necesidades, temas críticos, riesgos y oportunidades mientras la conversación ocurre.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Analyzes intent and context</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Detects needs, critical topics, risks, and opportunities as the conversation happens.</span> </span>
+
+050
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Recomienda acciones inteligentes</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Presenta guías, checklists, contenido y recomendaciones contextuales para acelerar la resolución.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Recommends smart actions</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Presents guides, checklists, content, and contextual recommendations to speed up resolution.</span> </span>
+
+051
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Refuerza calidad y cumplimiento</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Ayuda a seguir procesos, políticas y lineamientos operativos durante la interacción.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Reinforces quality and compliance</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Helps follow processes, policies, and operational guidelines during the interaction.</span> </span>
+
+052
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatiza tareas posteriores</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Genera resúmenes automáticos y reduce significativamente el esfuerzo administrativo después de la llamada.</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automates follow-up tasks</span> <span class="flujo-step-desc mt-1 text-xs sm:text-sm text-slate-600 leading-relaxed">Generates automatic summaries and significantly reduces after-call administrative effort.</span> </span>
+
+053
+ES: El resultado: agentes más productivos, clientes mejor atendidos y operaciones más eficientes.
+EN: The result: more productive agents, better-served customers, and more efficient operations.
+
+054
+ES: <span class="eyebrow">ARSENAL OPERATIVO</span>
+EN: <span class="eyebrow">OPERATIONAL TOOLKIT</span>
+
+055
+ES: Capacidades que convierten a AI Agent Assist <span class="text-icqBlue">en el copiloto del agente</span>
+EN: Capabilities that make AI Agent Assist <span class="text-icqBlue">the agent's copilot</span>
+
+056 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+057 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+058
+ES: Guidance Cards y Next Best Action
+EN: Guidance Cards and Next Best Action
+
+059
+ES: Recomendaciones inteligentes que orientan al agente sobre qué hacer en cada momento de la conversación.
+EN: Smart recommendations that guide the agent on what to do at every moment of the conversation.
+
+060
+ES: Checklists dinámicos
+EN: Dynamic checklists
+
+061
+ES: Asistencia paso a paso basada en procesos, productos y políticas operativas.
+EN: Step-by-step assistance based on processes, products, and operational policies.
+
+062
+ES: Transcripción en tiempo real
+EN: Real-time transcription
+
+063
+ES: Visibilidad inmediata de la conversación para reducir errores y mejorar precisión.
+EN: Immediate visibility into the conversation to reduce errors and improve accuracy.
+
+064 (igual)
+ES: AI Summaries
+EN: AI Summaries
+
+065
+ES: Generación automática de resúmenes mediante IA generativa para reducir ACW y acelerar el cierre de cada interacción.
+EN: Automatic summaries powered by generative AI to reduce ACW and close every interaction faster.
+
+066
+ES: Coaching y onboarding acelerado
+EN: Accelerated coaching and onboarding
+
+067
+ES: Apoyo continuo para nuevos agentes y mejora constante para equipos experimentados.
+EN: Ongoing support for new agents and continuous improvement for experienced teams.
+
+068
+ES: Integración con CRM y ecosistema Five9
+EN: Integration with your CRM and the Five9 ecosystem
+
+069
+ES: Los insights y resúmenes pueden integrarse directamente en CRM y procesos operativos.
+EN: Insights and summaries can flow directly into your CRM and operational processes.
+
+070
+ES: <span class="eyebrow text-icqBlue">OPTIMIZACIÓN DE PROCESOS</span>
+EN: <span class="eyebrow text-icqBlue">PROCESS OPTIMIZATION</span>
+
+071
+ES: La fricción operativa que <span class="text-icqBlue">Five9 AI Agent Assist elimina</span>
+EN: The operational friction <span class="text-icqBlue">Five9 AI Agent Assist eliminates</span>
+
+072
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Búsquedas manuales durante la interacción</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Manual searches during the interaction</span>
+
+073
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">AHT elevado por falta de contexto</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">High AHT due to missing context</span>
+
+074
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Trabajo post-llamada excesivo</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Excessive after-call work</span>
+
+075
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Respuestas inconsistentes entre agentes</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Inconsistent answers across agents</span>
+
+076
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Dependencia de conocimiento individual</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Reliance on individual knowledge</span>
+
+077
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Errores de cumplimiento y ejecución</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Compliance and execution errors</span>
+
+078
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Curvas de aprendizaje prolongadas</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Long learning curves</span>
+
+079
+ES: <span class="eyebrow"> IMPACTO MULTINIVEL </span>
+EN: <span class="eyebrow"> MULTI-LEVEL IMPACT </span>
+
+080
+ES: Impacto directo en <span class="text-icqBlue">clientes, agentes y operación</span>
+EN: Direct impact on <span class="text-icqBlue">customers, agents, and operations</span>
+
+081
+ES: Cliente
+EN: Customer
+
+082
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Respuestas más rápidas</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Faster responses</span>
+
+083
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor precisión en cada interacción</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater accuracy in every interaction</span>
+
+084
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos repeticiones y transferencias</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer repeats and transfers</span>
+
+085
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Experiencias más consistentes</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More consistent experiences</span>
+
+086
+ES: Agente
+EN: Agent
+
+087
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor esfuerzo cognitivo</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Less cognitive effort</span>
+
+088
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Más confianza durante la interacción</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More confidence during the interaction</span>
+
+089
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor tiempo de aprendizaje</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Shorter ramp-up time</span>
+
+090
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos tareas administrativas</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer administrative tasks</span>
+
+091
+ES: Operación
+EN: Operations
+
+092
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor AHT</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Lower AHT</span>
+
+093
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reducción de ACW</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reduced ACW</span>
+
+094
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor productividad por agente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Higher productivity per agent</span>
+
+095
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejor cumplimiento y calidad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Better compliance and quality</span>
+
+096
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Escalabilidad sin aumentar complejidad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Scalability without added complexity</span>
+
+097 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+098 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+099 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+100 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+101 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+102
+ES: <span>Conoce el impacto real en tu operación</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>See the real impact on your operation</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+103
+ES: <span class="eyebrow"> KPIS Y RESULTADOS </span>
+EN: <span class="eyebrow"> KPIS &amp; RESULTS </span>
+
+104
+ES: Resultados medibles cuando la asistencia <span class="text-icqBlue">ocurre en tiempo real</span>
+EN: Measurable results when assistance <span class="text-icqBlue">happens in real time</span>
+
+105
+ES: Las organizaciones que incorporan AI Agent Assist dentro de su estrategia de CX suelen mejorar indicadores clave de productividad, calidad y experiencia:
+EN: Organizations that make AI Agent Assist part of their CX strategy typically improve key productivity, quality, and experience metrics:
+
+106
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Hasta</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Up to</span>
+
+107 (igual)
+ES: 10–30%
+EN: 10–30%
+
+108
+ES: Menor AHT
+EN: Lower AHT
+
+109
+ES: Resolución más rápida gracias a recomendaciones contextuales durante la interacción.
+EN: Faster resolution thanks to contextual recommendations during the interaction.
+
+110 (igual)
+ES: -40%
+EN: -40%
+
+111
+ES: Menor ACW
+EN: Lower ACW
+
+112
+ES: Reducción del trabajo posterior mediante resúmenes automáticos impulsados por IA.
+EN: Less after-call work through AI-powered automatic summaries.
+
+113
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Menor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Shorter</span>
+
+114 (igual)
+ES: 20–40%
+EN: 20–40%
+
+115
+ES: Tiempo de onboarding
+EN: Onboarding time
+
+116
+ES: Los nuevos agentes alcanzan productividad más rápidamente.
+EN: New agents reach full productivity faster.
+
+117
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Mayor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Higher</span>
+
+118 (igual)
+ES: FCR
+EN: FCR
+
+119
+ES: Resolución en primer contacto
+EN: First contact resolution
+
+120
+ES: Los agentes cuentan con información y orientación durante toda la conversación.
+EN: Agents have information and guidance throughout the entire conversation.
+
+121
+ES: Consistencia
+EN: Consistency
+
+122
+ES: Calidad operativa
+EN: Operational quality
+
+123
+ES: Menor dependencia de experiencia individual o memoria.
+EN: Less reliance on individual experience or memory.
+
+124
+ES: Eficiencia
+EN: Efficiency
+
+125
+ES: Productividad operativa
+EN: Operational productivity
+
+126
+ES: Los agentes gestionan más interacciones sin incrementar headcount.
+EN: Agents handle more interactions without increasing headcount.
+
+127 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+128 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+129 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 6
+EN: Card 6
+
+130
+ES: Five9 AI Agent Assist transforma el conocimiento organizacional en asistencia inteligente para cada interacción.
+EN: Five9 AI Agent Assist turns organizational knowledge into intelligent assistance for every interaction.
+
+131
+ES: <span>Hablar con un especialista sobre AI Agent Assist</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>Talk to a specialist about AI Agent Assist</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+132
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+133
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">AI Agent Assist</span>
+EN: Frequently asked questions about <span class="text-icqBlue">AI Agent Assist</span>
+
+134
+ES: <span>¿Qué es Five9 AI Agent Assist?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Five9 AI Agent Assist?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+135
+ES: Es una solución de inteligencia artificial que ayuda a los agentes durante y después de cada interacción mediante recomendaciones contextuales, automatización de tareas y asistencia en tiempo real.
+EN: It's an artificial intelligence solution that helps agents during and after every interaction through contextual recommendations, task automation, and real-time assistance.
+
+136
+ES: <span>¿AI Agent Assist reemplaza a los agentes?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does AI Agent Assist replace agents?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+137
+ES: No. Su objetivo es potenciar las capacidades de los agentes humanos para que puedan resolver más rápido, con mayor precisión y consistencia.
+EN: No. Its goal is to enhance human agents' capabilities so they can resolve issues faster, with greater accuracy and consistency.
+
+138
+ES: <span>¿Cómo ayuda a reducir el AHT?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>How does it help reduce AHT?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+139
+ES: Proporciona información contextual, guías, respuestas sugeridas y próximos pasos durante la conversación, reduciendo búsquedas y tiempos de espera.
+EN: It provides contextual information, guides, suggested responses, and next steps during the conversation, reducing searches and hold times.
+
+140
+ES: <span>¿Puede generar resúmenes automáticos de llamadas?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Can it generate automatic call summaries?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+141
+ES: Sí. Utiliza inteligencia artificial generativa para crear resúmenes automáticos y reducir significativamente el trabajo post-contacto.
+EN: Yes. It uses generative AI to create automatic summaries and significantly reduce after-contact work.
+
+142
+ES: <span>¿Qué beneficios aporta a los agentes nuevos?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What benefits does it offer new agents?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+143
+ES: Acelera el proceso de onboarding al proporcionar orientación en tiempo real durante cada interacción.
+EN: It speeds up onboarding by providing real-time guidance during every interaction.
+
+144
+ES: <span>¿Se integra con CRM y otros sistemas empresariales?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does it integrate with CRMs and other enterprise systems?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+145
+ES: Sí. Puede integrarse con CRM y aplicaciones de negocio para mantener el contexto del cliente y optimizar los flujos operativos.
+EN: Yes. It can integrate with CRMs and business applications to maintain customer context and optimize operational workflows.
+
+146
+ES: <span>¿Qué diferencia existe entre Agent Assist y un chatbot?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What's the difference between Agent Assist and a chatbot?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+147
+ES: Un chatbot interactúa directamente con el cliente. AI Agent Assist trabaja junto al agente humano para mejorar productividad, calidad y cumplimiento durante la interacción.
+EN: A chatbot interacts directly with the customer. AI Agent Assist works alongside the human agent to improve productivity, quality, and compliance during the interaction.
+
+148 (texto alternativo de imagen)
+ES: Five9 AI Agent Assist con ICQ24
+EN: Five9 AI Agent Assist with ICQ24
+
+149
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+150
+ES: Five9 AI Agent Assist <span class="text-icqBlue">con ICQ24</span>
+EN: Five9 AI Agent Assist <span class="text-icqBlue">with ICQ24</span>
+
+151
+ES: Asistencia inteligente diseñada para generar resultados reales
+EN: Intelligent assistance designed to deliver real results
+
+152
+ES: En ICQ24 no solo implementamos Agent Assist.
+EN: At ICQ24, we don't just implement Agent Assist.
+
+153
+ES: Diseñamos modelos de asistencia impulsados por IA alineados con procesos, <strong style="color:#ffffff;font-weight:700">objetivos de negocio</strong>, calidad, cumplimiento y <strong style="color:#ffffff;font-weight:700">experiencia del cliente</strong>.
+EN: We design AI-powered assistance models aligned with processes, <strong style="color:#ffffff;font-weight:700">business goals</strong>, quality, compliance, and <strong style="color:#ffffff;font-weight:700">customer experience</strong>.
+
+154
+ES: El objetivo es claro: agentes más efectivos, operaciones más eficientes y clientes mejor atendidos.
+EN: The goal is clear: more effective agents, more efficient operations, and better-served customers.
+
+155
+ES: <span>Solicita una demostración personalizada</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Request a personalized demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+156
+ES: ¿Qué es Five9 AI Agent Assist?
+EN: What is Five9 AI Agent Assist?
+
+157
+ES: Five9 AI Agent Assist es una solución de inteligencia artificial para Contact Centers que ayuda a los agentes en tiempo real mediante recomendaciones contextuales, automatización de tareas, generación de resúmenes y asistencia operativa impulsada por IA.
+EN: Five9 AI Agent Assist is an artificial intelligence solution for contact centers that helps agents in real time through contextual recommendations, task automation, summary generation, and AI-powered operational assistance.
+
+158
+ES: ¿Para qué sirve Five9 AI Agent Assist?
+EN: What is Five9 AI Agent Assist used for?
+
+159
+ES: Permite reducir tiempos de atención, mejorar la productividad de los agentes, disminuir trabajo administrativo y aumentar la consistencia de las respuestas en operaciones de experiencia del cliente.
+EN: It helps reduce handling times, improve agent productivity, cut administrative work, and increase response consistency in customer experience operations.
+
+160
+ES: ¿Cómo ayuda Five9 AI Agent Assist a reducir AHT?
+EN: How does Five9 AI Agent Assist help reduce AHT?
+
+161
+ES: La solución proporciona información contextual, respuestas sugeridas y automatización de tareas durante la interacción, reduciendo búsquedas manuales y acelerando la resolución.
+EN: The solution provides contextual information, suggested responses, and task automation during the interaction, reducing manual searches and speeding up resolution.
+
+162
+ES: ¿Qué diferencia existe entre AI Agent Assist y un chatbot?
+EN: What's the difference between AI Agent Assist and a chatbot?
+
+163
+ES: AI Agent Assist ayuda a agentes humanos durante las conversaciones, mientras que los chatbots atienden directamente a los clientes de forma automatizada.
+EN: AI Agent Assist helps human agents during conversations, while chatbots serve customers directly in an automated way.

@@ -1,0 +1,529 @@
+TEXTOS EN INGLÉS (EE. UU.) — Workforce Management (WFM)
+Formato de la ventana de traducción de Odoo · vista: Five9-Workforce-Management-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="eyebrow">FIVE9 WORKFORCE MANAGEMENT (WFM)</span>
+EN: <span class="eyebrow">FIVE9 WORKFORCE MANAGEMENT (WFM)</span>
+
+002
+ES: <span class="text-icqBlue">Workforce Management:</span> Planifica con precisión, reduce costos y cumple SLAs sin improvisar.
+EN: <span class="text-icqBlue">Workforce Management:</span> Plan with precision, reduce costs, and meet SLAs without improvising.
+
+003
+ES: Muchos Contact Centers siguen gestionando su operación con <strong style="color:#0f172a;font-weight:700">modelos reactivos</strong>, generando sobrecostos, incumplimiento de SLAs y <strong style="color:#0f172a;font-weight:700">baja visibilidad sobre la demanda real</strong>.
+EN: Many contact centers still run their operations with <strong style="color:#0f172a;font-weight:700">reactive models</strong>, leading to cost overruns, missed SLAs, and <strong style="color:#0f172a;font-weight:700">little visibility into real demand</strong>.
+
+004
+ES: Five9 Workforce Management permite <strong style="color:#0f172a;font-weight:700">anticipar demanda</strong>, optimizar horarios y gestionar adherencia en tiempo real para equilibrar <strong style="color:#0263e2;font-weight:700">eficiencia operativa</strong>, productividad y experiencia del cliente.
+EN: Five9 Workforce Management lets you <strong style="color:#0f172a;font-weight:700">anticipate demand</strong>, optimize schedules, and manage adherence in real time to balance <strong style="color:#0263e2;font-weight:700">operational efficiency</strong>, productivity, and customer experience.
+
+005
+ES: <span>Descubre cómo planificar con datos reales</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how to plan with real data</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 Workforce Management WFM para Contact Center
+EN: Five9 Workforce Management (WFM) for the contact center
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Forecasting omnicanal basado en datos reales</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Optimización de horarios y staffing</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Control de adherence en tiempo real</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor costo operativo y mejor cumplimiento de SLAs</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Omnichannel forecasting based on real data</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Schedule and staffing optimization</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Real-time adherence control</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower operating costs and better SLA compliance</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Forecasting omnicanal basado en datos reales</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Omnichannel forecasting based on real data</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Optimización de horarios y staffing</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Schedule and staffing optimization</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Control de adherence en tiempo real</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Real-time adherence control</span> </span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor costo operativo y mejor cumplimiento de SLAs</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower operating costs and better SLA compliance</span> </span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: Cuando la planificación falla, <span class="text-icqBlue">toda la operación se ve afectada</span>
+EN: When planning fails, <span class="text-icqBlue">the entire operation feels it</span>
+
+014
+ES: Muchas organizaciones siguen gestionando su fuerza laboral con modelos reactivos o herramientas desconectadas, lo que genera:
+EN: Many organizations still manage their workforce with reactive models or disconnected tools, which leads to:
+
+015
+ES: Forecast inexacto frente a demanda variable
+EN: Inaccurate forecasts against variable demand
+
+016
+ES: Exceso de horas extra o agentes subutilizados
+EN: Excessive overtime or underutilized agents
+
+017
+ES: Incumplimiento de SLAs en picos operativos
+EN: Missed SLAs during peak periods
+
+018
+ES: Baja adherencia a horarios
+EN: Low schedule adherence
+
+019
+ES: Decisiones tardías por falta de visibilidad
+EN: Late decisions due to a lack of visibility
+
+020
+ES: Sin una gestión de Workforce Management integrada, la operación pierde control y eficiencia.
+EN: Without integrated Workforce Management, the operation loses control and efficiency.
+
+021
+ES: <span>Evalúa qué tan precisa es hoy la planificación de tu Contact Center</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Assess how accurate your contact center's planning is today</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+022
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+023
+ES: ¿Qué es <span class="text-icqBlue">Five9 Workforce Management?</span>
+EN: What is <span class="text-icqBlue">Five9 Workforce Management?</span>
+
+024
+ES: Five9 Workforce Management (WFM) es la capacidad de Five9 diseñada para <strong class="text-slate-900 font-bold">pronosticar demanda, planificar recursos y gestionar adherence en tiempo real</strong> dentro de operaciones omnicanal.
+EN: Five9 Workforce Management (WFM) is the capability of Five9 designed to <strong class="text-slate-900 font-bold">forecast demand, plan resources, and manage adherence in real time</strong> across omnichannel operations.
+
+025
+ES: No es solo crear horarios. Es tomar <strong class="text-slate-900 font-bold">control operativo</strong> basado en datos y previsión real.
+EN: It's not just building schedules. It's taking <strong class="text-slate-900 font-bold">operational control</strong> based on data and real forecasting.
+
+026 (texto alternativo de imagen)
+ES: Five9 Workforce Management WFM Dashboard y Planificación en Acción
+EN: Five9 Workforce Management (WFM) dashboard and planning in action
+
+027
+ES: Permite alinear:
+EN: It lets you align:
+
+028
+ES: Todo dentro de un modelo predictivo y conectado a la operación diaria.
+EN: All within a predictive model connected to day-to-day operations.
+
+029
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Volumen de interacciones</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Interaction volume</span>
+
+030
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Disponibilidad de agentes</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Agent availability</span>
+
+031
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Cobertura operativa</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Operational coverage</span>
+
+032
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Productividad</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Productivity</span>
+
+033
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">Cumplimiento de SLAs</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0" aria-hidden="true"/> <span class="text-sm font-semibold text-slate-800">SLA compliance</span>
+
+034
+ES: <span>Descubre cómo Five9 WFM mejora control y eficiencia operativa</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how Five9 WFM improves operational control and efficiency</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+035
+ES: No es solo crear horarios.
+EN: It's not just building schedules.
+
+036
+ES: Es tomar control operativo basado en datos y previsión real.
+EN: It's taking operational control based on data and real forecasting.
+
+037
+ES: <span class="eyebrow">FLUJO OPERATIVO</span>
+EN: <span class="eyebrow">OPERATING FLOW</span>
+
+038
+ES: ¿Cómo funciona <span class="text-icqBlue">Five9 WFM?</span>
+EN: How does <span class="text-icqBlue">Five9 WFM work?</span>
+
+039
+ES: Five9 WFM conecta previsión, planificación y ejecución operativa:
+EN: Five9 WFM connects forecasting, planning, and operational execution:
+
+040 (texto alternativo de imagen)
+ES: Pronóstico de demanda por hora basado en históricos omnicanal
+EN: Hourly demand forecast based on omnichannel historical data
+
+041 (texto alternativo de imagen)
+ES: Horarios y turnos de agentes generados según el forecast
+EN: Agent schedules and shifts generated from the forecast
+
+042 (texto alternativo de imagen)
+ES: Adherencia de agentes en tiempo real con alerta al supervisor
+EN: Real-time agent adherence with a supervisor alert
+
+043 (texto alternativo de imagen)
+ES: Replanificación intradía ante un pico de demanda no previsto
+EN: Intraday re-planning for an unexpected demand spike
+
+044 (texto alternativo de imagen)
+ES: Tablero en vivo con nivel de servicio, adherencia y ocupación
+EN: Live dashboard with service level, adherence, and occupancy
+
+045
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Forecast automático basado en históricos y comportamiento omnicanal</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Automatic forecasting based on historical data and omnichannel behavior</span> </span>
+
+046
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Generación optimizada de turnos y horarios</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Optimized shift and schedule generation</span> </span>
+
+047
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Gestión de adherencia en tiempo real</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Real-time adherence management</span> </span>
+
+048
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Replanificación dinámica ante cambios de demanda</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Dynamic re-planning as demand changes</span> </span>
+
+049
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Visibilidad continua para equipos de operaciones y WFM</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Continuous visibility for operations and WFM teams</span> </span>
+
+050
+ES: Este modelo permite pasar de la improvisación a una operación predecible y controlada.
+EN: This model lets you move from improvisation to a predictable, controlled operation.
+
+051
+ES: <span class="eyebrow">CAPACIDADES CLAVE</span>
+EN: <span class="eyebrow">KEY CAPABILITIES</span>
+
+052
+ES: Capacidades que convierten planificación <span class="text-icqBlue">en eficiencia real</span>
+EN: Capabilities that turn planning <span class="text-icqBlue">into real efficiency</span>
+
+053
+ES: Planificación inteligente integrada a la operación
+EN: Intelligent planning built into the operation
+
+054 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+055 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+056
+ES: Forecasting omnicanal
+EN: Omnichannel forecasting
+
+057
+ES: Predicción de demanda por voz y canales digitales para dimensionar la operación con mayor precisión.
+EN: Demand forecasting for voice and digital channels to size the operation more accurately.
+
+058
+ES: Planificación de turnos y staffing
+EN: Shift planning and staffing
+
+059
+ES: Creación de schedules eficientes que equilibran cobertura, productividad y bienestar del agente.
+EN: Efficient schedules that balance coverage, productivity, and agent well-being.
+
+060 (igual)
+ES: Real-Time Adherence
+EN: Real-Time Adherence
+
+061
+ES: Visibilidad en tiempo real del cumplimiento de turnos para actuar antes de que se rompan los SLAs.
+EN: Real-time visibility into schedule compliance so you can act before SLAs are missed.
+
+062
+ES: Gestión de cambios y excepciones
+EN: Change and exception management
+
+063
+ES: Ajustes dinámicos ante picos, ausencias o eventos inesperados sin perder control.
+EN: Dynamic adjustments for peaks, absences, or unexpected events without losing control.
+
+064
+ES: Integración con WFO y CX
+EN: Integration with WFO and CX
+
+065
+ES: Conexión directa con calidad, desempeño y experiencia para una gestión end-to-end.
+EN: Direct connection to quality, performance, and experience for end-to-end management.
+
+066
+ES: <span class="eyebrow text-icqBlue">CONTROL OPERATIVO REAL</span>
+EN: <span class="eyebrow text-icqBlue">REAL OPERATIONAL CONTROL</span>
+
+067
+ES: La ineficiencia operativa que <span class="text-icqBlue">Five9 WFM elimina</span>
+EN: The operational inefficiency <span class="text-icqBlue">Five9 WFM eliminates</span>
+
+068
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Dimensionamiento incorrecto de la operación</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Incorrect operational sizing</span>
+
+069
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Horas extras innecesarias</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Unnecessary overtime</span>
+
+070
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Agentes ociosos o saturados</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Idle or overloaded agents</span>
+
+071
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Reacción tardía ante picos de demanda</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Slow response to demand peaks</span>
+
+072
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Falta de visibilidad para decisiones oportunas</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Lack of visibility for timely decisions</span>
+
+073
+ES: <span class="eyebrow"> IMPACTO MULTINIVEL </span>
+EN: <span class="eyebrow"> MULTI-LEVEL IMPACT </span>
+
+074
+ES: Impacto real en <span class="text-icqBlue">Operaciones, CX y Dirección</span>
+EN: Real impact on <span class="text-icqBlue">Operations, CX, and Leadership</span>
+
+075
+ES: Operación
+EN: Operations
+
+076
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejor utilización de la fuerza laboral</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Better workforce utilization</span>
+
+077
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menos ajustes reactivos y reprocesos</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Fewer reactive adjustments and less rework</span>
+
+078
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor estabilidad en la ejecución diaria</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater stability in day-to-day execution</span>
+
+079
+ES: Experiencia del Cliente
+EN: Customer Experience
+
+080
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menores tiempos de espera</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Shorter wait times</span>
+
+081
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor consistencia en niveles de servicio</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More consistent service levels</span>
+
+082
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejora sostenida de CSAT</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Sustained CSAT improvement</span>
+
+083
+ES: Dirección e IT
+EN: Leadership &amp; IT
+
+084
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Planeación basada en datos reales</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Planning based on real data</span>
+
+085
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Control de costos laborales</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Labor cost control</span>
+
+086
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Escalabilidad sin aumentar complejidad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Scalability without added complexity</span>
+
+087 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+088 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+089 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+090 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+091 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+092
+ES: <span>Descubre cómo Five9 WFM mejora eficiencia y cumplimiento operativo</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>Discover how Five9 WFM improves efficiency and operational compliance</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+093
+ES: <span class="eyebrow"> KPIS Y RESULTADOS </span>
+EN: <span class="eyebrow"> KPIS &amp; RESULTS </span>
+
+094
+ES: Resultados medibles cuando la planificación <span class="text-icqBlue">es precisa</span>
+EN: Measurable results when planning <span class="text-icqBlue">is accurate</span>
+
+095 (igual)
+ES: 5–15 %
+EN: 5–15 %
+
+096
+ES: de mejora en forecast accuracy
+EN: improvement in forecast accuracy
+
+097
+ES: Incremento
+EN: Increase
+
+098
+ES: en schedule adherence
+EN: in schedule adherence
+
+099
+ES: Reducción
+EN: Reduction
+
+100
+ES: de horas extras y costos laborales
+EN: in overtime and labor costs
+
+101
+ES: Mayor cumplimiento
+EN: Better compliance
+
+102
+ES: de SLAs
+EN: with SLAs
+
+103
+ES: Mejor balance
+EN: Better balance
+
+104
+ES: entre productividad y bienestar del agente
+EN: between productivity and agent well-being
+
+105 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+106 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+107
+ES: <span>Conoce el impacto que un WFM bien diseñado puede tener en tu operación</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>See the impact a well-designed WFM can have on your operation</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+108
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+109
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Workforce Management</span>
+EN: Frequently asked questions about <span class="text-icqBlue">Workforce Management</span>
+
+110
+ES: <span>¿Qué es Five9 WFM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Five9 WFM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+111
+ES: Five9 Workforce Management es la capacidad de planificación operativa de Five9 diseñada para forecast, staffing y adherence.
+EN: Five9 Workforce Management is Five9's operational planning capability, designed for forecasting, staffing, and adherence.
+
+112
+ES: <span>¿Qué beneficios ofrece implementar WFM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are the benefits of implementing WFM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+113
+ES: Ayuda a reducir costos operativos, mejorar adherence y optimizar staffing.
+EN: It helps reduce operating costs, improve adherence, and optimize staffing.
+
+114
+ES: <span>¿Five9 WFM funciona para operaciones omnicanal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 WFM work for omnichannel operations?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+115
+ES: Sí. Permite forecast y planificación tanto para voz como para canales digitales.
+EN: Yes. It supports forecasting and planning for both voice and digital channels.
+
+116
+ES: <span>¿Qué es Real-Time Adherence?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Real-Time Adherence?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+117
+ES: Es la capacidad de monitorear en tiempo real el cumplimiento de horarios y detectar desviaciones operativas.
+EN: It's the ability to monitor schedule compliance in real time and detect operational deviations.
+
+118
+ES: <span>¿Five9 WFM se integra con otras capacidades de Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 WFM integrate with other Five9 capabilities?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+119
+ES: Sí. Se integra con WFO, Quality Management, Analytics y herramientas de desempeño.
+EN: Yes. It integrates with WFO, Quality Management, Analytics, and performance tools.
+
+120 (texto alternativo de imagen)
+ES: Five9 Workforce Management con ICQ24
+EN: Five9 Workforce Management with ICQ24
+
+121
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+122
+ES: Five9 WFM <span class="text-icqBlue">con ICQ24</span>
+EN: Five9 WFM <span class="text-icqBlue">with ICQ24</span>
+
+123
+ES: Planificación diseñada para operar, no solo para reportar
+EN: Planning designed to run the operation, not just to report on it
+
+124
+ES: En ICQ24 no solo configuramos WFM.
+EN: At ICQ24, we don't just configure WFM.
+
+125
+ES: Diseñamos modelos de planificación operativa alineados a <strong style="color:#ffffff;font-weight:700">la realidad de cada Contact Center</strong>, integrando forecasting, turnos, adherence y <strong style="color:#ffffff;font-weight:700">métricas de negocio</strong>.
+EN: We design operational planning models tailored to <strong style="color:#ffffff;font-weight:700">each contact center's reality</strong>, integrating forecasting, shifts, adherence, and <strong style="color:#ffffff;font-weight:700">business metrics</strong>.
+
+126
+ES: Nuestro enfoque es claro: menos desperdicio, más control y resultados sostenibles.
+EN: Our approach is clear: less waste, more control, and sustainable results.
+
+127
+ES: <span>Agenda una demo personalizada de Five9 WFM</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Schedule a personalized Five9 WFM demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>

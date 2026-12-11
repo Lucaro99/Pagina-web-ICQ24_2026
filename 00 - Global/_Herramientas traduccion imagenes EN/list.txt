@@ -1,0 +1,85 @@
+SOL|AN_Fricciones|gif|12.5|03 - Analitica y Optimizacion
+SOL|AN_Motivos|gif|12.5|03 - Analitica y Optimizacion
+SOL|AN_Oportunidades|gif|12.5|03 - Analitica y Optimizacion
+SOL|AN_Resolucion|gif|12.5|03 - Analitica y Optimizacion
+SOL|AN_Sentimiento|gif|12.5|03 - Analitica y Optimizacion
+SOL|CA_Compliance|gif|12.5|03 - Analitica y Optimizacion
+SOL|CA_Desempeno|gif|12.5|03 - Analitica y Optimizacion
+SOL|Cierre_Analitica|webp:1400x1110|-|03 - Analitica y Optimizacion
+SOL|Hero_Analitica|webp:1920x1070|-|03 - Analitica y Optimizacion
+SOL|Cierre_Automatizacion|webp:1400x1110|-|02 - Automatizacion e IA
+SOL|Hero_Automatizacion_IA|webp:1920x1070|-|02 - Automatizacion e IA
+SOL|IA_Comprende_Blanco|gif|12.5|02 - Automatizacion e IA
+SOL|IA_Ejecuta_Blanco|gif|12.5|02 - Automatizacion e IA
+SOL|IA_Asiste_Blanco|gif|12.5|02 - Automatizacion e IA
+SOL|IDP_Documentos|gif|12.5|02 - Automatizacion e IA
+SOL|Cierre_ITSM|webp:1400x1110|-|04 - ITSM y Help Desk
+SOL|Ecosistema_ITSM|webp:1400x1100|-|04 - ITSM y Help Desk
+SOL|Hero_ITSM|webp:1920x1070|-|04 - ITSM y Help Desk
+SOL|PM_Backlog|gif|12.5|04 - ITSM y Help Desk
+SOL|PM_Dependencias|gif|12.5|04 - ITSM y Help Desk
+SOL|PM_Entregables|gif|12.5|04 - ITSM y Help Desk
+SOL|PM_Kanban|gif|12.5|04 - ITSM y Help Desk
+SOL|PM_Planificacion|gif|12.5|04 - ITSM y Help Desk
+SOL|PM_Visibilidad|gif|12.5|04 - ITSM y Help Desk
+SOL|Cierre_Soluciones|webp:1400x1110|-|01 - Contact Center y CX
+SOL|Hero_Soluciones|webp:1920x1070|-|01 - Contact Center y CX
+SOL|Potencial_Soluciones|webp:1400x1190|-|01 - Contact Center y CX
+SOL|IA_Analiza|gif|20|01 - Contact Center y CX
+SOL|IA_Asiste|gif|20|01 - Contact Center y CX
+SOL|IA_Comprende|gif|20|01 - Contact Center y CX
+SOL|IA_Ejecuta|gif|20|01 - Contact Center y CX
+SOL|Slide_Analytics|gif|20|01 - Contact Center y CX
+SOL|Slide_Calidad|gif|20|01 - Contact Center y CX
+SOL|Slide_Supervision|gif|20|01 - Contact Center y CX
+SOL|Slide_Workforce|gif|20|01 - Contact Center y CX
+SOL|Form_Diagnostico|webp:FORM|-|HOME
+AN|Dash_Analytics|webp:1920x1200|-|03 - Analytics
+AN|Hero_Analytics|webp:1920x1440|-|03 - Analytics
+AN|Footer_Analytics|webp:1400x1320|-|03 - Analytics
+CO|Dash_CRM|webp:1920x1200|-|08 - CRM Integraciones
+CO|Hero_CRM|webp:1920x1440|-|08 - CRM Integraciones
+CO|Footer_CRM|webp:1400x1320|-|08 - CRM Integraciones
+CO|Dash_Omni|webp:1920x1200|-|07 - Omnicanalidad
+CO|Hero_Omni|webp:1920x1440|-|07 - Omnicanalidad
+CO|Footer_Omni|webp:1400x1320|-|07 - Omnicanalidad
+WW|Dash_WFM|webp:1920x1200|-|06 - Workforce Management (WFM)
+WW|Hero_WFM|webp:1920x1440|-|06 - Workforce Management (WFM)
+WW|Footer_WFM|webp:1400x1320|-|06 - Workforce Management (WFM)
+WW|Dash_WFO|webp:1920x1200|-|05 - Workforce Optimization (WFO)
+WW|Hero_WFO|webp:1920x1440|-|05 - Workforce Optimization (WFO)
+WW|Footer_WFO|webp:1400x1320|-|05 - Workforce Optimization (WFO)
+ANF|Flujo_Analiza|gif|20|03 - Analytics
+ANF|Flujo_Causas|gif|20|03 - Analytics
+ANF|Flujo_Detecta|gif|20|03 - Analytics
+ANF|Flujo_Monitorea|gif|20|03 - Analytics
+ANF|Flujo_Prioriza|gif|20|03 - Analytics
+FL|AA_Flujo_Analiza|gif|10|02 - AI Agent Assist
+FL|AA_Flujo_Cumplimiento|gif|10|02 - AI Agent Assist
+FL|AA_Flujo_Escucha|gif|10|02 - AI Agent Assist
+FL|AA_Flujo_Recomienda|gif|10|02 - AI Agent Assist
+FL|AA_Flujo_Resumen|gif|10|02 - AI Agent Assist
+FL|AQM_Flujo_Analiza|gif|10|04 - Agentic Quality Management
+FL|AQM_Flujo_Detecta|gif|10|04 - Agentic Quality Management
+FL|AQM_Flujo_Mejora|gif|10|04 - Agentic Quality Management
+FL|AQM_Flujo_Orienta|gif|10|04 - Agentic Quality Management
+FL|AQM_Flujo_Prioriza|gif|10|04 - Agentic Quality Management
+FL|CRM_Flujo_Gestion|gif|10|08 - CRM Integraciones
+FL|CRM_Flujo_Historial|gif|10|08 - CRM Integraciones
+FL|CRM_Flujo_Identifica|gif|10|08 - CRM Integraciones
+FL|CRM_Flujo_Registro|gif|10|08 - CRM Integraciones
+FL|CRM_Flujo_ScreenPop|gif|10|08 - CRM Integraciones
+FL|OMNI_Flujo_Centraliza|gif|10|07 - Omnicanalidad
+FL|OMNI_Flujo_Contexto|gif|10|07 - Omnicanalidad
+FL|OMNI_Flujo_Enruta|gif|10|07 - Omnicanalidad
+FL|OMNI_Flujo_Escala|gif|10|07 - Omnicanalidad
+FL|WFM_Flujo_Adherencia|gif|10|06 - Workforce Management (WFM)
+FL|WFM_Flujo_Forecast|gif|10|06 - Workforce Management (WFM)
+FL|WFM_Flujo_Replanifica|gif|10|06 - Workforce Management (WFM)
+FL|WFM_Flujo_Turnos|gif|10|06 - Workforce Management (WFM)
+FL|WFM_Flujo_Visibilidad|gif|10|06 - Workforce Management (WFM)
+FL|WFO_Flujo_Dimensiona|gif|10|05 - Workforce Optimization (WFO)
+FL|WFO_Flujo_Evalua|gif|10|05 - Workforce Optimization (WFO)
+FL|WFO_Flujo_Insights|gif|10|05 - Workforce Optimization (WFO)
+FL|WFO_Flujo_Monitorea|gif|10|05 - Workforce Optimization (WFO)
+FL|WFO_Flujo_Predice|gif|10|05 - Workforce Optimization (WFO)

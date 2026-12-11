@@ -1,0 +1,493 @@
+TEXTOS EN INGLÉS (EE. UU.) — Omnicanalidad
+Formato de la ventana de traducción de Odoo · vista: Five9-Omnichannel-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="eyebrow">FIVE9 OMNICANAL</span>
+EN: <span class="eyebrow">FIVE9 OMNICHANNEL</span>
+
+002
+ES: <span class="text-icqBlue">Omnicanalidad:</span> Conecta todos tus canales y opera con contexto en tiempo real.
+EN: <span class="text-icqBlue">Omnichannel:</span> Connect all your channels and operate with real-time context.
+
+003
+ES: Convierte <strong style="color:#0f172a;font-weight:700">interacciones dispersas</strong> en una experiencia continua, eficiente y medible.
+EN: Turn <strong style="color:#0f172a;font-weight:700">scattered interactions</strong> into a continuous, efficient, and measurable experience.
+
+004
+ES: Centraliza voz, chat, email y canales digitales para ofrecer <strong style="color:#0263e2;font-weight:700">contexto completo</strong>, reducir fricción operativa y <strong style="color:#0f172a;font-weight:700">acelerar la resolución</strong> sin complicaciones.
+EN: Centralize voice, chat, email, and digital channels to provide <strong style="color:#0263e2;font-weight:700">full context</strong>, reduce operational friction, and <strong style="color:#0f172a;font-weight:700">speed up resolution</strong> without complications.
+
+005
+ES: <span>Descubre cómo Five9 Omnicanal mejora tu operación</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how Five9 Omnichannel improves your operation</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+006 (texto alternativo de imagen)
+ES: Five9 Omnicanal para Contact Center
+EN: Five9 Omnichannel for the contact center
+
+007
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Voz, chat, email y canales digitales unificados</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Contexto completo en cada interacción</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y menos reprocesos</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Routing inteligente y visibilidad operativa</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Unified voice, chat, email, and digital channels</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Full context in every interaction</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and less rework</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Intelligent routing and operational visibility</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Voz, chat, email y canales digitales unificados</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Unified voice, chat, email, and digital channels</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Contexto completo en cada interacción</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Full context in every interaction</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Menor AHT y menos reprocesos</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Lower AHT and less rework</span> </span>
+
+011
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Routing inteligente y visibilidad operativa</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Intelligent routing and operational visibility</span> </span>
+
+012
+ES: <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+EN: <span class="eyebrow">THE OPERATIONAL CHALLENGE</span>
+
+013
+ES: Más canales no deberían significar <span class="text-icqBlue">más fricción</span>
+EN: More channels shouldn't mean <span class="text-icqBlue">more friction</span>
+
+014
+ES: A medida que crece la operación, aparecen problemas recurrentes:
+EN: As the operation grows, recurring problems start to appear:
+
+015
+ES: Canales que no comparten información
+EN: Channels that don't share information
+
+016
+ES: Clientes repitiendo su solicitud en cada contacto
+EN: Customers repeating their request on every contact
+
+017
+ES: Agentes sin contexto completo
+EN: Agents without full context
+
+018
+ES: AHT y recontactos en aumento
+EN: Rising AHT and repeat contacts
+
+019
+ES: Dificultad para medir la experiencia end-to-end
+EN: Difficulty measuring the end-to-end experience
+
+020
+ES: El problema no es tener muchos canales.
+EN: Having many channels isn't the problem.
+
+021
+ES: Es no orquestarlos como una sola experiencia operativa.
+EN: The problem is not orchestrating them as a single operational experience.
+
+022
+ES: <span>Evalúa si tu Contact Center está operando realmente de forma omnicanal</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Assess whether your contact center is truly operating as an omnichannel operation</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+023
+ES: <span class="eyebrow">CONCEPTOS CLAVE</span>
+EN: <span class="eyebrow">KEY CONCEPTS</span>
+
+024
+ES: ¿Qué es <span class="text-icqBlue">Five9 Omnicanal?</span>
+EN: What is <span class="text-icqBlue">Five9 Omnichannel?</span>
+
+025 (texto alternativo de imagen)
+ES: Five9 Omnicanal Consola de Agente
+EN: Five9 Omnichannel agent console
+
+026
+ES: <strong class="text-slate-900 font-bold">Five9 Omnichannel</strong> es una capacidad nativa de <strong class="text-slate-900 font-bold">Five9</strong> que unifica voz y canales digitales en un único entorno operativo, permitiendo atender al cliente con <strong class="text-slate-900 font-bold">contexto completo</strong> y <strong class="text-slate-900 font-bold">reglas inteligentes de enrutamiento</strong>.
+EN: <strong class="text-slate-900 font-bold">Five9 Omnichannel</strong> is a native capability of <strong class="text-slate-900 font-bold">Five9</strong> that unifies voice and digital channels in a single operating environment, so you can serve customers with <strong class="text-slate-900 font-bold">full context</strong> and <strong class="text-slate-900 font-bold">intelligent routing rules</strong>.
+
+027
+ES: No suma complejidad. <strong class="text-slate-900 font-bold">Ordena la operación y la hace medible.</strong>
+EN: It doesn't add complexity. <strong class="text-slate-900 font-bold">It brings order to the operation and makes it measurable.</strong>
+
+028
+ES: <span class="eyebrow">FLUJO OPERATIVO</span>
+EN: <span class="eyebrow">OPERATING FLOW</span>
+
+029
+ES: Cómo funciona la <span class="text-icqBlue">omnicanalidad de Five9</span>
+EN: How <span class="text-icqBlue">Five9 omnichannel works</span>
+
+030
+ES: Un solo modelo operativo para todos los canales
+EN: A single operating model for every channel
+
+031 (texto alternativo de imagen)
+ES: Bandeja unificada con voz, WhatsApp, chat, email y SMS en una sola consola
+EN: Unified inbox with voice, WhatsApp, chat, email, and SMS in one console
+
+032 (texto alternativo de imagen)
+ES: Recorrido del cliente entre canales sin perder el contexto
+EN: Customer journey across channels without losing context
+
+033 (texto alternativo de imagen)
+ES: Enrutamiento inteligente por prioridad, skills y disponibilidad del agente
+EN: Intelligent routing by priority, skills, and agent availability
+
+034 (texto alternativo de imagen)
+ES: Crecimiento de canales digitales con nivel de servicio estable
+EN: Digital channel growth with stable service levels
+
+035
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Centraliza todos los canales en una sola consola</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Centralizes every channel in a single console</span> </span>
+
+036
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Mantiene historial y contexto del cliente en cada interacción</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Keeps customer history and context in every interaction</span> </span>
+
+037
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Enruta contactos según prioridad, skills y disponibilidad</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Routes contacts by priority, skills, and availability</span> </span>
+
+038
+ES: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Permite escalar canales digitales sin perder control</span> </span>
+EN: <span class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span> <span class="flex-1"> <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Lets you scale digital channels without losing control</span> </span>
+
+039
+ES: El resultado: mejor experiencia del cliente y menor costo por contacto.
+EN: The result: a better customer experience and a lower cost per contact.
+
+040
+ES: <span>Conoce cómo funciona la omnicanalidad en tu industria</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>See how omnichannel works in your industry</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+041
+ES: <span class="eyebrow">CAPACIDADES CLAVE</span>
+EN: <span class="eyebrow">KEY CAPABILITIES</span>
+
+042
+ES: Capacidades clave de <span class="text-icqBlue">Five9 Omnicanal</span>
+EN: Key capabilities of <span class="text-icqBlue">Five9 Omnichannel</span>
+
+043
+ES: Diseñadas para eficiencia, no solo para atención
+EN: Designed for efficiency, not just for service
+
+044 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+045 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+046
+ES: Todos los canales, una sola operación
+EN: Every channel, one operation
+
+047
+ES: Omnicanalidad unificada: voz, chat, email, SMS y redes desde la misma consola.
+EN: Unified omnichannel: voice, chat, email, SMS, and social media from the same console.
+
+048
+ES: Autoservicio y agentes más efectivos
+EN: Self-service and more effective agents
+
+049
+ES: Agentes Virtuales Inteligentes &amp; Agent Assist para atención 24/7 y apoyo contextual en tiempo real.
+EN: Intelligent Virtual Agents &amp; Agent Assist for 24/7 service and real-time contextual support.
+
+050
+ES: El contacto correcto, al agente correcto
+EN: The right contact to the right agent
+
+051
+ES: Routing avanzado por skills, prioridad y contexto del cliente.
+EN: Advanced routing by skills, priority, and customer context.
+
+052
+ES: Contexto completo en cada interacción
+EN: Full context in every interaction
+
+053
+ES: Integración CRM nativa para una vista 360° del cliente.
+EN: Native CRM integration for a 360° view of the customer.
+
+054
+ES: Insights accionables desde cada conversación
+EN: Actionable insights from every conversation
+
+055
+ES: Analytics conversacional con speech &amp; interaction analytics.
+EN: Conversational analytics with speech &amp; interaction analytics.
+
+056
+ES: Control operativo en tiempo real
+EN: Real-time operational control
+
+057
+ES: KPIs consolidados: AHT, FCR, CSAT y adherence.
+EN: Consolidated KPIs: AHT, FCR, CSAT, and adherence.
+
+058
+ES: <span class="eyebrow text-icqBlue">EFICIENCIA OPERATIVA</span>
+EN: <span class="eyebrow text-icqBlue">OPERATIONAL EFFICIENCY</span>
+
+059
+ES: Problemas operativos que se eliminan <span class="text-icqBlue">con la Omnicanalidad</span>
+EN: Operational problems eliminated <span class="text-icqBlue">by omnichannel</span>
+
+060
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Experiencias inconsistentes entre canales</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Inconsistent experiences across channels</span>
+
+061
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Repetición de información por parte del cliente</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Customers having to repeat information</span>
+
+062
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">AHT elevado por falta de contexto</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">High AHT due to missing context</span>
+
+063
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Baja resolución en primer contacto</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Low first contact resolution</span>
+
+064
+ES: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Canales digitales subutilizados</span>
+EN: <span class="font-bold text-slate-100 text-sm sm:text-base leading-snug block">Underused digital channels</span>
+
+065
+ES: <span class="eyebrow"> IMPACTO DIRECTO </span>
+EN: <span class="eyebrow"> DIRECT IMPACT </span>
+
+066
+ES: Impacto directo <span class="text-icqBlue">en tu operación</span>
+EN: Direct impact <span class="text-icqBlue">on your operation</span>
+
+067
+ES: Operación
+EN: Operations
+
+068
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reducción del costo por contacto</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Lower cost per contact</span>
+
+069
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor productividad por agente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Higher productivity per agent</span>
+
+070
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Escalabilidad sin fricción operativa</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Scalability without operational friction</span>
+
+071
+ES: Experiencia del Cliente
+EN: Customer Experience
+
+072
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Interacciones coherentes en todos los canales</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Consistent interactions across every channel</span>
+
+073
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menores tiempos de respuesta</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Faster response times</span>
+
+074
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mejora sostenida de CSAT y FCR</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Sustained improvement in CSAT and FCR</span>
+
+075
+ES: Dirección e IT
+EN: Leadership &amp; IT
+
+076
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Visibilidad end-to-end del customer journey</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>End-to-end visibility into the customer journey</span>
+
+077
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Integraciones simplificadas</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Simplified integrations</span>
+
+078
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Control total de la operación</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Full control over the operation</span>
+
+079 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+080 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+081 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+082 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+083 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+084
+ES: <span>Conoce más impactos de Five9 Omnicanal</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>See more ways Five9 Omnichannel makes an impact</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+085
+ES: <span class="eyebrow"> RESULTADOS MEDIBLES </span>
+EN: <span class="eyebrow"> MEASURABLE RESULTS </span>
+
+086
+ES: Resultados de implementar <span class="text-icqBlue">Five9 Omnicanal</span>
+EN: Results of implementing <span class="text-icqBlue">Five9 Omnichannel</span>
+
+087
+ES: Five9 Omnichannel contribuye a:
+EN: Five9 Omnichannel helps deliver:
+
+088 (igual)
+ES: 10–25 %
+EN: 10–25 %
+
+089
+ES: menos AHT
+EN: lower AHT
+
+090
+ES: al eliminar reprocesos
+EN: by eliminating rework
+
+091
+ES: Mayor FCR
+EN: Higher FCR
+
+092
+ES: gracias al contexto unificado
+EN: thanks to unified context
+
+093
+ES: Mayor adopción de canales digitales
+EN: Greater adoption of digital channels
+
+094
+ES: reduciendo presión sobre la voz
+EN: reducing pressure on voice
+
+095
+ES: Mejor CSAT
+EN: Better CSAT
+
+096
+ES: con experiencias más simples
+EN: with simpler experiences
+
+097
+ES: Menor costo por contacto
+EN: Lower cost per contact
+
+098 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+099 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+100
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+101
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Omnicanalidad</span>
+EN: Frequently asked questions about <span class="text-icqBlue">Omnichannel</span>
+
+102
+ES: <span>¿Qué es Five9 Omnicanal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is Five9 Omnichannel?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+103
+ES: Five9 Omnicanal es la capacidad de Five9 que unifica voz y canales digitales en una sola plataforma para ofrecer experiencias conectadas y operaciones más eficientes.
+EN: Five9 Omnichannel is the Five9 capability that unifies voice and digital channels on a single platform to deliver connected experiences and more efficient operations.
+
+104
+ES: <span>¿Qué canales soporta Five9 Omnicanal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Which channels does Five9 Omnichannel support?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+105
+ES: Five9 permite gestionar voz, chat, email, SMS, redes sociales y otros canales digitales desde una sola consola.
+EN: Five9 lets you manage voice, chat, email, SMS, social media, and other digital channels from a single console.
+
+106
+ES: <span>¿Five9 Omnicanal incluye routing inteligente?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 Omnichannel include intelligent routing?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+107
+ES: Sí. Five9 utiliza routing basado en skills, prioridad, disponibilidad y contexto del cliente.
+EN: Yes. Five9 uses routing based on skills, priority, availability, and customer context.
+
+108
+ES: <span>¿Five9 Omnicanal se integra con CRM?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does Five9 Omnichannel integrate with CRMs?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+109
+ES: Sí. Five9 cuenta con integraciones nativas con Salesforce, HubSpot, Microsoft Dynamics, Odoo y otros sistemas empresariales.
+EN: Yes. Five9 offers native integrations with Salesforce, HubSpot, Microsoft Dynamics, Odoo, and other enterprise systems.
+
+110
+ES: <span>¿Qué beneficios ofrece una operación omnicanal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are the benefits of an omnichannel operation?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+111
+ES: Una estrategia omnicanal ayuda a reducir AHT, mejorar FCR, aumentar CSAT y ofrecer experiencias más consistentes entre canales.
+EN: An omnichannel strategy helps reduce AHT, improve FCR, increase CSAT, and deliver more consistent experiences across channels.
+
+112 (texto alternativo de imagen)
+ES: Five9 Omnicanal con ICQ24
+EN: Five9 Omnichannel with ICQ24
+
+113
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+114
+ES: Implementa Omnicanalidad en tu operación <span class="text-icqBlue">con ICQ24</span>
+EN: Bring omnichannel to your operation <span class="text-icqBlue">with ICQ24</span>
+
+115
+ES: En ICQ24 no solo habilitamos canales.
+EN: At ICQ24, we don't just enable channels.
+
+116
+ES: Diseñamos <strong style="color:#ffffff;font-weight:700">modelos omnicanal eficientes</strong> sobre Five9, alineando journeys, reglas de enrutamiento, integraciones y métricas operativas.
+EN: We design <strong style="color:#ffffff;font-weight:700">efficient omnichannel models</strong> on Five9, aligning journeys, routing rules, integrations, and operational metrics.
+
+117
+ES: El objetivo es claro: mejor CX, menor complejidad y costos bajo control.
+EN: The goal is clear: better CX, less complexity, and costs under control.
+
+118
+ES: <span>Agenda una demo personalizada</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Schedule a personalized demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>

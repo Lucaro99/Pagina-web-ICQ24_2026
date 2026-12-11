@@ -1,0 +1,917 @@
+<t name="¡Gracias por tu interés! | Casos de Uso ICQ24" t-name="website.thanks-caso-de-uso-ia-conversacional">
+  <t t-call="website.layout">
+    <div id="wrap" class="oe_structure">
+<style>
+      /* ICQ24: neutraliza los estilos base de Odoo solo dentro de esta página (no afecta menú ni footer) */
+      :where(#wrap) *, :where(#wrap) *::before, :where(#wrap) *::after { box-sizing: revert; }
+      :where(#wrap) h1, :where(#wrap) h2, :where(#wrap) h3, :where(#wrap) h4, :where(#wrap) h5, :where(#wrap) h6 { font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; color: revert; letter-spacing: revert; text-transform: revert; margin: revert; }
+      :where(#wrap) p, :where(#wrap) ul, :where(#wrap) ol, :where(#wrap) dl, :where(#wrap) dd, :where(#wrap) figure, :where(#wrap) blockquote, :where(#wrap) pre, :where(#wrap) address { margin: revert; }
+      :where(#wrap) ul, :where(#wrap) ol { padding-left: revert; list-style-type: revert; }
+      :where(#wrap) blockquote { padding: revert; font-style: revert; }
+      :where(#wrap) a, :where(#wrap) a:hover, :where(#wrap) a:focus { color: revert; text-decoration: revert; }
+      :where(#wrap) img, :where(#wrap) svg, :where(#wrap) video, :where(#wrap) canvas, :where(#wrap) iframe, :where(#wrap) audio { vertical-align: revert; }
+      :where(#wrap) button, :where(#wrap) input, :where(#wrap) select, :where(#wrap) optgroup, :where(#wrap) textarea { margin: revert; font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; letter-spacing: revert; text-transform: revert; border-radius: revert; color: revert; }
+      :where(#wrap) label { display: revert; }
+      :where(#wrap) header { font-size: revert; }
+      :where(#wrap) section { position: revert; }
+      :where(#wrap) iframe { border-width: 0; }
+      :where(#wrap) summary { display: revert; cursor: revert; }
+      :where(#wrap) small { font-size: revert; }
+      :where(#wrap) b, :where(#wrap) strong, :where(#wrap) dt, :where(#wrap) th { font-weight: revert; }
+      :where(#wrap) sub, :where(#wrap) sup { position: revert; font-size: revert; line-height: revert; vertical-align: revert; top: revert; bottom: revert; }
+      :where(#wrap) table { caption-side: revert; border-collapse: revert; }
+      :where(#wrap) th { text-align: revert; }
+      :where(#wrap) thead, :where(#wrap) tbody, :where(#wrap) tfoot, :where(#wrap) tr, :where(#wrap) td, :where(#wrap) th { border-color: revert; border-style: revert; border-width: revert; }
+      :where(#wrap) hr { margin: revert; color: revert; opacity: revert; }
+      :where(#wrap) code, :where(#wrap) pre, :where(#wrap) kbd, :where(#wrap) samp { font-family: revert; font-size: revert; color: revert; direction: revert; unicode-bidi: revert; }
+      :where(#wrap) fieldset, :where(#wrap) legend { min-width: revert; padding: revert; margin: revert; float: revert; width: revert; font-size: revert; line-height: revert; }
+</style>
+
+<style>
+/* Neutraliza clases de Bootstrap/Odoo con el mismo nombre */
+:where(#wrap) .btn-primary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+:where(#wrap) .btn-secondary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+</style>
+    
+    
+    
+    
+    
+
+    
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&amp;display=swap"
+      rel="stylesheet" />
+
+    
+    <script
+      src="https://kit.fontawesome.com/3f2f44a158.js"
+      crossorigin="anonymous"
+    ></script>
+
+    
+    <style>
+      /* ==========================================================================
+         DESIGN SYSTEM – ICQ24 / FIVE9 THEME (CSS Variables)
+         ========================================================================== */
+      :root {
+        --brand-primary: #0263e2;
+        --brand-primary-hover: #002d6d;
+        --brand-primary-light: #eff6ff;
+        --brand-primary-mid: #1d4ed8;
+        --navy: #0a192f;
+        --navy-dark: #0b132b;
+
+        --bg-white: #ffffff;
+        --bg-light: #f8fafc;
+        --bg-card: #ffffff;
+        --bg-dark: #0f172a;
+
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --text-light: #94a3b8;
+
+        --border-light: #e2e8f0;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: #1e293b !important;
+        background-color: #f8fafc;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        font-family: "Montserrat", sans-serif;
+        letter-spacing: -0.02em;
+      }
+
+      .gradient-hero {
+        background: linear-gradient(
+          rgba(255, 255, 255, 0.92),
+          rgba(255, 255, 255, 0.97)
+        );
+      }
+
+      .gradient-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 60% at 50% 0%,
+          rgba(2, 99, 226, 0.09) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #475569 !important;
+        margin-bottom: 12px !important;
+        letter-spacing: 0.12em;
+      }
+      .eyebrow span {
+        width: 12px;
+        height: 2px;
+        background-color: #0263e2;
+        display: inline-block;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px !important;
+        padding: 14px 28px !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 15px;
+        border-radius: 9999px;
+        cursor: pointer;
+        background: #0263e2;
+        color: #ffffff !important;
+        border: 2px solid transparent !important;
+        text-decoration: none;
+        transition:
+          transform 0.25s ease,
+          box-shadow 0.25s ease,
+          background-color 0.25s ease;
+      }
+
+      .btn-primary:hover {
+        background: #002d6d;
+        transform: translateY(-2px);
+        box-shadow: 0 12px 24px -4px rgba(2, 99, 226, 0.35) !important;
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 12px 24px !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 9999px;
+        cursor: pointer;
+        background: transparent;
+        color: #0263e2 !important;
+        border: 2px solid #0263e2 !important;
+        text-decoration: none;
+        transition: all 0.25s ease;
+      }
+
+      .btn-secondary:hover {
+        background: #0263e2;
+        color: #ffffff !important;
+        transform: translateY(-2px);
+      }
+
+      .thankyou-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0 !important;
+        border-radius: 24px;
+        box-shadow: 0 20px 40px -15px rgba(2, 99, 226, 0.08) !important;
+      }
+    </style>
+  
+<style>
+/* Tailwind 3.4.17 compilado para esta página (sin CDN). Base limitada a #wrap. */
+:where(#wrap) *, :where(#wrap) ::before, :where(#wrap) ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) ::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) *,
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  --tw-content: '';
+}
+:where(#wrap) {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+     tab-size: 4;
+  font-family: Montserrat, sans-serif;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(#wrap) hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+:where(#wrap) abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+:where(#wrap) a {
+  color: inherit;
+  text-decoration: inherit;
+}
+:where(#wrap) b,
+:where(#wrap) strong {
+  font-weight: bolder;
+}
+:where(#wrap) code,
+:where(#wrap) kbd,
+:where(#wrap) samp,
+:where(#wrap) pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+:where(#wrap) small {
+  font-size: 80%;
+}
+:where(#wrap) sub,
+:where(#wrap) sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:where(#wrap) sub {
+  bottom: -0.25em;
+}
+:where(#wrap) sup {
+  top: -0.5em;
+}
+:where(#wrap) table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:where(#wrap) button,
+:where(#wrap) input,
+:where(#wrap) optgroup,
+:where(#wrap) select,
+:where(#wrap) textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) button,
+:where(#wrap) select {
+  text-transform: none;
+}
+:where(#wrap) button,
+:where(#wrap) input:where([type='button']),
+:where(#wrap) input:where([type='reset']),
+:where(#wrap) input:where([type='submit']) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+:where(#wrap) :-moz-focusring {
+  outline: auto;
+}
+:where(#wrap) :-moz-ui-invalid {
+  box-shadow: none;
+}
+:where(#wrap) progress {
+  vertical-align: baseline;
+}
+:where(#wrap) ::-webkit-inner-spin-button,
+:where(#wrap) ::-webkit-outer-spin-button {
+  height: auto;
+}
+:where(#wrap) [type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+:where(#wrap) ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+:where(#wrap) ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+:where(#wrap) summary {
+  display: list-item;
+}
+:where(#wrap) blockquote,
+:where(#wrap) dl,
+:where(#wrap) dd,
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6,
+:where(#wrap) hr,
+:where(#wrap) figure,
+:where(#wrap) p,
+:where(#wrap) pre {
+  margin: 0;
+}
+:where(#wrap) fieldset {
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) legend {
+  padding: 0;
+}
+:where(#wrap) ol,
+:where(#wrap) ul,
+:where(#wrap) menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) dialog {
+  padding: 0;
+}
+:where(#wrap) textarea {
+  resize: vertical;
+}
+:where(#wrap) input::-moz-placeholder, :where(#wrap) textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) input::placeholder,
+:where(#wrap) textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) button,
+:where(#wrap) [role="button"] {
+  cursor: pointer;
+}
+:where(#wrap) :disabled {
+  cursor: default;
+}
+:where(#wrap) img,
+:where(#wrap) svg,
+:where(#wrap) video,
+:where(#wrap) canvas,
+:where(#wrap) audio,
+:where(#wrap) iframe,
+:where(#wrap) embed,
+:where(#wrap) object {
+  display: block;
+  vertical-align: middle;
+}
+:where(#wrap) img,
+:where(#wrap) video {
+  max-width: 100%;
+  height: auto;
+}
+:where(#wrap) [hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.absolute {
+  position: absolute
+}
+.relative {
+  position: relative
+}
+.inset-0 {
+  inset: 0px
+}
+.left-4 {
+  left: 1rem
+}
+.top-4 {
+  top: 1rem
+}
+.z-10 {
+  z-index: 10
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important
+}
+.mt-8 {
+  margin-top: 2rem !important
+}
+.flex {
+  display: flex
+}
+.grid {
+  display: grid
+}
+.h-64 {
+  height: 16rem
+}
+.h-full {
+  height: 100%
+}
+.min-h-\[260px\] {
+  min-height: 260px
+}
+.min-h-screen {
+  min-height: 100vh
+}
+.w-full {
+  width: 100%
+}
+.max-w-6xl {
+  max-width: 72rem
+}
+.flex-grow {
+  flex-grow: 1
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+.flex-col {
+  flex-direction: column
+}
+.items-center {
+  align-items: center
+}
+.items-stretch {
+  align-items: stretch
+}
+.justify-center {
+  justify-content: center
+}
+.justify-between {
+  justify-content: space-between
+}
+.gap-3 {
+  gap: 0.75rem !important
+}
+.gap-4 {
+  gap: 1rem !important
+}
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse)) !important
+}
+.overflow-hidden {
+  overflow: hidden !important
+}
+.scroll-smooth {
+  scroll-behavior: smooth
+}
+.rounded-full {
+  border-radius: 9999px
+}
+.rounded-xl {
+  border-radius: 0.75rem
+}
+.border {
+  border-width: 1px !important
+}
+.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1)) !important
+}
+.bg-icqBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1))
+}
+.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1))
+}
+.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1))
+}
+.bg-gradient-to-t {
+  background-image: linear-gradient(to top, var(--tw-gradient-stops))
+}
+.from-slate-900\/60 {
+  --tw-gradient-from: rgb(15 23 42 / 0.6) var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(15 23 42 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+.via-transparent {
+  --tw-gradient-to: rgb(0 0 0 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), transparent var(--tw-gradient-via-position), var(--tw-gradient-to)
+}
+.to-transparent {
+  --tw-gradient-to: transparent var(--tw-gradient-to-position)
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+.p-4 {
+  padding: 1rem !important
+}
+.p-6 {
+  padding: 1.5rem !important
+}
+.px-3\.5 {
+  padding-left: 0.875rem !important;
+  padding-right: 0.875rem !important
+}
+.px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.py-1\.5 {
+  padding-top: 0.375rem !important;
+  padding-bottom: 0.375rem !important
+}
+.py-12 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important
+}
+.pt-2 {
+  padding-top: 0.5rem !important
+}
+.text-center {
+  text-align: center !important
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+.font-black {
+  font-weight: 900
+}
+.font-bold {
+  font-weight: 700
+}
+.font-medium {
+  font-weight: 500
+}
+.font-semibold {
+  font-weight: 600
+}
+.uppercase {
+  text-transform: uppercase
+}
+.leading-relaxed {
+  line-height: 1.625
+}
+.leading-tight {
+  line-height: 1.25
+}
+.text-icqBlue {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1)) !important
+}
+.text-icqGreen {
+  --tw-text-opacity: 1;
+  color: rgb(59 147 93 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1)) !important
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+@media (min-width: 640px) {
+  .sm\:flex-row {
+    flex-direction: row
+  }
+  .sm\:items-center {
+    align-items: center
+  }
+  .sm\:p-10 {
+    padding: 2.5rem !important
+  }
+  .sm\:px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem
+  }
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem
+  }
+}
+@media (min-width: 768px) {
+  .md\:col-span-5 {
+    grid-column: span 5 / span 5
+  }
+  .md\:col-span-7 {
+    grid-column: span 7 / span 7
+  }
+  .md\:hidden {
+    display: none
+  }
+  .md\:h-full {
+    height: 100%
+  }
+  .md\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr))
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:px-8 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important
+  }
+}
+</style>
+
+
+<div class="icq24-page min-h-screen flex flex-col justify-between">
+    <main
+      class="flex-grow flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8 gradient-hero relative overflow-hidden">
+      <div class="max-w-6xl w-full mx-auto z-10">
+        
+        <div class="thankyou-card overflow-hidden">
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center">
+            
+            <div
+              class="md:col-span-5 relative h-64 md:h-full min-h-[260px] bg-slate-100 overflow-hidden">
+              <img
+                src="https://www.icq24.com/web/image/38204-403649c2/Portada%20CU_Agradecimiento_1.webp"
+                alt="Agentes Virtuales Inteligentes para Ventas"
+                width="600"
+                height="400"
+                class="w-full h-full object-cover" />
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent md:hidden"></div>
+              <span
+                class="absolute top-4 left-4 bg-icqBlue text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-md">
+                Agentes Virtuales
+              </span>
+            </div>
+
+            
+            <div class="md:col-span-7 p-6 sm:p-10 space-y-6">
+              
+              <div>
+                <span class="eyebrow">
+                  <span></span> ¡Solicitud Completada con Éxito!
+                </span>
+              </div>
+
+              
+              <h1
+                class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">
+                ¡Gracias por solicitar el Caso de Uso de
+                <span class="text-icqBlue">Agentes Virtuales Inteligentes!</span
+                >
+              </h1>
+
+              
+              <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+                Hemos preparado <strong style="color:#0f172a;font-weight:700">el documento completo</strong> para que descubras cómo <strong style="color:#0f172a;font-weight:700">la
+                IA conversacional</strong> está transformando las operaciones
+                comerciales: prospectando, calificando y convirtiendo 24/7. Haz
+                clic en el botón a continuación para descargar el documento
+                inmediatamente.
+              </p>
+
+              
+              <div
+                class="bg-slate-50 border border-slate-100 rounded-xl p-4 space-y-2">
+                <div
+                  class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-slate-700">
+                  <i
+                    class="fa-solid fa-circle-check text-icqGreen text-base"></i>
+                  <span>Documento en formato digital PDF disponible de
+                    inmediato.</span
+                  >
+                </div>
+                <div
+                  class="flex items-center gap-3 text-xs sm:text-sm font-semibold text-slate-700">
+                  <i
+                    class="fa-solid fa-circle-check text-icqGreen text-base"></i>
+                  <span>Modelos de implementación y métricas de conversión.</span
+                  >
+                </div>
+              </div>
+
+              
+              <div
+                class="pt-2 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center">
+                
+                <a
+                  href="https://drive.google.com/uc?export=download&amp;id=1f7RYP_6CHw3N5YdsWvecWjuGFKUNCPNB"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-primary shadow-lg">
+                  <i class="fa-solid fa-file-arrow-down text-lg"></i>
+                  Descargar Caso de Uso
+                </a>
+
+                
+                <a
+                  href="https://www.icq24.com/casos-de-uso"
+                  class="btn-secondary">
+                  <i class="fa-solid fa-arrow-left"></i>
+                  Ver más Casos de Uso
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        
+        <div class="text-center mt-8 text-xs text-slate-500 font-medium">
+          © 2026 ICQ24. Todos los derechos reservados. | Operaciones
+          Inteligentes y Contact Center Cloud
+        </div>
+      </div>
+    </main>
+  </div>
+    </div>
+  </t>
+</t>

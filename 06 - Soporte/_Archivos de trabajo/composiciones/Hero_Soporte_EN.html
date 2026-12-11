@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>Hero_Soporte_EN</title>
+<!-- Hero de la página de Soporte: pantalla del portal DE FRENTE (antes iba inclinada en 3D) con el equipo delante.
+     Render: sh render.sh Hero_Soporte 1400 1100  (render.sh está en 02 - Soluciones/_Archivos de trabajo/composiciones)
+     Foto: fotos/personas_soporte_limpio.png = "Assets/Personas soporte.png" sin los gráficos de dona que traía pegados. -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="../../../02 - Soluciones/_Archivos de trabajo/composiciones/base.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+<style>
+  .win { position:absolute; z-index:1; left:110px; top:30px; width:1260px; height:810px; background:#fff; border:2px solid rgba(2,99,226,.14); border-radius:36px; overflow:hidden;
+         box-shadow:0 30px 80px rgba(2,99,226,.16), 0 4px 14px rgba(15,23,42,.05); }
+  .bar { height:78px; display:flex; align-items:center; justify-content:space-between; padding:0 30px 0 26px; border-bottom:2px solid #eef2f7; }
+  .brand { display:flex; align-items:center; gap:14px; font-size:22px; font-weight:800; letter-spacing:-.01em; }
+  .brand i { color:var(--blue); font-size:26px; }
+  .tools { display:flex; gap:14px; }
+  .tools span { position:relative; width:50px; height:50px; border-radius:14px; border:2px solid #e8eef7; display:flex; align-items:center; justify-content:center; color:#334155; font-size:20px; }
+  .tools .dot::after { content:""; position:absolute; top:9px; right:10px; width:10px; height:10px; border-radius:50%; background:var(--blue); border:2px solid #fff; }
+  .body { display:grid; grid-template-columns:84px 1fr; height:calc(100% - 78px); }
+  .side { background:#f8fafc; border-right:2px solid #eef2f7; display:flex; flex-direction:column; align-items:center; gap:26px; padding-top:28px; color:#94a3b8; font-size:21px; }
+  .side .on { width:50px; height:50px; border-radius:14px; background:var(--blue); color:#fff; display:flex; align-items:center; justify-content:center; box-shadow:0 6px 16px rgba(2,99,226,.4); }
+  .main { padding:26px 28px; display:grid; grid-template-columns:1fr 1fr 1.25fr; grid-template-rows:auto 1fr; gap:22px; background:#fbfcfe; }
+  .pn { background:#fff; border:2px solid #e8eef7; border-radius:22px; padding:20px 22px; }
+  .pn h5 { font-size:17px; font-weight:700; color:var(--muted); display:flex; align-items:center; justify-content:space-between; }
+  .big { font-size:46px; font-weight:800; letter-spacing:-.03em; margin-top:6px; }
+  .big small { font-size:16px; font-weight:700; color:#1f7a45; margin-left:8px; letter-spacing:0; }
+  .donut { width:118px; height:118px; border-radius:50%; background:conic-gradient(var(--green) 0 96%, #e8eef7 96% 100%); display:flex; align-items:center; justify-content:center; margin:10px auto 0; }
+  .donut b { width:88px; height:88px; border-radius:50%; background:#fff; display:flex; align-items:center; justify-content:center; font-size:26px; font-weight:800; }
+  .req { grid-column:3; grid-row:1 / span 2; }
+  .row { display:flex; align-items:center; gap:14px; padding:15px 0; border-bottom:2px solid #f1f5f9; }
+  .row:last-child { border-bottom:0; }
+  .av { width:44px; height:44px; border-radius:50%; background:var(--blue-light); color:var(--blue); display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0; }
+  .row .tx { flex:1; min-width:0; }
+  .row .tx b { display:block; font-size:17px; font-weight:700; }
+  .row .tx .skeleton { height:10px; margin-top:8px; }
+  .st { font-size:13px; font-weight:700; padding:6px 12px; border-radius:99px; white-space:nowrap; }
+  .st.p { background:#eff6ff; color:var(--blue); } .st.ok { background:var(--green-bg); color:#1f7a45; } .st.w { background:#fff6e0; color:#a16a00; }
+  .float { padding:22px 26px; border-radius:30px; display:flex; align-items:center; gap:18px; }
+  .float .t-title { font-size:24px; } .float .t-sub { font-size:18px; }
+</style>
+</head>
+<body>
+<div class="canvas" style="width:1400px;height:1100px">
+
+  <!-- Pantalla del portal, de frente -->
+  <div class="win">
+    <div class="bar">
+      <div class="brand"><i class="fa-solid fa-headset"></i> ICQ24 Support</div>
+      <div class="tools"><span class="dot"><i class="fa-regular fa-bell"></i></span><span><i class="fa-regular fa-user"></i></span><span><i class="fa-solid fa-ellipsis"></i></span></div>
+    </div>
+    <div class="body">
+      <div class="side">
+        <span class="on"><i class="fa-solid fa-house"></i></span>
+        <i class="fa-solid fa-ticket"></i><i class="fa-regular fa-comments"></i><i class="fa-solid fa-users"></i><i class="fa-solid fa-book-open"></i>
+      </div>
+      <div class="main">
+        <div class="pn">
+          <h5>Open tickets <i class="fa-solid fa-ticket" style="color:var(--blue)"></i></h5>
+          <div class="big">12<small>▼ 4 today</small></div>
+          <div class="skeleton" style="width:90%;margin-top:14px;height:12px"></div>
+          <div class="skeleton" style="width:64%;margin-top:10px;height:12px"></div>
+        </div>
+        <div class="pn" style="text-align:center">
+          <h5 style="justify-content:center">SLA met</h5>
+          <div class="donut"><b>96%</b></div>
+        </div>
+        <div class="pn req">
+          <h5>My requests <span class="pill-ui">Today</span></h5>
+          <div class="row"><span class="av"><i class="fa-solid fa-key"></i></span><div class="tx"><b>System access</b><div class="skeleton" style="width:70%"></div></div><span class="st p">In progress</span></div>
+          <div class="row"><span class="av"><i class="fa-solid fa-file-lines"></i></span><div class="tx"><b>Report error</b><div class="skeleton" style="width:58%"></div></div><span class="st ok">Resolved</span></div>
+          <div class="row"><span class="av"><i class="fa-solid fa-circle-info"></i></span><div class="tx"><b>Information request</b><div class="skeleton" style="width:64%"></div></div><span class="st w">On hold</span></div>
+          <div class="row"><span class="av"><i class="fa-solid fa-gear"></i></span><div class="tx"><b>User setup</b><div class="skeleton" style="width:50%"></div></div><span class="st ok">Resolved</span></div>
+          <div class="row"><span class="av"><i class="fa-solid fa-plug"></i></span><div class="tx"><b>CRM integration</b><div class="skeleton" style="width:60%"></div></div><span class="st p">In progress</span></div>
+        </div>
+        <div class="pn" style="grid-column:1 / span 2">
+          <h5>Response time <span class="legend"><span><i style="background:var(--blue)"></i>This month</span></span></h5>
+          <svg width="100%" height="170" viewBox="0 0 640 170" preserveAspectRatio="none" style="margin-top:8px">
+            <defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0263e2" stop-opacity=".22"/><stop offset="1" stop-color="#0263e2" stop-opacity="0"/></linearGradient></defs>
+            <path d="M0 140 C 80 130 120 100 190 108 S 300 70 370 78 S 500 30 640 22 L640 170 L0 170 Z" fill="url(#a)"/>
+            <path d="M0 140 C 80 130 120 100 190 108 S 300 70 370 78 S 500 30 640 22" fill="none" stroke="#0263e2" stroke-width="4"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Equipo de soporte -->
+  <img class="person" src="fotos/personas_soporte_limpio.png" style="left:150px;top:460px;width:900px;--fade-start:84%;--fade-end:100%" alt="" />
+
+  <!-- Tarjeta flotante -->
+  <div class="card float" style="left:990px;top:880px;width:400px">
+    <div class="check" style="width:56px;height:56px;font-size:26px"><i class="fa-solid fa-check"></i></div>
+    <div><div class="t-title">Ticket resolved</div><div class="t-sub">Within SLA</div></div>
+  </div>
+</div>
+</body>
+</html>

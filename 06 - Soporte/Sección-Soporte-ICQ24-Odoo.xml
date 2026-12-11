@@ -1,0 +1,3735 @@
+<t name="Soporte" t-name="website.soporte">
+  <t t-call="website.layout">
+    <div id="wrap" class="oe_structure">
+<style>
+      /* ICQ24: neutraliza los estilos base de Odoo solo dentro de esta página (no afecta menú ni footer) */
+      :where(#wrap) *, :where(#wrap) *::before, :where(#wrap) *::after { box-sizing: revert; }
+      :where(#wrap) h1, :where(#wrap) h2, :where(#wrap) h3, :where(#wrap) h4, :where(#wrap) h5, :where(#wrap) h6 { font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; color: revert; letter-spacing: revert; text-transform: revert; margin: revert; }
+      :where(#wrap) p, :where(#wrap) ul, :where(#wrap) ol, :where(#wrap) dl, :where(#wrap) dd, :where(#wrap) figure, :where(#wrap) blockquote, :where(#wrap) pre, :where(#wrap) address { margin: revert; }
+      :where(#wrap) ul, :where(#wrap) ol { padding-left: revert; list-style-type: revert; }
+      :where(#wrap) blockquote { padding: revert; font-style: revert; }
+      :where(#wrap) a, :where(#wrap) a:hover, :where(#wrap) a:focus { color: revert; text-decoration: revert; }
+      :where(#wrap) img, :where(#wrap) svg, :where(#wrap) video, :where(#wrap) canvas, :where(#wrap) iframe, :where(#wrap) audio { vertical-align: revert; }
+      :where(#wrap) button, :where(#wrap) input, :where(#wrap) select, :where(#wrap) optgroup, :where(#wrap) textarea { margin: revert; font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; letter-spacing: revert; text-transform: revert; border-radius: revert; color: revert; }
+      :where(#wrap) label { display: revert; }
+      :where(#wrap) header { font-size: revert; }
+      :where(#wrap) section { position: revert; }
+      :where(#wrap) iframe { border-width: 0; }
+      :where(#wrap) summary { display: revert; cursor: revert; }
+      :where(#wrap) small { font-size: revert; }
+      :where(#wrap) b, :where(#wrap) strong, :where(#wrap) dt, :where(#wrap) th { font-weight: revert; }
+      :where(#wrap) sub, :where(#wrap) sup { position: revert; font-size: revert; line-height: revert; vertical-align: revert; top: revert; bottom: revert; }
+      :where(#wrap) table { caption-side: revert; border-collapse: revert; }
+      :where(#wrap) th { text-align: revert; }
+      :where(#wrap) thead, :where(#wrap) tbody, :where(#wrap) tfoot, :where(#wrap) tr, :where(#wrap) td, :where(#wrap) th { border-color: #e5e7eb; border-style: solid; border-width: 0; }
+      :where(#wrap) hr { margin: revert; color: revert; opacity: revert; }
+      :where(#wrap) code, :where(#wrap) pre, :where(#wrap) kbd, :where(#wrap) samp { font-family: revert; font-size: revert; color: revert; direction: revert; unicode-bidi: revert; }
+      :where(#wrap) fieldset, :where(#wrap) legend { min-width: revert; padding: revert; margin: revert; float: revert; width: revert; font-size: revert; line-height: revert; }
+</style>
+
+<style>
+/* Neutraliza clases de Bootstrap/Odoo con el mismo nombre */
+:where(#wrap) .btn-primary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+:where(#wrap) .btn-secondary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+:where(#wrap) .bg-white { color: inherit; }
+:where(#wrap) .bg-black { color: inherit; }
+</style>
+    
+    
+    
+    
+    
+
+    
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&amp;display=swap"
+      rel="stylesheet" />
+
+    
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+      integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer" />
+
+    
+    <style>
+      /* ==========================================================================
+         DESIGN SYSTEM – ICQ24 / FIVE9 THEME (CSS Variables)
+         ========================================================================== */
+      :root {
+        --brand-primary: #0263e2;
+        --brand-primary-hover: #002d6d;
+        --brand-primary-light: #eff6ff;
+        --brand-primary-mid: #1d4ed8;
+        --navy: #0a192f;
+        --navy-dark: #0b132b;
+        --yellow: #f0ad0f;
+        --yellow-bg: #fef6e4;
+        --red: #ed3d2e;
+        --green: #3b935d;
+        --green-bg: #e8f5ee;
+
+        --bg-white: #ffffff;
+        --bg-light: #f8fafc;
+        --bg-card: #f9fafb;
+        --bg-dark: #0f172a;
+        --bg-dark-elevated: #1e293b;
+
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --text-light: #94a3b8;
+        --text-inverse: #ffffff;
+
+        --border-light: #e2e8f0;
+        --border-dark: #334155;
+
+        --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        --shadow-md:
+          0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+        --shadow-lg:
+          0 10px 25px -3px rgba(0, 0, 0, 0.07),
+          0 4px 6px -2px rgba(0, 0, 0, 0.04);
+        --shadow-xl:
+          0 20px 40px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        --shadow-card: 0 4px 20px rgba(2, 99, 226, 0.1);
+
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 20px;
+        --radius-xl: 28px;
+        --radius-pill: 9999px;
+
+        --space-2: 8px;
+        --space-3: 12px;
+        --space-4: 16px;
+        --space-6: 24px;
+        --space-8: 32px;
+        --space-12: 48px;
+        --space-16: 64px;
+        --space-24: 96px;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: #1e293b !important;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      .gradient-hero {
+        background: linear-gradient(
+          rgba(255, 255, 255, 0.9),
+          rgba(255, 255, 255, 0.95)
+        );
+      }
+      .gradient-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 60% at 50% 0%,
+          rgba(2, 99, 226, 0.08) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+      .custom-shadow {
+        box-shadow: 0 4px 20px rgba(2, 99, 226, 0.1) !important;
+      }
+      .grid-lines {
+        background-size: 24px 24px;
+        background-image:
+          linear-gradient(to right, rgba(0, 0, 0, 0.03) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(0, 0, 0, 0.03) 1px, transparent 1px);
+      }
+      .retos-impact {
+        background: var(--bg-dark);
+        padding: 24px 20px !important;
+        text-align: center !important;
+        margin-top: 50px !important;
+        margin: 0 auto !important;
+      }
+      @media (min-width: 640px) {
+        .retos-impact {
+          padding: 28px 40px !important;
+        }
+      }
+      @media (min-width: 1024px) {
+        .retos-impact {
+          padding: 30px 100px !important;
+        }
+      }
+      .retos-impact p {
+        font-family: "Montserrat", sans-serif !important;
+        font-size: 15px;
+        color: var(--text-inverse) !important;
+        line-height: 1.5;
+        max-width: 860px;
+        margin: 0 auto !important;
+      }
+      @media (min-width: 640px) {
+        .retos-impact p {
+          font-size: 17px;
+          line-height: 1.6;
+        }
+      }
+      @media (min-width: 1024px) {
+        .retos-impact p {
+          font-size: 20px;
+          line-height: 1.65;
+        }
+      }
+      .retos-impact p strong {
+        color: var(--text-inverse) !important;
+      }
+      /* Five9 Shared Components */
+      .eyebrow,
+      .hero-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #475569 !important;
+        margin-bottom: 20px !important;
+      }
+      .hero-eyebrow {
+        letter-spacing: 0.14em;
+      }
+      .eyebrow {
+        letter-spacing: 0.12em;
+        margin-bottom: 14px !important;
+      }
+      .card-category {
+        display: inline-block;
+        font-size: 11px;
+        font-weight: 600;
+        color: #94a3b8 !important;
+        letter-spacing: 0.1em;
+        margin-bottom: 16px !important;
+        text-transform: uppercase;
+      }
+      .btn-primary,
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 14px 32px !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 9999px;
+        cursor: pointer !important;
+        border: 2px solid transparent !important;
+        text-decoration: none;
+        transition:
+          transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          box-shadow 0.3s ease,
+          background-color 0.3s ease,
+          color 0.3s ease,
+          border-color 0.3s ease;
+        text-align: center !important;
+      }
+      .btn-primary {
+        background: #0263e2;
+        color: #ffffff !important;
+      }
+      .btn-primary:hover {
+        background: #002d6d;
+        transform: translateY(-2px);
+        box-shadow:
+          0 10px 25px -3px rgba(0, 0, 0, 0.07),
+          0 4px 6px -2px rgba(0, 0, 0, 0.04) !important;
+      }
+      .btn-secondary {
+        background: transparent;
+        color: #1e293b !important;
+        border-color: #e2e8f0 !important;
+      }
+      .btn-secondary:hover {
+        border-color: #0263e2 !important;
+        color: #0263e2 !important;
+        background: #eff6ff;
+        transform: translateY(-2px);
+      }
+      .faqs-section {
+        padding: 75px 0 !important;
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.6),
+            rgba(255, 255, 255, 0.5)
+          ),
+          url("https://www.icq24.com/web/image/37691-5879228f/Background.webp");
+
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      }
+      summary::-webkit-details-marker {
+        display: none;
+      }
+
+      /* Transición suave para el acordeón principal y preguntas */
+      .faq-main-content,
+      .faq-item-content {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition:
+          grid-template-rows 0.4s ease-in-out,
+          opacity 0.4s ease-in-out;
+        opacity: 0;
+      }
+      details[open] > .faq-main-content,
+      details[open] > .faq-item-content {
+        grid-template-rows: 1fr;
+        opacity: 1;
+      }
+      .faq-main-content-inner,
+      .faq-item-content-inner {
+        overflow: hidden !important;
+      }
+      .five9-card-hover {
+        transition:
+          transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          box-shadow 0.3s ease,
+          border-color 0.3s ease;
+      }
+      .five9-card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(2, 99, 226, 0.08) !important;
+        border-color: rgba(2, 99, 226, 0.2) !important;
+      }
+      .experience-carousel {
+        --experience-carousel-gap: 24px;
+        align-self: stretch;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 100%;
+      }
+      .experience-carousel__viewport {
+        display: flex;
+        align-items: stretch;
+        flex: 1;
+        overflow: hidden !important;
+      }
+      .experience-carousel__track {
+        width: 100%;
+        min-height: 100%;
+        display: flex;
+        gap: var(--experience-carousel-gap) !important;
+        align-items: stretch;
+        overflow-x: auto !important;
+        scroll-behavior: smooth;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        padding: 4px 2px 16px !important;
+      }
+      .experience-carousel__track::-webkit-scrollbar {
+        display: none;
+      }
+      .experience-carousel__slide {
+        flex: 0 0 100%;
+        height: 100% !important;
+        min-height: 320px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center !important;
+        scroll-snap-align: start;
+      }
+      .experience-carousel__slide h3,
+      .experience-carousel__slide p {
+        width: 100%;
+        max-width: 300px;
+        margin-left: auto !important;
+        margin-right: auto !important;
+      }
+      .experience-carousel__controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 14px !important;
+        margin-top: 14px !important;
+      }
+      .experience-carousel__button {
+        width: 44px;
+        height: 44px !important;
+        border-radius: 9999px;
+        border: 1px solid #e2e8f0 !important;
+        background: #ffffff;
+        color: #0263e2 !important;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 8px 20px rgba(2, 99, 226, 0.08) !important;
+        transition:
+          background-color 0.2s ease,
+          color 0.2s ease,
+          border-color 0.2s ease,
+          transform 0.2s ease;
+      }
+      .experience-carousel__button:hover,
+      .experience-carousel__button:focus-visible {
+        background: #0263e2;
+        border-color: #0263e2 !important;
+        color: #ffffff !important;
+        transform: translateY(-1px);
+        outline: none;
+      }
+      .experience-carousel__button:disabled {
+        opacity: 0.45;
+        cursor: not-allowed !important;
+        transform: none;
+      }
+      .experience-carousel__button:disabled:hover {
+        background: #ffffff;
+        border-color: #e2e8f0 !important;
+        color: #0263e2 !important;
+      }
+      .experience-carousel__dots {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+      }
+      .experience-carousel__dot {
+        width: 8px;
+        height: 8px !important;
+        border-radius: 9999px;
+        border: 0 !important;
+        background: #cbd5e1;
+        cursor: pointer !important;
+        padding: 0 !important;
+        transition:
+          width 0.2s ease,
+          background-color 0.2s ease;
+      }
+      .experience-carousel__dot:focus-visible {
+        outline: 2px solid #0263e2;
+        outline-offset: 3px;
+      }
+      .experience-carousel__dot.is-active {
+        width: 24px;
+        background: #0263e2;
+      }
+      @media (min-width: 640px) {
+        .experience-carousel__slide {
+          flex-basis: calc((100% - var(--experience-carousel-gap)) / 2);
+        }
+      }
+      @media (min-width: 1024px) {
+        #experiencia > .grid {
+          min-height: 430px;
+        }
+      }
+
+      /* ==========================================================================
+         CAROUSEL INFINITO DIFERENCIAL (CARDS COMPLETAS)
+         ========================================================================== */
+      .infinite-carousel {
+        width: 100%;
+        overflow: hidden !important;
+        padding: 20px 0 !important;
+        position: relative;
+      }
+      /* Máscaras de gradiente para difuminar los bordes (reducidas en móvil para evitar tapar texto) */
+      .infinite-carousel::before,
+      .infinite-carousel::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        width: 24px; /* Difuminado sutil en móvil para no perder información */
+        height: 100% !important;
+        z-index: 2;
+        pointer-events: none;
+      }
+      .infinite-carousel::before {
+        left: 0;
+        background: linear-gradient(to right, #ffffff 10%, transparent);
+      }
+      .infinite-carousel::after {
+        right: 0;
+        background: linear-gradient(to left, #ffffff 10%, transparent);
+      }
+      @media (min-width: 640px) {
+        .infinite-carousel::before,
+        .infinite-carousel::after {
+          width: 60px;
+        }
+      }
+      @media (min-width: 1024px) {
+        .infinite-carousel::before,
+        .infinite-carousel::after {
+          width: 100px;
+        }
+      }
+
+      .carousel-track {
+        display: flex;
+        gap: 16px !important;
+        width: max-content;
+        /* Velocidad más lenta y suave en móvil (65s) para facilitar la lectura */
+        animation: infinite-scroll 65s linear infinite;
+      }
+      @media (min-width: 768px) {
+        .carousel-track {
+          gap: 24px !important;
+          animation-duration: 50s;
+        }
+      }
+      /* Se pausa al poner el mouse encima o al tocar en móvil */
+      .carousel-track:hover,
+      .carousel-track:active {
+        animation-play-state: paused;
+      }
+
+      @keyframes infinite-scroll {
+        0% {
+          transform: translateX(0);
+        }
+        /* Traslada exactamente la mitad del ancho del contenedor */
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .carousel-card-full {
+        width: min(
+          290px,
+          80vw
+        ); /* Ajuste dinámico en móvil para no desbordar */
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        background: #ffffff;
+        border: 1px solid rgba(226, 232, 240, 0.8) !important;
+        padding: 20px !important;
+        border-radius: 16px;
+        box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05) !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: default !important;
+        flex-shrink: 0 !important;
+      }
+      @media (min-width: 640px) {
+        .carousel-card-full {
+          width: 320px;
+          padding: 24px !important;
+        }
+      }
+      .carousel-card-full:hover {
+        border-color: rgba(2, 99, 226, 0.2) !important;
+        box-shadow: 0 12px 24px rgba(2, 99, 226, 0.08) !important;
+        transform: translateY(-4px);
+      }
+      .experience-carousel__viewport {
+        overflow: hidden !important;
+        width: 100%;
+      }
+      .experience-carousel__track {
+        display: flex;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 1.5rem !important;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+      }
+      .experience-carousel__track::-webkit-scrollbar {
+        display: none;
+      }
+      .experience-carousel__slide {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+        min-width: 100%;
+      }
+      .experience-carousel__controls {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem !important;
+        margin-top: 1.5rem !important;
+      }
+      /* Steps Carousel (Móvil: Carrusel interactivo compacto con flechas; Desktop: Grid 4 columnas con timeline) */
+      .steps-carousel__viewport {
+        overflow: hidden !important;
+        width: 100%;
+      }
+      .steps-carousel__track {
+        display: flex;
+        overflow-x: auto !important;
+        scroll-snap-type: x mandatory;
+        scroll-behavior: smooth;
+        gap: 1.25rem !important;
+        scrollbar-width: none;
+        -ms-overflow-style: none;
+        padding: 8px 4px 12px !important;
+      }
+      .steps-carousel__track::-webkit-scrollbar {
+        display: none;
+      }
+      .steps-carousel__slide {
+        flex: 0 0 100%;
+        scroll-snap-align: start;
+        min-width: 100%;
+      }
+
+      @media (min-width: 768px) {
+        .steps-carousel__viewport {
+          overflow: visible !important;
+        }
+        .steps-carousel__track {
+          display: grid !important;
+          grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+          gap: 2rem !important;
+          overflow-x: visible !important;
+          scroll-snap-type: none !important;
+          padding: 0 !important;
+        }
+        .steps-carousel__track:not(#icq24-x) {
+          gap: 2rem !important;
+          overflow-x: visible !important;
+          padding: 0 !important;
+        }
+        .steps-carousel__slide {
+          flex: none !important;
+          min-width: auto !important;
+        }
+      }
+    </style>
+
+    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es el soporte de ICQ24?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El soporte de ICQ24 brinda atención especializada y acompañamiento continuo para ayudar a las empresas a gestionar incidencias, consultas y solicitudes, ofreciendo seguimiento durante toda la operación."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Qué tipo de soporte ofrece ICQ24?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ICQ24 ofrece soporte especializado para la atención de incidencias, consultas operativas, solicitudes de configuración, capacitaciones y acompañamiento continuo después de la implementación."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Cómo acceder al Portal de Soporte ICQ24?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Los clientes pueden acceder al Portal de Soporte ICQ24 desde esta sección para registrar solicitudes, realizar seguimiento a sus casos y gestionar sus requerimientos de forma centralizada."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿Por qué utilizar el Portal de Soporte ICQ24?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "El Portal de Soporte ICQ24 permite centralizar solicitudes, mejorar el seguimiento de los casos y ofrecer una experiencia de atención más organizada, eficiente y con mayor trazabilidad."
+            }
+          },
+
+          {
+            "@type": "Question",
+            "name": "¿El acompañamiento de ICQ24 termina después de la implementación?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. ICQ24 acompaña a sus clientes antes, durante y especialmente después de la implementación, brindando soporte especializado para ayudarles a mantener y optimizar sus operaciones."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "ICQ24",
+        "url": "https://www.icq24.com",
+        "logo": "https://www.icq24.com/logo.png",
+        "description": "ICQ24 brinda soporte especializado, acompañamiento continuo y soluciones tecnológicas para ayudar a las organizaciones a optimizar sus operaciones mediante atención experta, seguimiento y gestión eficiente de solicitudes.",
+        "sameAs": ["https://www.linkedin.com/company/icq24"]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Soporte y Acompañamiento ICQ24",
+        "serviceType": "Soporte Empresarial Especializado",
+        "provider": {
+          "@type": "Organization",
+          "name": "ICQ24"
+        },
+        "description": "Servicio de soporte empresarial y acompañamiento continuo para la gestión de incidencias, consultas, solicitudes y seguimiento mediante un portal centralizado que mejora la experiencia de atención.",
+        "areaServed": "Latinoamérica",
+        "availableChannel": {
+          "@type": "ServiceChannel",
+          "serviceUrl": "https://www.icq24.com/soporte"
+        }
+      }
+    </script>
+
+    <div style="display: none">
+      ICQ24 ofrece soporte empresarial especializado y acompañamiento continuo
+      para organizaciones que buscan optimizar sus operaciones mediante una
+      atención más organizada, eficiente y centralizada. Nuestro servicio de
+      soporte permite gestionar incidencias, consultas, solicitudes y
+      seguimiento de casos a través de un portal diseñado para brindar una mejor
+      experiencia de atención. El equipo de ICQ24 acompaña a sus clientes antes,
+      durante y después de la implementación de soluciones tecnológicas,
+      ofreciendo soporte especializado, seguimiento continuo y orientación para
+      mantener la continuidad operativa y maximizar el valor de las plataformas
+      implementadas. Especialistas en Customer Experience, Contact Center Cloud,
+      IT Service Management, DevOps, Jira Service Management, Five9, Atlassian y
+      Transformación Digital.
+    </div>
+
+    
+
+    
+
+    
+
+    
+  
+<style>
+/* Tailwind 3.4.17 compilado para esta página (sin CDN). Base limitada a #wrap. */
+:where(#wrap) *, :where(#wrap) ::before, :where(#wrap) ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) ::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) *,
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  --tw-content: '';
+}
+:where(#wrap) {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+     tab-size: 4;
+  font-family: Montserrat, sans-serif;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(#wrap) hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+:where(#wrap) abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+:where(#wrap) a {
+  color: inherit;
+  text-decoration: inherit;
+}
+:where(#wrap) b,
+:where(#wrap) strong {
+  font-weight: bolder;
+}
+:where(#wrap) code,
+:where(#wrap) kbd,
+:where(#wrap) samp,
+:where(#wrap) pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+:where(#wrap) small {
+  font-size: 80%;
+}
+:where(#wrap) sub,
+:where(#wrap) sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:where(#wrap) sub {
+  bottom: -0.25em;
+}
+:where(#wrap) sup {
+  top: -0.5em;
+}
+:where(#wrap) table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:where(#wrap) button,
+:where(#wrap) input,
+:where(#wrap) optgroup,
+:where(#wrap) select,
+:where(#wrap) textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) button,
+:where(#wrap) select {
+  text-transform: none;
+}
+:where(#wrap) button,
+:where(#wrap) input:where([type='button']),
+:where(#wrap) input:where([type='reset']),
+:where(#wrap) input:where([type='submit']) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+:where(#wrap) :-moz-focusring {
+  outline: auto;
+}
+:where(#wrap) :-moz-ui-invalid {
+  box-shadow: none;
+}
+:where(#wrap) progress {
+  vertical-align: baseline;
+}
+:where(#wrap) ::-webkit-inner-spin-button,
+:where(#wrap) ::-webkit-outer-spin-button {
+  height: auto;
+}
+:where(#wrap) [type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+:where(#wrap) ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+:where(#wrap) ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+:where(#wrap) summary {
+  display: list-item;
+}
+:where(#wrap) blockquote,
+:where(#wrap) dl,
+:where(#wrap) dd,
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6,
+:where(#wrap) hr,
+:where(#wrap) figure,
+:where(#wrap) p,
+:where(#wrap) pre {
+  margin: 0;
+}
+:where(#wrap) fieldset {
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) legend {
+  padding: 0;
+}
+:where(#wrap) ol,
+:where(#wrap) ul,
+:where(#wrap) menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) dialog {
+  padding: 0;
+}
+:where(#wrap) textarea {
+  resize: vertical;
+}
+:where(#wrap) input::-moz-placeholder, :where(#wrap) textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) input::placeholder,
+:where(#wrap) textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) button,
+:where(#wrap) [role="button"] {
+  cursor: pointer;
+}
+:where(#wrap) :disabled {
+  cursor: default;
+}
+:where(#wrap) img,
+:where(#wrap) svg,
+:where(#wrap) video,
+:where(#wrap) canvas,
+:where(#wrap) audio,
+:where(#wrap) iframe,
+:where(#wrap) embed,
+:where(#wrap) object {
+  display: block;
+  vertical-align: middle;
+}
+:where(#wrap) img,
+:where(#wrap) video {
+  max-width: 100%;
+  height: auto;
+}
+:where(#wrap) [hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.visible {
+  visibility: visible
+}
+.fixed {
+  position: fixed
+}
+.absolute {
+  position: absolute
+}
+.relative {
+  position: relative
+}
+.inset-0 {
+  inset: 0px
+}
+.left-1\/2 {
+  left: 50%
+}
+.left-12 {
+  left: 3rem
+}
+.right-12 {
+  right: 3rem
+}
+.right-4 {
+  right: 1rem
+}
+.top-1\/2 {
+  top: 50%
+}
+.top-10 {
+  top: 2.5rem
+}
+.top-4 {
+  top: 1rem
+}
+.-z-10 {
+  z-index: -10
+}
+.z-10 {
+  z-index: 10
+}
+.z-20 {
+  z-index: 20
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important
+}
+.mb-1 {
+  margin-bottom: 0.25rem !important
+}
+.mb-12 {
+  margin-bottom: 3rem !important
+}
+.mb-16 {
+  margin-bottom: 4rem !important
+}
+.mb-2 {
+  margin-bottom: 0.5rem !important
+}
+.mb-4 {
+  margin-bottom: 1rem !important
+}
+.mb-5 {
+  margin-bottom: 1.25rem !important
+}
+.mt-4 {
+  margin-top: 1rem !important
+}
+.mt-6 {
+  margin-top: 1.5rem !important
+}
+.inline-block {
+  display: inline-block
+}
+.flex {
+  display: flex
+}
+.inline-flex {
+  display: inline-flex
+}
+.table {
+  display: table
+}
+.grid {
+  display: grid
+}
+.hidden {
+  display: none
+}
+.aspect-video {
+  aspect-ratio: 16 / 9
+}
+.h-0\.5 {
+  height: 0.125rem !important
+}
+.h-10 {
+  height: 2.5rem !important
+}
+.h-11 {
+  height: 2.75rem !important
+}
+.h-12 {
+  height: 3rem !important
+}
+.h-14 {
+  height: 3.5rem !important
+}
+.h-16 {
+  height: 4rem !important
+}
+.h-6 {
+  height: 1.5rem !important
+}
+.h-8 {
+  height: 2rem !important
+}
+.h-auto {
+  height: auto !important
+}
+.h-fit {
+  height: -moz-fit-content !important;
+  height: fit-content !important
+}
+.h-full {
+  height: 100% !important
+}
+.w-10 {
+  width: 2.5rem
+}
+.w-11 {
+  width: 2.75rem
+}
+.w-12 {
+  width: 3rem
+}
+.w-14 {
+  width: 3.5rem
+}
+.w-16 {
+  width: 4rem
+}
+.w-6 {
+  width: 1.5rem
+}
+.w-8 {
+  width: 2rem
+}
+.w-full {
+  width: 100%
+}
+.max-w-2xl {
+  max-width: 42rem
+}
+.max-w-3xl {
+  max-width: 48rem
+}
+.max-w-4xl {
+  max-width: 56rem
+}
+.max-w-5xl {
+  max-width: 64rem
+}
+.max-w-6xl {
+  max-width: 72rem
+}
+.max-w-7xl {
+  max-width: 80rem
+}
+.max-w-xl {
+  max-width: 36rem
+}
+.flex-1 {
+  flex: 1 1 0%
+}
+.flex-shrink {
+  flex-shrink: 1 !important
+}
+.flex-shrink-0 {
+  flex-shrink: 0 !important
+}
+.shrink-0 {
+  flex-shrink: 0 !important
+}
+.border-collapse {
+  border-collapse: collapse
+}
+.origin-center {
+  transform-origin: center
+}
+.-translate-x-1\/2 {
+  --tw-translate-x: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.-translate-y-1\/2 {
+  --tw-translate-y: -50%;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.cursor-pointer {
+  cursor: pointer !important
+}
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none
+}
+.resize {
+  resize: both
+}
+.list-none {
+  list-style-type: none
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+.flex-col {
+  flex-direction: column
+}
+.flex-wrap {
+  flex-wrap: wrap !important
+}
+.items-start {
+  align-items: flex-start
+}
+.items-center {
+  align-items: center
+}
+.justify-center {
+  justify-content: center
+}
+.justify-between {
+  justify-content: space-between
+}
+.gap-1\.5 {
+  gap: 0.375rem !important
+}
+.gap-12 {
+  gap: 3rem !important
+}
+.gap-2 {
+  gap: 0.5rem !important
+}
+.gap-2\.5 {
+  gap: 0.625rem !important
+}
+.gap-3\.5 {
+  gap: 0.875rem !important
+}
+.gap-4 {
+  gap: 1rem !important
+}
+.gap-6 {
+  gap: 1.5rem !important
+}
+.gap-8 {
+  gap: 2rem !important
+}
+.space-y-1\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.375rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.375rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-12 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(3rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(3rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse)) !important
+}
+.divide-y > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-y-reverse: 0;
+  border-top-width: calc(1px * calc(1 - var(--tw-divide-y-reverse))) !important;
+  border-bottom-width: calc(1px * var(--tw-divide-y-reverse)) !important
+}
+.divide-slate-200 > :not([hidden]) ~ :not([hidden]) {
+  --tw-divide-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-divide-opacity, 1)) !important
+}
+.overflow-hidden {
+  overflow: hidden !important
+}
+.overflow-x-auto {
+  overflow-x: auto !important
+}
+.scroll-smooth {
+  scroll-behavior: smooth
+}
+.whitespace-nowrap {
+  white-space: nowrap
+}
+.rounded-2xl {
+  border-radius: 1rem
+}
+.rounded-full {
+  border-radius: 9999px
+}
+.rounded-md {
+  border-radius: 0.375rem
+}
+.rounded-xl {
+  border-radius: 0.75rem
+}
+.border {
+  border-width: 1px !important
+}
+.border-b {
+  border-bottom-width: 1px !important
+}
+.border-l-4 {
+  border-left-width: 4px !important
+}
+.border-r {
+  border-right-width: 1px !important
+}
+.border-t {
+  border-top-width: 1px !important
+}
+.border-amber-200\/80 {
+  border-color: rgb(253 230 138 / 0.8) !important
+}
+.border-blue-200\/80 {
+  border-color: rgb(191 219 254 / 0.8) !important
+}
+.border-emerald-200\/80 {
+  border-color: rgb(167 243 208 / 0.8) !important
+}
+.border-red-200\/60 {
+  border-color: rgb(254 202 202 / 0.6) !important
+}
+.border-red-200\/80 {
+  border-color: rgb(254 202 202 / 0.8) !important
+}
+.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-200\/80 {
+  border-color: rgb(226 232 240 / 0.8) !important
+}
+.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-700 {
+  --tw-border-opacity: 1;
+  border-color: rgb(51 65 85 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1)) !important
+}
+.border-white\/15 {
+  border-color: rgb(255 255 255 / 0.15) !important
+}
+.border-l-amber-500 {
+  --tw-border-opacity: 1;
+  border-left-color: rgb(245 158 11 / var(--tw-border-opacity, 1)) !important
+}
+.border-l-blue-500 {
+  --tw-border-opacity: 1;
+  border-left-color: rgb(59 130 246 / var(--tw-border-opacity, 1)) !important
+}
+.border-l-emerald-500 {
+  --tw-border-opacity: 1;
+  border-left-color: rgb(16 185 129 / var(--tw-border-opacity, 1)) !important
+}
+.border-l-red-500 {
+  --tw-border-opacity: 1;
+  border-left-color: rgb(239 68 68 / var(--tw-border-opacity, 1)) !important
+}
+.border-l-transparent {
+  border-left-color: transparent !important
+}
+.bg-\[\#002d6d\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 45 109 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#0b132b\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(11 19 43 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-amber-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 243 199 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-amber-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 251 235 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-amber-50\/20 {
+  background-color: rgb(255 251 235 / 0.2) !important
+}
+.bg-black {
+  --tw-bg-opacity: 1;
+  background-color: rgb(0 0 0 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-blue-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(219 234 254 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-blue-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 246 255 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-blue-50\/20 {
+  background-color: rgb(239 246 255 / 0.2) !important
+}
+.bg-emerald-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(209 250 229 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-emerald-50\/20 {
+  background-color: rgb(236 253 245 / 0.2) !important
+}
+.bg-icqBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-icqBlue\/10 {
+  background-color: rgb(2 99 226 / 0.1) !important
+}
+.bg-red-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 226 226 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-red-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 242 242 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-red-50\/20 {
+  background-color: rgb(254 242 242 / 0.2) !important
+}
+.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-200 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(226 232 240 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-800 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(30 41 59 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-900\/80 {
+  background-color: rgb(15 23 42 / 0.8) !important
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-white\/10 {
+  background-color: rgb(255 255 255 / 0.1) !important
+}
+.bg-\[radial-gradient\(\#ffffff_1px\2c transparent_1px\)\] {
+  background-image: radial-gradient(#ffffff 1px,transparent 1px)
+}
+.bg-gradient-to-b {
+  background-image: linear-gradient(to bottom, var(--tw-gradient-stops))
+}
+.from-white {
+  --tw-gradient-from: #fff var(--tw-gradient-from-position);
+  --tw-gradient-to: rgb(255 255 255 / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to)
+}
+.via-slate-50\/70 {
+  --tw-gradient-to: rgb(248 250 252 / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), rgb(248 250 252 / 0.7) var(--tw-gradient-via-position), var(--tw-gradient-to)
+}
+.to-white {
+  --tw-gradient-to: #fff var(--tw-gradient-to-position)
+}
+.bg-cover {
+  background-size: cover
+}
+.bg-fixed {
+  background-attachment: fixed
+}
+.bg-center {
+  background-position: center
+}
+.bg-no-repeat {
+  background-repeat: no-repeat
+}
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+.p-2 {
+  padding: 0.5rem !important
+}
+.p-3 {
+  padding: 0.75rem !important
+}
+.p-5 {
+  padding: 1.25rem !important
+}
+.p-6 {
+  padding: 1.5rem !important
+}
+.px-2\.5 {
+  padding-left: 0.625rem !important;
+  padding-right: 0.625rem !important
+}
+.px-3 {
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important
+}
+.px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.py-1 {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important
+}
+.py-10 {
+  padding-top: 2.5rem !important;
+  padding-bottom: 2.5rem !important
+}
+.py-16 {
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important
+}
+.py-20 {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important
+}
+.py-3 {
+  padding-top: 0.75rem !important;
+  padding-bottom: 0.75rem !important
+}
+.py-3\.5 {
+  padding-top: 0.875rem !important;
+  padding-bottom: 0.875rem !important
+}
+.pb-20 {
+  padding-bottom: 5rem !important
+}
+.pt-1 {
+  padding-top: 0.25rem !important
+}
+.pt-12 {
+  padding-top: 3rem !important
+}
+.pt-2 {
+  padding-top: 0.5rem !important
+}
+.pt-4 {
+  padding-top: 1rem !important
+}
+.pt-8 {
+  padding-top: 2rem !important
+}
+.text-left {
+  text-align: left !important
+}
+.text-center {
+  text-align: center !important
+}
+.font-heading {
+  font-family: Montserrat, sans-serif
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem
+}
+.text-\[10px\] {
+  font-size: 10px
+}
+.text-\[11px\] {
+  font-size: 11px
+}
+.text-\[7px\] {
+  font-size: 7px
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+.font-black {
+  font-weight: 900
+}
+.font-bold {
+  font-weight: 700
+}
+.font-extrabold {
+  font-weight: 800
+}
+.font-normal {
+  font-weight: 400
+}
+.font-semibold {
+  font-weight: 600
+}
+.uppercase {
+  text-transform: uppercase
+}
+.leading-\[1\.18\] {
+  line-height: 1.18
+}
+.leading-relaxed {
+  line-height: 1.625
+}
+.leading-tight {
+  line-height: 1.25
+}
+.tracking-\[0\.15em\] {
+  letter-spacing: 0.15em
+}
+.tracking-tight {
+  letter-spacing: -0.025em
+}
+.tracking-wider {
+  letter-spacing: 0.05em
+}
+.text-amber-500 {
+  --tw-text-opacity: 1;
+  color: rgb(245 158 11 / var(--tw-text-opacity, 1)) !important
+}
+.text-amber-600 {
+  --tw-text-opacity: 1;
+  color: rgb(217 119 6 / var(--tw-text-opacity, 1)) !important
+}
+.text-amber-800 {
+  --tw-text-opacity: 1;
+  color: rgb(146 64 14 / var(--tw-text-opacity, 1)) !important
+}
+.text-blue-400 {
+  --tw-text-opacity: 1;
+  color: rgb(96 165 250 / var(--tw-text-opacity, 1)) !important
+}
+.text-blue-600 {
+  --tw-text-opacity: 1;
+  color: rgb(37 99 235 / var(--tw-text-opacity, 1)) !important
+}
+.text-blue-700 {
+  --tw-text-opacity: 1;
+  color: rgb(29 78 216 / var(--tw-text-opacity, 1)) !important
+}
+.text-emerald-600 {
+  --tw-text-opacity: 1;
+  color: rgb(5 150 105 / var(--tw-text-opacity, 1)) !important
+}
+.text-emerald-800 {
+  --tw-text-opacity: 1;
+  color: rgb(6 95 70 / var(--tw-text-opacity, 1)) !important
+}
+.text-icqBlue {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1)) !important
+}
+.text-red-600 {
+  --tw-text-opacity: 1;
+  color: rgb(220 38 38 / var(--tw-text-opacity, 1)) !important
+}
+.text-red-700 {
+  --tw-text-opacity: 1;
+  color: rgb(185 28 28 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1)) !important
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.underline {
+  text-decoration-line: underline
+}
+.decoration-blue-400\/60 {
+  text-decoration-color: rgb(96 165 250 / 0.6)
+}
+.underline-offset-2 {
+  text-underline-offset: 2px
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+.opacity-5 {
+  opacity: 0.05
+}
+.shadow-2xl {
+  --tw-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --tw-shadow-colored: 0 25px 50px -12px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-inner {
+  --tw-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: inset 0 2px 4px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-\[\#002d6d\]\/20 {
+  --tw-shadow-color: rgb(0 45 109 / 0.2);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.shadow-icqBlue\/40 {
+  --tw-shadow-color: rgb(2 99 226 / 0.4);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.outline {
+  outline-style: solid
+}
+.drop-shadow-2xl {
+  --tw-drop-shadow: drop-shadow(0 25px 25px rgb(0 0 0 / 0.15));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+.backdrop-blur {
+  --tw-backdrop-blur: blur(8px);
+  -webkit-backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.duration-300 {
+  transition-duration: 300ms
+}
+.duration-500 {
+  transition-duration: 500ms
+}
+.\[background-size\:20px_20px\] {
+  background-size: 20px 20px
+}
+.focus-within\:ring-2:focus-within {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important
+}
+.focus-within\:ring-icqBlue:focus-within {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(2 99 226 / var(--tw-ring-opacity, 1))
+}
+.hover\:scale-110:hover {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:scale-\[1\.18\]:hover {
+  --tw-scale-x: 1.18;
+  --tw-scale-y: 1.18;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:border-amber-300\/60:hover {
+  border-color: rgb(252 211 77 / 0.6) !important
+}
+.hover\:border-icqBlue:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(2 99 226 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:border-icqBlue\/40:hover {
+  border-color: rgb(2 99 226 / 0.4) !important
+}
+.hover\:bg-amber-50\/50:hover {
+  background-color: rgb(255 251 235 / 0.5) !important
+}
+.hover\:bg-blue-50\/50:hover {
+  background-color: rgb(239 246 255 / 0.5) !important
+}
+.hover\:bg-emerald-50\/50:hover {
+  background-color: rgb(236 253 245 / 0.5) !important
+}
+.hover\:bg-red-50\/50:hover {
+  background-color: rgb(254 242 242 / 0.5) !important
+}
+.hover\:bg-slate-900:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:text-blue-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(147 197 253 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:text-blue-800:hover {
+  --tw-text-opacity: 1;
+  color: rgb(30 64 175 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:text-icqBlue:hover {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:underline:hover {
+  text-decoration-line: underline
+}
+.hover\:shadow-md:hover {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px
+}
+.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group\/item[open] .group-open\/item\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group[open] .group-open\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:scale-105 {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:scale-110 {
+  --tw-scale-x: 1.1;
+  --tw-scale-y: 1.1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:bg-icqBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.group:hover .group-hover\:shadow-xl {
+  --tw-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.group:hover .group-hover\:shadow-icqBlue\/40 {
+  --tw-shadow-color: rgb(2 99 226 / 0.4);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+@media (min-width: 640px) {
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .sm\:flex-row {
+    flex-direction: row
+  }
+  .sm\:items-center {
+    align-items: center
+  }
+  .sm\:gap-5 {
+    gap: 1.25rem !important
+  }
+  .sm\:p-7 {
+    padding: 1.75rem !important
+  }
+  .sm\:p-8 {
+    padding: 2rem !important
+  }
+  .sm\:px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem
+  }
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem
+  }
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem
+  }
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem
+  }
+}
+@media (min-width: 768px) {
+  .md\:block {
+    display: block
+  }
+  .md\:hidden {
+    display: none
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:col-span-5 {
+    grid-column: span 5 / span 5
+  }
+  .lg\:col-span-6 {
+    grid-column: span 6 / span 6
+  }
+  .lg\:col-span-7 {
+    grid-column: span 7 / span 7
+  }
+  .lg\:scale-110 {
+    --tw-scale-x: 1.1;
+    --tw-scale-y: 1.1;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+  }
+  .lg\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr))
+  }
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .lg\:gap-12 {
+    gap: 3rem !important
+  }
+  .lg\:px-8 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important
+  }
+  .lg\:pb-28 {
+    padding-bottom: 7rem !important
+  }
+  .lg\:pt-24 {
+    padding-top: 6rem !important
+  }
+  .lg\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .lg\:text-\[40px\] {
+    font-size: 40px
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:text-\[44px\] {
+    font-size: 44px
+  }
+}
+</style>
+
+
+<div class="icq24-page ">
+    
+    <header
+      class="gradient-hero relative overflow-hidden border-b border-slate-100">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-20 lg:pt-24 lg:pb-28">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <div class="hero-eyebrow">Portal de Soporte</div>
+
+            <h1
+              class="text-3xl sm:text-4xl lg:text-[38px] xl:text-[42px] font-black text-slate-900 leading-[1.18] tracking-tight">
+              <span class="text-icqBlue font-black">Soporte ICQ24:</span
+              >
+              Centraliza tus solicitudes y recibe soporte
+              <span class="text-icqBlue font-black">más ágil y organizado</span
+              >
+            </h1>
+
+            <p
+              class="text-sm sm:text-base text-slate-600 leading-relaxed font-normal">
+              Gestiona tus solicitudes, consulta el estado de tus casos y mantén
+              seguimiento continuo <strong style="color:#0f172a;font-weight:700">desde un solo lugar</strong>. Nuestro portal está
+              diseñado para brindarte <strong style="color:#0263e2;font-weight:700">una experiencia de soporte más rápida,
+              clara y eficiente</strong>, permitiéndote mantener <strong style="color:#0f172a;font-weight:700">visibilidad y control</strong>
+              sobre cada requerimiento.
+            </p>
+
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                <span class="font-semibold text-sm">Seguimiento en tiempo real</span
+                >
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                <span class="font-semibold text-sm">Atención especializada</span
+                >
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                <span class="font-semibold text-sm">Gestión centralizada de solicitudes</span
+                >
+              </div>
+              <div class="flex items-center gap-2.5 text-slate-700">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                <span class="font-semibold text-sm">Mayor trazabilidad y control</span
+                >
+              </div>
+            </div>
+
+            
+            <div class="flex flex-wrap gap-4 pt-4">
+              <a
+                href="https://icq24.atlassian.net/servicedesk/customer/portals"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-primary"
+                aria-label="Ir al portal para crear un ticket de soporte en Jira Service Management">
+                Crear Ticket
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square"
+                  aria-hidden="true"></i>
+              </a>
+              <a
+                href="#tutorial"
+                class="btn-secondary"
+                aria-label="Ir a la sección de nuestro acompañamiento continuo">
+                Nuestro acompañamiento
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          
+          <div class="lg:col-span-7 flex items-center justify-center">
+            <div class="w-full flex items-center justify-center">
+              <img
+                src="https://www.icq24.com/web/image/39411-2a0be5aa/Hero_Soporte_Frente.webp"
+                alt="Ilustración del portal de soporte técnico enterprise y gestión de tickets de ICQ24"
+                width="1400"
+                height="1100"
+                loading="eager"
+                style="aspect-ratio: 1400 / 1100"
+                class="w-full h-auto object-contain transform origin-center transition-transform duration-500 hover:scale-[1.03] mx-auto" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+
+      <div class="retos-impact">
+        <p>
+          Más control, mejor seguimiento y una experiencia
+          <strong>de soporte diseñada para ayudarte a resolver más rápido.</strong
+          >
+        </p>
+      </div>
+    </header>
+
+    
+    <section
+      id="experiencia"
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start items-center">
+        
+        <div class="lg:col-span-6 space-y-5">
+          <div class="eyebrow">Experiencia de Soporte</div>
+          <h2
+            class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+            Una experiencia de soporte pensada para
+            <span class="text-icqBlue relative inline-block">simplificar tu operación</span
+            >
+          </h2>
+          <div
+            class="space-y-4 text-sm sm:text-base text-slate-600 leading-relaxed">
+            <p>
+              En <strong>ICQ24</strong> entendemos que una buena experiencia de
+              soporte no solo depende de resolver incidentes, sino también de
+              brindar claridad, seguimiento y una atención organizada durante
+              todo el proceso.
+            </p>
+            <p>
+              Por eso
+              <strong>centralizamos la gestión de solicitudes en una
+                plataforma</strong
+              >
+              diseñada para facilitar la comunicación, mantener visibilidad
+              sobre cada caso y ayudar a nuestros clientes a gestionar soporte
+              de manera más eficiente.
+            </p>
+          </div>
+        </div>
+
+        
+        <div class="lg:col-span-6 experience-carousel" data-experience-carousel="data-experience-carousel">
+          <div class="experience-carousel__viewport">
+            <div
+              id="experience-carousel-track"
+              class="experience-carousel__track"
+              tabindex="0">
+              
+              <div
+                class="experience-carousel__slide bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 five9-card-hover">
+                <div
+                  class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-5">
+                  <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">
+                  Seguimiento en tiempo real
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Consulta el estado y avances de tus solicitudes desde un solo
+                  lugar y mantén visibilidad continua sobre cada caso.
+                </p>
+              </div>
+
+              
+              <div
+                class="experience-carousel__slide bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 five9-card-hover">
+                <div
+                  class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-5">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">
+                  Atención más organizada
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Centraliza requerimientos y evita pérdida de información entre
+                  correos, llamadas o múltiples canales de comunicación.
+                </p>
+              </div>
+
+              
+              <div
+                class="experience-carousel__slide bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 five9-card-hover">
+                <div
+                  class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-5">
+                  <i class="fa-solid fa-file-lines"></i>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">
+                  Mayor trazabilidad
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Mantén historial, contexto y seguimiento estructurado de cada
+                  solicitud realizada.
+                </p>
+              </div>
+
+              
+              <div
+                class="experience-carousel__slide bg-white p-6 sm:p-8 rounded-2xl border border-slate-200/80 five9-card-hover">
+                <div
+                  class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-5">
+                  <i class="fa-solid fa-handshake"></i>
+                </div>
+                <h3 class="text-base font-bold text-slate-900 mb-2">
+                  Acompañamiento especializado
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Nuestro equipo te acompaña durante todo el proceso para
+                  ayudarte a gestionar cada requerimiento de manera más
+                  eficiente.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div
+            class="experience-carousel__controls"
+            aria-label="Controles del carrusel de beneficios">
+            <button
+              type="button"
+              class="experience-carousel__button"
+              data-experience-prev="data-experience-prev"
+              aria-label="Beneficio anterior">
+              <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </button>
+            <div
+              class="experience-carousel__dots"
+              data-experience-dots="data-experience-dots"
+              aria-label="Indicadores del carrusel"></div>
+            <button
+              type="button"
+              class="experience-carousel__button"
+              data-experience-next="data-experience-next"
+              aria-label="Beneficio siguiente">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="tutorial"
+      class="bg-slate-900 text-white py-20 relative overflow-hidden">
+      <div
+        class="absolute inset-0 opacity-5 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:20px_20px]"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-5 space-y-5">
+            <div class="eyebrow" style="color: #cbd5e1 !important">
+              Nuestro Acompañamiento
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+              Más que soporte,
+              <span class="text-icqBlue">un acompañamiento continuo</span>
+            </h2>
+            <p class="text-slate-400 text-sm sm:text-base leading-relaxed">
+              Conoce cómo en <strong>ICQ24</strong> acompañamos a nuestros
+              clientes antes, durante y especialmente después de cada
+              implementación,
+              <strong>brindando el respaldo necesario para resolver
+                incidencias,</strong
+              >
+              orientar a los usuarios y ayudarles a obtener el máximo valor de
+              sus soluciones.
+            </p>
+          </div>
+
+          
+          <div class="lg:col-span-7">
+            <div
+              class="bg-slate-800 rounded-2xl border border-slate-700 overflow-hidden shadow-2xl relative aspect-video group">
+              
+              <div
+                id="video-thumbnail"
+                class="absolute inset-0 flex flex-col justify-between p-6 bg-cover bg-center transition-all duration-500"
+                style="
+                  background-image:
+                    linear-gradient(
+                      to bottom,
+                      rgba(15, 23, 42, 0.3),
+                      rgba(15, 23, 42, 0.85)
+                    ),
+                    url(&quot;https://img.youtube.com/vi/70KMkBdSyXA/maxresdefault.jpg&quot;);
+                ">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="bg-slate-900/80 backdrop-blur text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider text-slate-300">ICQ24</span
+                  >
+                </div>
+
+                
+                <button
+                  onclick="playTutorial()"
+                  aria-label="Reproducir video tutorial de acompañamiento en soporte ICQ24"
+                  class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-icqBlue text-white w-16 h-16 rounded-full flex items-center justify-center shadow-lg shadow-icqBlue/40 transform hover:scale-110 active:scale-95 transition-all">
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                </button>
+
+                <div class="space-y-1.5">
+                  <p class="text-sm font-bold">SOPORTE</p>
+                  <p class="text-xs text-slate-400">
+                    Implementar es solo el comienzo.
+                  </p>
+                </div>
+              </div>
+
+              
+              <div id="video-player" class="absolute inset-0 bg-black hidden">
+                <iframe
+                  id="youtube-iframe"
+                  class="w-full h-full"
+                  src=""
+                  title="Tutorial de Adopción - ICQ24"
+                  frameborder="0"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen="allowfullscreen"></iframe>
+                <button
+                  onclick="stopTutorial()"
+                  class="absolute top-4 right-4 z-20 bg-slate-900/80 hover:bg-slate-900 text-slate-400 hover:text-white p-2 rounded-full shadow-lg transition-all"
+                  aria-label="Cerrar video">
+                  <i class="fa-solid fa-x"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="como-funciona"
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10"
+      style="background-color: #fff !important">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <div class="eyebrow mb-4">Modelo de Atención</div>
+        <h2
+          class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+          Gestiona tus solicitudes de forma
+          <span class="text-icqBlue relative inline-block">rápida y sencilla</span
+          >
+        </h2>
+
+        <p class="text-sm sm:text-base text-slate-500 mt-4 leading-relaxed">
+          El portal de soporte fue diseñado para
+          <strong>ayudarte a mantener una experiencia de soporte más clara,</strong
+          >
+          organizada y eficiente, reduciendo tiempos de seguimiento y
+          facilitando la gestión de cada solicitud.
+        </p>
+      </div>
+
+      
+      <div class="steps-carousel" data-steps-carousel="data-steps-carousel">
+        <div class="steps-carousel__viewport">
+          <div
+            id="steps-carousel-track"
+            class="steps-carousel__track relative"
+            tabindex="0">
+            
+            <div
+              class="hidden md:block absolute top-10 left-12 right-12 h-0.5 bg-slate-200 -z-10"></div>
+
+            
+            <div class="steps-carousel__slide space-y-4 group">
+              <div
+                class="w-14 h-14 rounded-2xl bg-[#002d6d] text-white font-heading font-black text-xl flex items-center justify-center shadow-md shadow-[#002d6d]/20 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-icqBlue group-hover:shadow-xl group-hover:shadow-icqBlue/40">
+                1
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                Accede al portal
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Ingresa fácilmente desde cualquier dispositivo y accede a tu
+                espacio de soporte.
+              </p>
+            </div>
+
+            
+            <div class="steps-carousel__slide space-y-4 group">
+              <div
+                class="w-14 h-14 rounded-2xl bg-[#002d6d] text-white font-heading font-black text-xl flex items-center justify-center shadow-md shadow-[#002d6d]/20 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-icqBlue group-hover:shadow-xl group-hover:shadow-icqBlue/40">
+                2
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                Crea tu solicitud
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Describe tu requerimiento y adjunta la información necesaria
+                para facilitar la atención del caso.
+              </p>
+            </div>
+
+            
+            <div class="steps-carousel__slide space-y-4 group">
+              <div
+                class="w-14 h-14 rounded-2xl bg-[#002d6d] text-white font-heading font-black text-xl flex items-center justify-center shadow-md shadow-[#002d6d]/20 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-icqBlue group-hover:shadow-xl group-hover:shadow-icqBlue/40">
+                3
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                Da seguimiento en tiempo real
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Consulta actualizaciones, respuestas y avances directamente
+                desde el portal.
+              </p>
+            </div>
+
+            
+            <div class="steps-carousel__slide space-y-4 group">
+              <div
+                class="w-14 h-14 rounded-2xl bg-[#002d6d] text-white font-heading font-black text-xl flex items-center justify-center shadow-md shadow-[#002d6d]/20 transition-all duration-300 transform group-hover:scale-110 group-hover:bg-icqBlue group-hover:shadow-xl group-hover:shadow-icqBlue/40">
+                4
+              </div>
+              <h3 class="text-base font-bold text-slate-900">
+                Recibe atención especializada
+              </h3>
+              <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                Nuestro equipo te acompañará durante todo el proceso hasta la
+                resolución del caso.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        
+        <div
+          class="flex md:hidden items-center justify-center gap-4 mt-6"
+          aria-label="Controles del paso a paso">
+          <button
+            type="button"
+            class="experience-carousel__button"
+            data-steps-prev="data-steps-prev"
+            aria-label="Paso anterior">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+          </button>
+          <div
+            class="experience-carousel__dots"
+            data-steps-dots="data-steps-dots"
+            aria-label="Indicadores del paso a paso"></div>
+          <button
+            type="button"
+            class="experience-carousel__button"
+            data-steps-next="data-steps-next"
+            aria-label="Paso siguiente">
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="py-20" style="background-color: #f8fafc !important">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+          
+          <div class="lg:col-span-5 space-y-5">
+            <div class="eyebrow">Nuestro Compromiso</div>
+            <h2
+              class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+              Soporte estructurado para
+              <span class="text-icqBlue relative inline-block">operaciones empresariales</span
+              >
+            </h2>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              <strong>ICQ24</strong> combina
+              <strong>experiencia técnica, procesos estructurados y acompañamiento
+                continuo</strong
+              >
+              para brindar una experiencia de soporte alineada a las necesidades
+              de operaciones modernas.
+            </p>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Nuestro enfoque permite mantener organización, trazabilidad y
+              seguimiento continuo, ayudando a nuestros clientes a
+              <strong>gestionar sus solicitudes con mayor claridad y control.</strong
+              >
+            </p>
+          </div>
+
+          
+          <div class="lg:col-span-7 space-y-6">
+            
+            <div
+              class="flex gap-4 p-5 rounded-2xl border border-slate-200/80 bg-white five9-card-hover">
+              <span
+                class="bg-icqBlue/10 text-icqBlue p-3 rounded-xl h-fit shrink-0"><i class="fa-solid fa-user-group"></i
+              ></span>
+              <div>
+                <h3 class="text-base font-bold text-slate-900 mb-1">
+                  Atención Especializada
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Un equipo preparado para brindar soporte técnico y
+                  acompañamiento continuo durante cada etapa del proceso.
+                </p>
+              </div>
+            </div>
+
+            
+            <div
+              class="flex gap-4 p-5 rounded-2xl border border-slate-200/80 bg-white five9-card-hover">
+              <span
+                class="bg-icqBlue/10 text-icqBlue p-3 rounded-xl h-fit shrink-0"><i class="fa-solid fa-folder-plus"></i
+              ></span>
+              <div>
+                <h3 class="text-base font-bold text-slate-900 mb-1">
+                  Procesos Estructurados
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Gestión organizada y seguimiento claro para mantener
+                  visibilidad sobre cada solicitud.
+                </p>
+              </div>
+            </div>
+
+            
+            <div
+              class="flex gap-4 p-5 rounded-2xl border border-slate-200/80 bg-white five9-card-hover">
+              <span
+                class="bg-icqBlue/10 text-icqBlue p-3 rounded-xl h-fit shrink-0"><i class="fa-solid fa-up-right-and-down-left-from-center"></i
+              ></span>
+              <div>
+                <h3 class="text-base font-bold text-slate-900 mb-1">
+                  Escalamiento y Seguimiento
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  Mecanismos de seguimiento y escalamiento que permiten dar
+                  continuidad y trazabilidad a cada caso.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="diferencial"
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"
+      style="background-color: #fff !important">
+      
+      <div class="text-center max-w-4xl mx-auto mb-12">
+        <div
+          class="eyebrow text-slate-500 font-bold mb-4 tracking-[0.15em] uppercase">
+          Nuestro diferencial
+        </div>
+        <h2
+          class="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-tight">
+          Más que soporte:
+          <span class="text-icqBlue">una experiencia diseñada</span><br />
+          para acompañar tu operación
+        </h2>
+      </div>
+
+      
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+        
+        <div
+          class="relative w-full rounded-2xl overflow-hidden flex justify-center items-center">
+          <img
+            src="https://www.icq24.com/web/image/37669-66636606/PC.webp"
+            alt="Interfaz del sistema de mesa de ayuda y portal de gestión de solicitudes ICQ24 en computadora"
+            width="600"
+            height="455"
+            loading="lazy"
+            decoding="async"
+            style="aspect-ratio: 600 / 455"
+            class="w-full h-auto object-cover rounded-xl" />
+        </div>
+
+        
+        <div class="space-y-6">
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            En <strong>ICQ24</strong> creemos que el soporte debe ir más allá de
+            resolver incidentes. Debe
+            <strong>ayudar a mantener continuidad operativa,</strong> facilitar
+            la comunicación y brindar mayor visibilidad sobre cada solicitud.
+          </p>
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+            Por eso trabajamos en
+            <strong>una experiencia de soporte </strong>enfocada en:
+            organización, seguimiento, trazabilidad y acompañamiento continuo.
+            Nuestro objetivo es
+            <strong>ofrecer a cada cliente una experiencia más clara, centralizada y
+              eficiente,</strong
+            >
+            alineada a las necesidades de operaciones empresariales modernas.
+          </p>
+        </div>
+      </div>
+
+      
+      <div class="infinite-carousel mt-4">
+        <div class="carousel-track">
+          
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Atención cercana y especializada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Acompañamiento continuo durante todo el ciclo de atención.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-layer-group"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Gestión centralizada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Toda la información y seguimiento desde un solo entorno.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Mayor visibilidad operativa
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Consulta avances, estados e historial de solicitudes cuando lo
+              necesites.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-heart"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Experiencia orientada al cliente
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Una plataforma diseñada para facilitar la gestión y mejorar la
+              experiencia de soporte.
+            </p>
+          </div>
+
+          
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Atención cercana y especializada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Acompañamiento continuo durante todo el ciclo de atención.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-layer-group"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Gestión centralizada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Toda la información y seguimiento desde un solo entorno.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Mayor visibilidad operativa
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Consulta avances, estados e historial de solicitudes cuando lo
+              necesites.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-heart"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Experiencia orientada al cliente
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Una plataforma diseñada para facilitar la gestión y mejorar la
+              experiencia de soporte.
+            </p>
+          </div>
+
+          
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-arrow-trend-up"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Atención cercana y especializada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Acompañamiento continuo durante todo el ciclo de atención.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-layer-group"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Gestión centralizada
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Toda la información y seguimiento desde un solo entorno.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-eye"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Mayor visibilidad operativa
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Consulta avances, estados e historial de solicitudes cuando lo
+              necesites.
+            </p>
+          </div>
+          <div class="carousel-card-full">
+            <span
+              class="bg-icqBlue/10 text-icqBlue w-11 h-11 rounded-xl flex items-center justify-center mb-4">
+              <i class="fa-solid fa-heart"></i>
+            </span>
+            <h3 class="text-base font-bold text-slate-900 mb-2">
+              Experiencia orientada al cliente
+            </h3>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              Una plataforma diseñada para facilitar la gestión y mejorar la
+              experiencia de soporte.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <aside class="bg-slate-900 text-white py-20 relative overflow-hidden">
+      <div
+        class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
+        <div class="eyebrow" style="color: #ffffff !important">Comienza Aquí</div>
+        <h2 class="text-3xl font-extrabold tracking-tight leading-tight">
+          Todo tu soporte centralizado <span class="text-icqBlue">en un solo lugar</span>
+        </h2>
+        <p
+          class="text-slate-400 max-w-2xl mx-auto text-sm sm:text-base leading-relaxed">
+          Gestiona solicitudes, mantén seguimiento continuo y recibe atención
+          organizada desde una
+          <strong>experiencia diseñada para ayudarte a resolver más rápido</strong
+          >
+          y mantener mayor control sobre cada caso.
+        </p>
+        <div class="pt-4">
+          <a
+            href="https://icq24.atlassian.net/servicedesk/customer/portals"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            aria-label="Acceder al portal centralizado para crear un ticket de soporte técnico">
+            Crear Ticket
+            <i class="fa-solid fa-up-right-from-square" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    
+    <section
+      id="facturacion-electronica"
+      class="py-20 bg-gradient-to-b from-white via-slate-50/70 to-white border-t border-b border-slate-200/80 relative overflow-hidden">
+      <div
+        class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12 relative z-10">
+        
+        <div class="space-y-4">
+          <div
+            class="eyebrow inline-flex items-center gap-2"
+            style="margin-bottom: 4px !important">
+            <span>Clientes con Facturación Electrónica</span>
+          </div>
+
+          <h2
+            class="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-slate-900 tracking-tight">
+            Soporte de <span class="text-icqBlue">Facturación Electrónica</span>
+          </h2>
+
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+            Esta sección aplica exclusivamente a clientes de
+            <strong>ICQ24</strong> que cuentan con el
+            <strong>servicio de facturación electrónica</strong>. Para otros
+            servicios y soluciones de ICQ24, los canales y condiciones de
+            soporte correspondientes se mantienen según el servicio contratado.
+          </p>
+
+          <p class="text-sm sm:text-base text-slate-700 leading-relaxed pt-1">
+            Nuestros clientes de facturación electrónica pueden contactar a
+            nuestro equipo a través de los siguientes canales:
+          </p>
+        </div>
+
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          
+          <div
+            class="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-icqBlue/40 transition-all duration-300 flex flex-col justify-between group">
+            <div class="space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-icqBlue/10 text-icqBlue flex items-center justify-center text-xl group-hover:scale-105 transition-transform">
+                <i class="fa-solid fa-ticket"></i>
+              </div>
+              <div class="space-y-2">
+                <h4 class="text-base font-bold text-slate-900">
+                  Portal de soporte
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  utiliza el botón «Crear Ticket» disponible en esta página para
+                  registrar y dar seguimiento a tus solicitudes.
+                </p>
+              </div>
+            </div>
+            <div class="pt-4 mt-4 border-t border-slate-100">
+              <a
+                href="https://icq24.atlassian.net/servicedesk/customer/portals"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-xs font-bold text-icqBlue hover:text-blue-800 transition-colors">
+                <span>Crear Ticket</span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+              </a>
+            </div>
+          </div>
+
+          
+          <div
+            class="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-icqBlue/40 transition-all duration-300 flex flex-col justify-between group">
+            <div class="space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl group-hover:scale-105 transition-transform">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div class="space-y-2">
+                <h4 class="text-base font-bold text-slate-900">
+                  Correo electrónico
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  <a
+                    href="mailto:support@icq24.com"
+                    class="text-icqBlue font-semibold hover:underline">support@icq24.com</a
+                  >
+                </p>
+              </div>
+            </div>
+            <div class="pt-4 mt-4 border-t border-slate-100">
+              <a
+                href="mailto:support@icq24.com"
+                class="inline-flex items-center gap-1.5 text-xs font-bold text-icqBlue hover:text-blue-800 transition-colors">
+                <i class="fa-solid fa-paper-plane text-[10px]"></i>
+                <span>Enviar correo</span>
+              </a>
+            </div>
+          </div>
+
+          
+          <div
+            class="bg-white rounded-2xl border border-slate-200/80 p-6 shadow-sm hover:shadow-md hover:border-amber-300/60 transition-all duration-300 flex flex-col justify-between group">
+            <div class="space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl group-hover:scale-105 transition-transform">
+                <i class="fa-solid fa-clock"></i>
+              </div>
+              <div class="space-y-2">
+                <h4 class="text-base font-bold text-slate-900">
+                  Horario de atención
+                </h4>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                  lunes a viernes de 9:00 a. m. a 6:00 p. m., hora de República
+                  Dominicana. Los casos críticos se atienden todos los días.
+                </p>
+              </div>
+            </div>
+            <div class="pt-4 mt-4 border-t border-slate-100">
+              <span
+                class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-50 text-red-600 border border-red-200/60">
+                <i class="fa-solid fa-circle-exclamation text-[10px]"></i>
+                <span>Casos críticos todos los días</span>
+              </span>
+            </div>
+          </div>
+        </div>
+
+        
+        <details class="group space-y-4" open="open">
+          <summary class="cursor-pointer list-none select-none flex items-center justify-between gap-4 font-bold text-slate-900 group/sum hover:text-icqBlue transition-colors">
+            <h3 class="text-xl sm:text-2xl font-bold text-slate-900">
+              Tiempos de respuesta y solución
+            </h3>
+            <span
+              class="w-10 h-10 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-icqBlue group-open:rotate-180 transition-transform duration-300 hover:border-icqBlue hover:shadow-md shrink-0"
+              aria-label="Alternar visualización de tiempos de respuesta y solución">
+              <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"></i>
+            </span>
+          </summary>
+
+          <div class="faq-main-content">
+            <div class="faq-main-content-inner space-y-6 pt-2">
+              <p class="text-sm text-slate-700 leading-relaxed">
+                Los siguientes tiempos aplican exclusivamente a solicitudes relacionadas con el servicio de facturación electrónica:
+              </p>
+
+              
+              <div class="overflow-x-auto rounded-xl border border-slate-300 shadow-sm bg-white">
+                <table class="w-full text-left border-collapse text-sm">
+                  <thead>
+                    <tr class="bg-slate-50 border-b border-slate-300 font-bold text-slate-900">
+                      <th scope="col" class="border-l-4 border-l-transparent py-3 px-4 sm:px-6 border-r border-slate-200">Prioridad</th>
+                      <th scope="col" class="py-3 px-4 sm:px-6 border-r border-slate-200">Ejemplos</th>
+                      <th scope="col" class="py-3 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap">Primera respuesta</th>
+                      <th scope="col" class="py-3 px-4 sm:px-6 whitespace-nowrap">Solución</th>
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-200 text-slate-800">
+                    
+                    <tr class="bg-red-50/20 hover:bg-red-50/50 transition-colors">
+                      <td class="border-l-4 border-l-red-500 py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-700 border border-red-200/80">
+                          <i class="fa-solid fa-circle text-[7px] text-red-600"></i>
+                          Crítica
+                        </span>
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200">
+                        No se puede emitir ningún comprobante
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap font-semibold text-slate-900">
+                        1 hora
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 whitespace-nowrap font-semibold text-slate-900">
+                        8 horas
+                      </td>
+                    </tr>
+
+                    
+                    <tr class="bg-amber-50/20 hover:bg-amber-50/50 transition-colors">
+                      <td class="border-l-4 border-l-amber-500 py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200/80">
+                          <i class="fa-solid fa-circle text-[7px] text-amber-500"></i>
+                          Alta
+                        </span>
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200">
+                        Varios comprobantes rechazados; un tipo de comprobante no funciona
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap font-semibold text-slate-900">
+                        4 horas hábiles
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 whitespace-nowrap font-semibold text-slate-900">
+                        1 día hábil
+                      </td>
+                    </tr>
+
+                    
+                    <tr class="bg-blue-50/20 hover:bg-blue-50/50 transition-colors">
+                      <td class="border-l-4 border-l-blue-500 py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-700 border border-blue-200/80">
+                          <i class="fa-solid fa-circle text-[7px] text-icqBlue"></i>
+                          Media
+                        </span>
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200">
+                        Un comprobante con error; dudas de configuración
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap font-semibold text-slate-900">
+                        1 día hábil
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 whitespace-nowrap font-semibold text-slate-900">
+                        3 días hábiles
+                      </td>
+                    </tr>
+
+                    
+                    <tr class="bg-emerald-50/20 hover:bg-emerald-50/50 transition-colors">
+                      <td class="border-l-4 border-l-emerald-500 py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap">
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200/80">
+                          <i class="fa-solid fa-circle text-[7px] text-emerald-600"></i>
+                          Baja
+                        </span>
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200">
+                        Consultas generales y capacitación
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 border-r border-slate-200 whitespace-nowrap font-semibold text-slate-900">
+                        2 días hábiles
+                      </td>
+                      <td class="py-3.5 px-4 sm:px-6 whitespace-nowrap font-semibold text-slate-900">
+                        Según lo acordado
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              
+              <div
+                class="bg-[#0b132b] text-white rounded-2xl p-6 sm:p-7 shadow-lg relative border border-slate-800">
+                <div
+                  class="flex flex-col sm:flex-row items-start sm:items-center gap-4 sm:gap-5 relative z-10">
+                  <div
+                    class="w-12 h-12 rounded-xl bg-white/10 border border-white/15 text-white flex items-center justify-center shrink-0 text-xl shadow-inner">
+                    <i class="fa-solid fa-building-columns text-white"></i>
+                  </div>
+                  <div
+                    class="space-y-1.5 text-xs sm:text-sm text-slate-300 leading-relaxed flex-1">
+                    <p>
+                      Cuando la incidencia corresponde a una falla de la
+                      <strong class="text-white">Dirección General de Impuestos Internos (DGII)</strong
+                      >, la solución depende de que la DGII restablezca su servicio.
+                      Mientras tanto, ICQ24 aplica su
+                      <a
+                        href="https://www.icq24.com/continuidad-de-servicio-icq24"
+                        class="text-blue-400 hover:text-blue-300 font-bold underline decoration-blue-400/60 underline-offset-2 transition-colors">Política de Contingencia y Continuidad del Servicio</a
+                      >.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    
+    <section
+      id="faqs"
+      class="py-16 border-b border-slate-200 bg-cover bg-center bg-no-repeat bg-fixed relative"
+      style="
+        background-image:
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.65),
+            rgba(255, 255, 255, 0.55)
+          ),
+          url(https://www.icq24.com/web/image/37691-5879228f/Background.webp);
+      ">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        
+        <details class="group">
+          <summary
+            class="text-center space-y-3 flex flex-col items-center cursor-pointer list-none select-none focus:outline-none">
+            <span class="eyebrow"> Resuelve tus dudas </span>
+            <h2 class="text-slate-900" style="font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; color: #0f172a">
+              Preguntas frecuentes sobre <span class="text-icqBlue" style="color: #0263e2; white-space: nowrap">Soporte ICQ24</span>
+            </h2>
+            <p class="text-slate-500 text-sm sm:text-base max-w-xl mx-auto">
+              Encuentra respuestas rápidas para optimizar tu experiencia y
+              resolver inquietudes.
+            </p>
+            <div class="pt-2">
+              <span
+                class="w-10 h-10 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-icqBlue group-open:rotate-180 transition-transform duration-300 hover:border-icqBlue hover:shadow-md">
+                <i
+                  class="fa-solid fa-chevron-down text-base"
+                  aria-hidden="true"></i>
+              </span>
+            </div>
+          </summary>
+
+          <div class="faq-main-content">
+            <div class="faq-main-content-inner space-y-4 pt-8">
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Qué es el Portal de Soporte ICQ24?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    El Portal de Soporte ICQ24 es el canal diseñado para
+                    centralizar las solicitudes de soporte y acompañamiento de
+                    nuestros clientes. Desde este espacio es posible gestionar
+                    requerimientos de forma organizada, realizar seguimiento a
+                    los casos y mantener una comunicación más eficiente con
+                    nuestro equipo.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Qué tipo de soporte brinda ICQ24?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    Nuestro equipo brinda soporte y acompañamiento especializado
+                    para ayudar a nuestros clientes a resolver incidencias,
+                    atender consultas y optimizar el uso de las soluciones
+                    implementadas. El objetivo es ofrecer un respaldo continuo
+                    que contribuya a la estabilidad y evolución de sus
+                    operaciones.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Por qué utilizar el Portal de Soporte?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    El portal permite centralizar las solicitudes en un único
+                    lugar, facilitando el seguimiento, la trazabilidad y una
+                    atención más organizada. Esto mejora la experiencia del
+                    cliente y permite una gestión más eficiente de cada
+                    requerimiento.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿El acompañamiento termina después de la
+                    implementación?</span
+                  >
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    No. En ICQ24 entendemos que una implementación es solo el
+                    comienzo. Nuestro equipo continúa acompañando a los clientes
+                    para atender nuevas necesidades, resolver incidencias y
+                    apoyar la evolución de sus operaciones a lo largo del
+                    tiempo.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Quiénes pueden acceder al Portal de Soporte ICQ24?</span
+                  >
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    El portal está disponible para clientes de ICQ24 que cuentan
+                    con servicios de soporte y acompañamiento. Si ya haces parte
+                    de nuestros clientes y necesitas acceso, nuestro equipo
+                    podrá orientarte durante el proceso de ingreso.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="soporte-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Cómo puedo contactar al equipo de soporte?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    Si eres cliente de ICQ24, puedes acceder al Portal de
+                    Soporte desde esta página para registrar tus solicitudes y
+                    realizar seguimiento a tus casos. Si deseas conocer más
+                    sobre nuestros servicios de soporte y acompañamiento, puedes
+                    comunicarte con nuestro equipo a través de los canales de
+                    contacto disponibles en nuestro sitio web.
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    
+    <script><![CDATA[
+      // Funcionalidades de Video Tutorial (YouTube)
+      function playTutorial() {
+        document.getElementById("video-thumbnail").classList.add("hidden");
+        document.getElementById("video-player").classList.remove("hidden");
+        const iframe = document.getElementById("youtube-iframe");
+        if (
+          iframe &&
+          (!iframe.src ||
+            iframe.src === window.location.href ||
+            iframe.src === "about:blank")
+        ) {
+          iframe.src =
+            "https://www.youtube.com/embed/70KMkBdSyXA?autoplay=1&rel=0";
+        }
+      }
+
+      function stopTutorial() {
+        document.getElementById("video-player").classList.add("hidden");
+        document.getElementById("video-thumbnail").classList.remove("hidden");
+        const iframe = document.getElementById("youtube-iframe");
+        if (iframe) {
+          iframe.src = "";
+        }
+      }
+
+      function initExperienceCarousel() {
+        const carousel = document.querySelector("[data-experience-carousel]");
+        if (!carousel) return;
+
+        const track = carousel.querySelector(".experience-carousel__track");
+        const slides = Array.from(
+          carousel.querySelectorAll(".experience-carousel__slide"),
+        );
+        const prevButton = carousel.querySelector("[data-experience-prev]");
+        const nextButton = carousel.querySelector("[data-experience-next]");
+        const dotsWrap = carousel.querySelector("[data-experience-dots]");
+
+        if (!track || !slides.length || !prevButton || !nextButton || !dotsWrap)
+          return;
+
+        let dots = [];
+        let ticking = false;
+
+        const getStep = () => {
+          const first = slides[0];
+          const second = slides[1];
+          return second
+            ? second.offsetLeft - first.offsetLeft
+            : first.offsetWidth;
+        };
+
+        const getVisibleSlides = () => {
+          const step = getStep() || track.clientWidth || 1;
+          return Math.max(1, Math.round(track.clientWidth / step));
+        };
+
+        const getMaxIndex = () =>
+          Math.max(0, slides.length - getVisibleSlides());
+
+        const getActiveIndex = () => {
+          const step = getStep();
+          if (!step) return 0;
+          return Math.min(getMaxIndex(), Math.round(track.scrollLeft / step));
+        };
+
+        const scrollToIndex = (index) => {
+          const safeIndex = Math.min(Math.max(index, 0), getMaxIndex());
+          track.scrollTo({
+            left: slides[safeIndex].offsetLeft - slides[0].offsetLeft,
+            behavior: "smooth",
+          });
+        };
+
+        const updateControls = () => {
+          const activeIndex = getActiveIndex();
+          prevButton.disabled = activeIndex === 0;
+          nextButton.disabled = activeIndex >= getMaxIndex();
+
+          dots.forEach((dot, index) => {
+            const isActive = index === activeIndex;
+            dot.classList.toggle("is-active", isActive);
+            dot.setAttribute("aria-current", isActive ? "true" : "false");
+          });
+        };
+
+        const buildDots = () => {
+          dotsWrap.innerHTML = "";
+          dots = Array.from({ length: getMaxIndex() + 1 }, (_, index) => {
+            const dot = document.createElement("button");
+            dot.type = "button";
+            dot.className = "experience-carousel__dot";
+            dot.setAttribute("aria-label", `Ir al beneficio ${index + 1}`);
+            dot.addEventListener("click", () => scrollToIndex(index));
+            dotsWrap.appendChild(dot);
+            return dot;
+          });
+        };
+
+        prevButton.addEventListener("click", () => {
+          scrollToIndex(getActiveIndex() - 1);
+        });
+
+        nextButton.addEventListener("click", () => {
+          scrollToIndex(getActiveIndex() + 1);
+        });
+
+        track.addEventListener("keydown", (event) => {
+          if (event.key === "ArrowLeft") {
+            event.preventDefault();
+            scrollToIndex(getActiveIndex() - 1);
+          }
+          if (event.key === "ArrowRight") {
+            event.preventDefault();
+            scrollToIndex(getActiveIndex() + 1);
+          }
+        });
+
+        track.addEventListener("scroll", () => {
+          if (ticking) return;
+          ticking = true;
+          window.requestAnimationFrame(() => {
+            updateControls();
+            ticking = false;
+          });
+        });
+
+        window.addEventListener("resize", () => {
+          buildDots();
+          scrollToIndex(getActiveIndex());
+          updateControls();
+        });
+
+        buildDots();
+        updateControls();
+      }
+
+      // Carrusel con ciclo infinito
+      document.addEventListener("DOMContentLoaded", function () {
+        function initExperienceCarousel() {
+          const carousel = document.querySelector("[data-experience-carousel]");
+          if (!carousel) return;
+
+          const track = carousel.querySelector(".experience-carousel__track");
+          const slides = Array.from(
+            carousel.querySelectorAll(".experience-carousel__slide"),
+          );
+          const prevButton = carousel.querySelector("[data-experience-prev]");
+          const nextButton = carousel.querySelector("[data-experience-next]");
+          const dotsWrap = carousel.querySelector("[data-experience-dots]");
+
+          if (
+            !track ||
+            !slides.length ||
+            !prevButton ||
+            !nextButton ||
+            !dotsWrap
+          )
+            return;
+
+          let dots = [];
+          let ticking = false;
+
+          const getStep = () => {
+            const first = slides[0];
+            const second = slides[1];
+            return second
+              ? second.offsetLeft - first.offsetLeft
+              : first.offsetWidth;
+          };
+
+          const getVisibleSlides = () => {
+            const step = getStep() || track.clientWidth || 1;
+            return Math.max(1, Math.round(track.clientWidth / step));
+          };
+
+          const getMaxIndex = () =>
+            Math.max(0, slides.length - getVisibleSlides());
+
+          const getActiveIndex = () => {
+            const step = getStep();
+            if (!step) return 0;
+            return Math.min(getMaxIndex(), Math.round(track.scrollLeft / step));
+          };
+
+          const scrollToIndex = (index) => {
+            const safeIndex = Math.min(Math.max(index, 0), getMaxIndex());
+            track.scrollTo({
+              left: slides[safeIndex].offsetLeft - slides[0].offsetLeft,
+              behavior: "smooth",
+            });
+          };
+
+          const updateControls = () => {
+            const activeIndex = getActiveIndex();
+
+            dots.forEach((dot, index) => {
+              const isActive = index === activeIndex;
+              dot.classList.toggle("is-active", isActive);
+              dot.setAttribute("aria-current", isActive ? "true" : "false");
+            });
+          };
+
+          const buildDots = () => {
+            dotsWrap.innerHTML = "";
+            dots = Array.from({ length: getMaxIndex() + 1 }, (_, index) => {
+              const dot = document.createElement("button");
+              dot.type = "button";
+              dot.className = "experience-carousel__dot";
+              dot.setAttribute("aria-label", `Ir al beneficio ${index + 1}`);
+              dot.addEventListener("click", () => scrollToIndex(index));
+              dotsWrap.appendChild(dot);
+              return dot;
+            });
+          };
+
+          prevButton.addEventListener("click", () => {
+            const activeIndex = getActiveIndex();
+            if (activeIndex === 0) {
+              scrollToIndex(getMaxIndex());
+            } else {
+              scrollToIndex(activeIndex - 1);
+            }
+          });
+
+          nextButton.addEventListener("click", () => {
+            const activeIndex = getActiveIndex();
+            if (activeIndex >= getMaxIndex()) {
+              scrollToIndex(0);
+            } else {
+              scrollToIndex(activeIndex + 1);
+            }
+          });
+
+          track.addEventListener("scroll", () => {
+            if (ticking) return;
+            ticking = true;
+            window.requestAnimationFrame(() => {
+              updateControls();
+              ticking = false;
+            });
+          });
+
+          window.addEventListener("resize", () => {
+            buildDots();
+            scrollToIndex(getActiveIndex());
+            updateControls();
+          });
+
+          buildDots();
+          updateControls();
+        }
+
+        function initStepsCarousel() {
+          const carousel = document.querySelector("[data-steps-carousel]");
+          if (!carousel) return;
+
+          const track = carousel.querySelector(".steps-carousel__track");
+          const slides = Array.from(
+            carousel.querySelectorAll(".steps-carousel__slide"),
+          );
+          const prevButton = carousel.querySelector("[data-steps-prev]");
+          const nextButton = carousel.querySelector("[data-steps-next]");
+          const dotsWrap = carousel.querySelector("[data-steps-dots]");
+
+          if (
+            !track ||
+            !slides.length ||
+            !prevButton ||
+            !nextButton ||
+            !dotsWrap
+          )
+            return;
+
+          let dots = [];
+          let ticking = false;
+
+          const getActiveIndex = () => {
+            const scrollLeft = track.scrollLeft;
+            const slideWidth = slides[0].offsetWidth || 1;
+            return Math.min(
+              slides.length - 1,
+              Math.max(0, Math.round(scrollLeft / slideWidth)),
+            );
+          };
+
+          const scrollToIndex = (index) => {
+            const safeIndex = Math.min(Math.max(index, 0), slides.length - 1);
+            track.scrollTo({
+              left: slides[safeIndex].offsetLeft - slides[0].offsetLeft,
+              behavior: "smooth",
+            });
+          };
+
+          const updateControls = () => {
+            const activeIndex = getActiveIndex();
+            dots.forEach((dot, index) => {
+              const isActive = index === activeIndex;
+              dot.classList.toggle("is-active", isActive);
+              dot.setAttribute("aria-current", isActive ? "true" : "false");
+            });
+          };
+
+          const buildDots = () => {
+            dotsWrap.innerHTML = "";
+            dots = slides.map((_, index) => {
+              const dot = document.createElement("button");
+              dot.type = "button";
+              dot.className = "experience-carousel__dot";
+              dot.setAttribute("aria-label", `Ir al paso ${index + 1}`);
+              dot.addEventListener("click", () => scrollToIndex(index));
+              dotsWrap.appendChild(dot);
+              return dot;
+            });
+          };
+
+          prevButton.addEventListener("click", () => {
+            const activeIndex = getActiveIndex();
+            if (activeIndex === 0) {
+              scrollToIndex(slides.length - 1);
+            } else {
+              scrollToIndex(activeIndex - 1);
+            }
+          });
+
+          nextButton.addEventListener("click", () => {
+            const activeIndex = getActiveIndex();
+            if (activeIndex >= slides.length - 1) {
+              scrollToIndex(0);
+            } else {
+              scrollToIndex(activeIndex + 1);
+            }
+          });
+
+          track.addEventListener("scroll", () => {
+            if (ticking) return;
+            ticking = true;
+            window.requestAnimationFrame(() => {
+              updateControls();
+              ticking = false;
+            });
+          });
+
+          window.addEventListener("resize", () => {
+            if (window.innerWidth < 768) {
+              updateControls();
+            }
+          });
+
+          buildDots();
+          updateControls();
+        }
+
+        setTimeout(initExperienceCarousel, 500);
+        setTimeout(initStepsCarousel, 500);
+      });
+    ]]></script>
+  </div>
+    </div>
+  </t>
+</t>

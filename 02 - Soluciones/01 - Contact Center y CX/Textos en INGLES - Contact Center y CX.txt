@@ -1,0 +1,729 @@
+TEXTOS EN INGLÉS (EE. UU.) — Contact Center y CX
+Formato de la ventana de traducción de Odoo · vista: soluciones-contact-center-cx-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: <span class="hero-eyebrow">SOLUCIONES CONTACT CENTER Y CX</span>
+EN: <span class="hero-eyebrow">CONTACT CENTER &amp; CX SOLUTIONS</span>
+
+002
+ES: Lleva tu operación de Contact Center <span class="accent">a un nuevo nivel de capacidad, inteligencia y CX.</span>
+EN: Take your contact center operation <span class="accent">to a new level of capacity, intelligence, and CX.</span>
+
+003
+ES: Reduce <strong style="color:#0f172a;font-weight:700">la fricción operativa</strong>, automatiza tareas y mejora <strong style="color:#0f172a;font-weight:700">la capacidad de respuesta</strong> de tu Contact Center. Conecta canales, procesos e <strong style="color:#0263e2;font-weight:700">inteligencia artificial</strong> para optimizar la atención, potenciar a tus agentes y ofrecer <strong style="color:#0f172a;font-weight:700">una experiencia más ágil, consistente y resolutiva</strong>.
+EN: Reduce <strong style="color:#0f172a;font-weight:700">operational friction</strong>, automate tasks, and improve your contact center's <strong style="color:#0f172a;font-weight:700">responsiveness</strong>. Connect channels, processes, and <strong style="color:#0263e2;font-weight:700">artificial intelligence</strong> to optimize service, empower your agents, and deliver <strong style="color:#0f172a;font-weight:700">a faster, more consistent, and more effective experience</strong>.
+
+004
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Evoluciona tu Contact Center
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Evolve your contact center
+
+005 (texto alternativo de imagen)
+ES: Gestión omnicanal de interacciones en Contact Center
+EN: Omnichannel interaction management in the contact center
+
+006
+ES: <span class="eyebrow">DESAFÍOS</span>
+EN: <span class="eyebrow">CHALLENGES</span>
+
+007
+ES: ¿Tu Contact Center está preparado para responder a las <span class="accent">nuevas exigencias del negocio?</span>
+EN: Is your contact center ready to meet <span class="accent">the new demands of your business?</span>
+
+008
+ES: El aumento de interacciones, las expectativas de los clientes y la <strong style="color:#0f172a;font-weight:700">complejidad tecnológica</strong> exigen operaciones cada vez más eficientes. Cuando los <strong style="color:#0263e2;font-weight:700">canales, sistemas y procesos no están conectados</strong>, la productividad, la calidad de atención y los costos se vuelven <strong style="color:#0f172a;font-weight:700">más difíciles de gestionar</strong>.
+EN: Growing interaction volumes, rising customer expectations, and <strong style="color:#0f172a;font-weight:700">technology complexity</strong> demand increasingly efficient operations. When <strong style="color:#0263e2;font-weight:700">channels, systems, and processes aren't connected</strong>, productivity, service quality, and costs become <strong style="color:#0f172a;font-weight:700">harder to manage</strong>.
+
+009 (igual)
+ES: 01
+EN: 01
+
+010
+ES: Costos operativos elevados
+EN: High operating costs
+
+011 (igual)
+ES: 02
+EN: 02
+
+012
+ES: Canales y sistemas desconectados
+EN: Disconnected channels and systems
+
+013 (igual)
+ES: 03
+EN: 03
+
+014
+ES: Baja productividad de los agentes
+EN: Low agent productivity
+
+015 (igual)
+ES: 04
+EN: 04
+
+016
+ES: Tiempos de atención y resolución prolongados
+EN: Long handling and resolution times
+
+017 (igual)
+ES: 05
+EN: 05
+
+018
+ES: Poca visibilidad y control operativo
+EN: Limited operational visibility and control
+
+019 (igual)
+ES: 06
+EN: 06
+
+020
+ES: Dificultad para escalar sin aumentar costos
+EN: Difficulty scaling without increasing costs
+
+021
+ES: El reto no es solo atender más interacciones, sino resolverlas mejor, con menos fricción y un uso más eficiente de los recursos.
+EN: The challenge isn't just handling more interactions — it's resolving them better, with less friction and smarter use of resources.
+
+022
+ES: <span class="eyebrow">POTENCIAL OPERATIVO</span>
+EN: <span class="eyebrow">OPERATIONAL POTENTIAL</span>
+
+023
+ES: Descubre cuánto puedes optimizar <span class="accent">con tu Contact Center.</span>
+EN: Discover how much you can optimize <span class="accent">in your contact center.</span>
+
+024
+ES: Identifica oportunidades de productividad, capacidad, automatización y ahorro a partir de las condiciones actuales de tu operación.
+EN: Identify opportunities for productivity, capacity, automation, and savings based on your operation's current conditions.
+
+025
+ES: Evalúa el potencial de tu Contact Center
+EN: Assess your contact center's potential
+
+026
+ES: <span class="potencial-pill"><i class="fa-solid fa-bolt" aria-hidden="true"/> Productividad</span> <span class="potencial-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"/> Capacidad</span> <span class="potencial-pill"><i class="fa-solid fa-gauge-high" aria-hidden="true"/> Eficiencia</span> <span class="potencial-pill"><i class="fa-solid fa-coins" aria-hidden="true"/> Costos</span>
+EN: <span class="potencial-pill"><i class="fa-solid fa-bolt" aria-hidden="true"/> Productivity</span> <span class="potencial-pill"><i class="fa-solid fa-layer-group" aria-hidden="true"/> Capacity</span> <span class="potencial-pill"><i class="fa-solid fa-gauge-high" aria-hidden="true"/> Efficiency</span> <span class="potencial-pill"><i class="fa-solid fa-coins" aria-hidden="true"/> Costs</span>
+
+027
+ES: Calcula el potencial de tu operación  →
+EN: Calculate your operation's potential →
+
+028
+ES: Ejercicio de diagnóstico referencial. No usa precios, licencias ni datos comerciales de Five9. Los resultados se basan en benchmarks de mercado público y son estimaciones orientativas.
+EN: Reference diagnostic exercise. It does not use Five9 pricing, licensing, or commercial data. Results are based on public market benchmarks and are indicative estimates.
+
+029 (texto alternativo de imagen)
+ES: Evaluación de potencial operativo y optimización de Contact Center
+EN: Operational potential assessment and contact center optimization
+
+030 (igual)
+ES: <span class="eyebrow">ICQ24 + FIVE9</span>
+EN: <span class="eyebrow">ICQ24 + FIVE9</span>
+
+031
+ES: Una plataforma. Capacidades conectadas. <span class="accent">Una operación que rinde más.</span>
+EN: One platform. Connected capabilities. <span class="accent">An operation that performs better.</span>
+
+032
+ES: <strong style="color:#0f172a;font-weight:700">Integramos Five9</strong> con tus procesos, sistemas y objetivos de negocio para conectar las capacidades de <strong style="color:#0263e2;font-weight:700">atención, automatización, inteligencia y gestión</strong> en una operación que responde mejor a las <strong style="color:#0f172a;font-weight:700">necesidades de tu organización</strong>.
+EN: <strong style="color:#0f172a;font-weight:700">We integrate Five9</strong> with your processes, systems, and business goals to connect <strong style="color:#0263e2;font-weight:700">customer service, automation, intelligence, and management</strong> capabilities into an operation that better meets your <strong style="color:#0f172a;font-weight:700">organization's needs</strong>.
+
+033
+ES: CAPACIDADES QUE TRABAJAN EN CONJUNTO
+EN: CAPABILITIES THAT WORK TOGETHER
+
+034
+ES: <span>01</span> Contact Center omnicanal
+EN: <span>01</span> Omnichannel contact center
+
+035
+ES: <span>02</span> IA &amp; automatización
+EN: <span>02</span> AI &amp; AUTOMATION
+
+036
+ES: <span>03</span> Gestión &amp; Workforce
+EN: <span>03</span> Management &amp; workforce
+
+037
+ES: <span>04</span> Analítica &amp; Integración
+EN: <span>04</span> Analytics &amp; integration
+
+038 (igual)
+ES: <span class="cap-box-num">01 / 04</span>
+EN: <span class="cap-box-num">01 / 04</span>
+
+039
+ES: Contact Center omnicanal
+EN: Omnichannel contact center
+
+040
+ES: Gestiona voz y canales digitales desde una operación unificada, con mayor continuidad y contexto en cada interacción.
+EN: Manage voice and digital channels from a unified operation, with greater continuity and context in every interaction.
+
+041 (igual)
+ES: <span class="cap-box-num">02 / 04</span>
+EN: <span class="cap-box-num">02 / 04</span>
+
+042
+ES: Inteligencia artificial &amp; automatización
+EN: Artificial intelligence &amp; automation
+
+043
+ES: Automatiza solicitudes, incorpora agentes virtuales y utiliza IA conversacional, agentes autónomos y asistencia inteligente para agilizar la atención.
+EN: Automate requests, deploy virtual agents, and use conversational AI, autonomous agents, and intelligent assistance to speed up service.
+
+044 (igual)
+ES: <span class="cap-box-num">03 / 04</span>
+EN: <span class="cap-box-num">03 / 04</span>
+
+045
+ES: Gestión &amp; Workforce
+EN: Management &amp; workforce
+
+046
+ES: Planifica recursos, monitorea el servicio, gestiona calidad y mejora el desempeño de los equipos.
+EN: Plan resources, monitor service levels, manage quality, and improve team performance.
+
+047 (igual)
+ES: <span class="cap-box-num">04 / 04</span>
+EN: <span class="cap-box-num">04 / 04</span>
+
+048
+ES: Analítica &amp; Integración
+EN: Analytics &amp; integration
+
+049
+ES: Conecta CRM, sistemas y datos operativos para obtener visibilidad, facilitar decisiones y optimizar procesos.
+EN: Connect your CRM, systems, and operational data to gain visibility, support decision-making, and optimize processes.
+
+050 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+051 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+052
+ES: La tecnología es el habilitador. ICQ24 la integra, adapta y lleva a tu operación para convertir sus capacidades en mejoras de servicio y desempeño.
+EN: Technology is the enabler. ICQ24 integrates it, tailors it, and brings it into your operation to turn its capabilities into better service and performance.
+
+053
+ES: Conoce nuestro ecosistema de soluciones  →
+EN: Explore our solutions ecosystem →
+
+054
+ES: <span class="eyebrow">EXPERIENCIA OMNICANAL</span>
+EN: <span class="eyebrow">OMNICHANNEL EXPERIENCE</span>
+
+055
+ES: Cada cliente elige cómo comunicarse. <span class="accent">Tu operación mantiene la continuidad.</span>
+EN: Every customer chooses how to reach you. <span class="accent">Your operation keeps the conversation going.</span>
+
+056
+ES: Conecta voz, chat, WhatsApp y otros canales digitales para gestionar interacciones con contexto, facilitar el seguimiento y ofrecer una experiencia consistente.
+EN: Connect voice, chat, WhatsApp, and other digital channels to manage interactions in context, simplify follow-up, and deliver a consistent experience.
+
+057
+ES: Voz &amp; Digital
+EN: Voice &amp; digital
+
+058
+ES: Atención integrada en diferentes canales.
+EN: Integrated service across every channel.
+
+059
+ES: Contexto unificado
+EN: Unified context
+
+060
+ES: Historial e información disponibles para dar continuidad.
+EN: History and information available to ensure continuity.
+
+061
+ES: Enrutamiento inteligente
+EN: Intelligent routing
+
+062
+ES: Dirige cada interacción al equipo, agente o flujo más adecuado según el contexto y las reglas de tu operación.
+EN: Route every interaction to the right team, agent, or flow based on context and your operation's rules.
+
+063
+ES: Seguimiento conectado
+EN: Connected follow-up
+
+064
+ES: Mantén la continuidad de cada conversación, incluso cuando cambia el canal o el responsable de la atención.
+EN: Keep every conversation going, even when the channel or the person handling it changes.
+
+065
+ES: Menos fragmentación para tus clientes. Mayor visibilidad y control para tu operación.
+EN: Less fragmentation for your customers. More visibility and control for your operation.
+
+066
+ES: Conoce el modelo para estructurar una operación realmente integrada y omnicanal  →
+EN: Learn the model for building a truly integrated, omnichannel operation →
+
+067
+ES: <span class="eyebrow">IA &amp; AUTOMATIZACIÓN</span>
+EN: <span class="eyebrow">AI &amp; AUTOMATION</span>
+
+068
+ES: Automatiza la atención. Potencia a tus agentes. <span class="accent">Resuelve más con inteligencia artificial.</span>
+EN: Automate service. Empower your agents. <span class="accent">Resolve more with artificial intelligence.</span>
+
+069
+ES: Incorpora IA avanzada a lo largo de tu operación para gestionar consultas, ejecutar procesos, asistir a tus equipos y reducir tareas que consumen tiempo y recursos.
+EN: Bring advanced AI across your operation to handle inquiries, execute processes, assist your teams, and reduce tasks that drain time and resources.
+
+070 (texto alternativo de imagen)
+ES: Comprende e interactúa con IA conversacional
+EN: Understand and engage with conversational AI
+
+071 (texto alternativo de imagen)
+ES: Ejecuta y gestiona procesos automatizados
+EN: Execute and manage automated processes
+
+072 (texto alternativo de imagen)
+ES: Asiste y potencia a los agentes en tiempo real
+EN: Assist and empower agents in real time
+
+073 (texto alternativo de imagen)
+ES: Analiza conversaciones y aprende de la operación
+EN: Analyze conversations and learn from the operation
+
+074
+ES: Comprende &amp; Interactúa
+EN: Understand &amp; engage
+
+075
+ES: Comprende la intención, el contexto y las necesidades del cliente para gestionar conversaciones naturales y brindar respuestas relevantes.
+EN: Understand customer intent, context, and needs to hold natural conversations and deliver relevant answers.
+
+076
+ES: Ejecuta &amp; Gestiona
+EN: Execute &amp; manage
+
+077
+ES: Consulta sistemas, ejecuta acciones y automatiza procesos para agilizar la atención y resolver solicitudes.
+EN: Query systems, take action, and automate processes to speed up service and resolve requests.
+
+078
+ES: Asiste &amp; Potencia
+EN: Assist &amp; empower
+
+079
+ES: Proporciona a los agentes información, recomendaciones y contexto en tiempo real para mejorar la gestión de cada interacción.
+EN: Give agents real-time information, recommendations, and context to handle every interaction better.
+
+080
+ES: Analiza &amp; Aprende
+EN: Analyze &amp; learn
+
+081
+ES: Analiza conversaciones, identifica patrones y detecta oportunidades para mejorar la calidad y el desempeño de la operación.
+EN: Analyze conversations, identify patterns, and uncover opportunities to improve quality and operational performance.
+
+082
+ES: La inteligencia artificial convierte la atención en una operación <strong style="color:#0263e2;font-weight:700">más ágil y asistida</strong>, liberando a los equipos de <strong style="color:#0f172a;font-weight:700">tareas repetitivas</strong> y aumentando su capacidad para gestionar <strong style="color:#0f172a;font-weight:700">interacciones de mayor valor</strong>.
+EN: Artificial intelligence turns customer service into a <strong style="color:#0263e2;font-weight:700">faster, assisted operation</strong> — freeing teams from <strong style="color:#0f172a;font-weight:700">repetitive tasks</strong> and increasing their capacity to handle <strong style="color:#0f172a;font-weight:700">higher-value interactions</strong>.
+
+083
+ES: Conoce nuestras capacidades de Automatización &amp; IA  →
+EN: Explore our Automation &amp; AI capabilities →
+
+084
+ES: <span class="eyebrow">INTELIGENCIA &amp; OPTIMIZACIÓN OPERATIVA</span>
+EN: <span class="eyebrow">INTELLIGENCE &amp; OPERATIONAL OPTIMIZATION</span>
+
+085
+ES: Toma el control de tu operación y <span class="accent">mejora su desempeño en tiempo real.</span>
+EN: Take control of your operation and <span class="accent">improve its performance in real time.</span>
+
+086
+ES: Al integrar capacidades de gestión a tu operación, podrás conectar planificación, supervisión, calidad y productividad para anticipar necesidades, detectar desviaciones y tomar mejores decisiones.
+EN: By adding management capabilities to your operation, you can connect planning, supervision, quality, and productivity to anticipate needs, detect deviations, and make better decisions.
+
+087
+ES: Workforce &amp; Planificación
+EN: Workforce &amp; planning
+
+088
+ES: Forecasting, dimensionamiento, programación y gestión de capacidad.
+EN: Forecasting, sizing, scheduling, and capacity management.
+
+089 (texto alternativo de imagen)
+ES: Workforce y planificación operativa en Contact Center
+EN: Workforce and operational planning in the contact center
+
+090
+ES: Supervisión en tiempo real
+EN: Real-time supervision
+
+091
+ES: Visibilidad de colas, servicio, disponibilidad y desempeño operativo.
+EN: Visibility into queues, service levels, availability, and operational performance.
+
+092 (texto alternativo de imagen)
+ES: Supervisión en tiempo real de colas y agentes
+EN: Real-time supervision of queues and agents
+
+093
+ES: Calidad &amp; Coaching
+EN: Quality &amp; coaching
+
+094
+ES: Evalúa interacciones, monitorea criterios de calidad y convierte los hallazgos en oportunidades de coaching y mejora.
+EN: Evaluate interactions, monitor quality criteria, and turn findings into coaching and improvement opportunities.
+
+095 (texto alternativo de imagen)
+ES: Gestión de calidad y coaching operativo
+EN: Quality management and operational coaching
+
+096
+ES: Analytics &amp; Performance
+EN: Analytics &amp; performance
+
+097
+ES: Indicadores, tendencias y análisis para orientar acciones de mejora.
+EN: Metrics, trends, and analysis to guide improvement actions.
+
+098 (texto alternativo de imagen)
+ES: Analítica y desempeño operativo en Contact Center
+EN: Analytics and operational performance in the contact center
+
+099
+ES: Anticipa necesidades, detecta desviaciones y convierte los datos operativos en acciones para mejorar continuamente el servicio, la productividad y la calidad.
+EN: Anticipate needs, detect deviations, and turn operational data into action to continuously improve service, productivity, and quality.
+
+100
+ES: Conoce nuestras capacidades de Inteligencia &amp; Optimización Operativa  →
+EN: Explore our Intelligence &amp; Operational Optimization capabilities →
+
+101
+ES: <span class="eyebrow">APLICACIÓN</span>
+EN: <span class="eyebrow">USE CASES</span>
+
+102
+ES: Tecnología aplicada a los procesos <span class="accent">que impulsan tu negocio.</span>
+EN: Technology applied to the processes <span class="accent">that drive your business.</span>
+
+103
+ES: Adaptamos las capacidades de Contact Center a los objetivos de cada área, conectando atención, gestión, automatización y seguimiento para mejorar la ejecución de los procesos.
+EN: We tailor contact center capabilities to each department's goals, connecting customer service, management, automation, and follow-up to improve how processes are executed.
+
+104
+ES: SERVICIO AL CLIENTE
+EN: CUSTOMER SERVICE
+
+105
+ES: Respuestas más oportunas, mayor continuidad y mejores capacidades de resolución.
+EN: Faster responses, greater continuity, and stronger resolution capabilities.
+
+106
+ES: VENTAS &amp; OUTBOUND
+EN: SALES &amp; OUTBOUND
+
+107
+ES: Mayor contactabilidad, gestión de campañas, seguimiento y aprovechamiento de oportunidades.
+EN: Higher contact rates, campaign management, follow-up, and better use of opportunities.
+
+108
+ES: COBRANZA &amp; RECUPERACIÓN
+EN: COLLECTIONS &amp; RECOVERY
+
+109
+ES: Gestión de contactos, priorización, seguimiento y automatización de procesos de cartera.
+EN: Contact management, prioritization, follow-up, and automation of portfolio processes.
+
+110
+ES: SOPORTE &amp; SERVICIO
+EN: SUPPORT &amp; SERVICE
+
+111
+ES: Gestión de requerimientos, consultas, escalamiento y continuidad de atención.
+EN: Request and inquiry management, escalation, and service continuity.
+
+112
+ES: Conoce cómo estas capacidades responden a los retos y necesidades de diferentes industrias.
+EN: See how these capabilities address the challenges and needs of different industries.
+
+113 (igual)
+ES: <i class="fa-solid fa-briefcase" aria-hidden="true"/> <span>BPO</span>
+EN: <i class="fa-solid fa-briefcase" aria-hidden="true"/> <span>BPO</span>
+
+114
+ES: <i class="fa-solid fa-building-columns" aria-hidden="true"/> <span>Servicios financieros</span>
+EN: <i class="fa-solid fa-building-columns" aria-hidden="true"/> <span>Financial services</span>
+
+115
+ES: <i class="fa-solid fa-tower-broadcast" aria-hidden="true"/> <span>Telecomunicaciones</span>
+EN: <i class="fa-solid fa-tower-broadcast" aria-hidden="true"/> <span>Telecommunications</span>
+
+116 (igual)
+ES: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/> <span>Retail</span>
+EN: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/> <span>Retail</span>
+
+117
+ES: <i class="fa-solid fa-shield-halved" aria-hidden="true"/> <span>Seguros</span>
+EN: <i class="fa-solid fa-shield-halved" aria-hidden="true"/> <span>Insurance</span>
+
+118 (igual)
+ES: <i class="fa-solid fa-bolt" aria-hidden="true"/> <span>Utilities</span>
+EN: <i class="fa-solid fa-bolt" aria-hidden="true"/> <span>Utilities</span>
+
+119
+ES: <i class="fa-solid fa-hospital" aria-hidden="true"/> <span>Salud</span>
+EN: <i class="fa-solid fa-hospital" aria-hidden="true"/> <span>Healthcare</span>
+
+120 (igual)
+ES: <i class="fa-solid fa-briefcase" aria-hidden="true"/><span>BPO</span>
+EN: <i class="fa-solid fa-briefcase" aria-hidden="true"/><span>BPO</span>
+
+121
+ES: <i class="fa-solid fa-building-columns" aria-hidden="true"/><span>Servicios financieros</span>
+EN: <i class="fa-solid fa-building-columns" aria-hidden="true"/><span>Financial services</span>
+
+122
+ES: <i class="fa-solid fa-tower-broadcast" aria-hidden="true"/><span>Telecomunicaciones</span>
+EN: <i class="fa-solid fa-tower-broadcast" aria-hidden="true"/><span>Telecommunications</span>
+
+123 (igual)
+ES: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/><span>Retail</span>
+EN: <i class="fa-solid fa-cart-shopping" aria-hidden="true"/><span>Retail</span>
+
+124
+ES: <i class="fa-solid fa-shield-halved" aria-hidden="true"/><span>Seguros</span>
+EN: <i class="fa-solid fa-shield-halved" aria-hidden="true"/><span>Insurance</span>
+
+125 (igual)
+ES: <i class="fa-solid fa-bolt" aria-hidden="true"/><span>Utilities</span>
+EN: <i class="fa-solid fa-bolt" aria-hidden="true"/><span>Utilities</span>
+
+126
+ES: <i class="fa-solid fa-hospital" aria-hidden="true"/><span>Salud</span>
+EN: <i class="fa-solid fa-hospital" aria-hidden="true"/><span>Healthcare</span>
+
+127
+ES: <span class="eyebrow">IMPACTO EN EL NEGOCIO</span>
+EN: <span class="eyebrow">BUSINESS IMPACT</span>
+
+128
+ES: Un Contact Center más eficiente genera valor <span class="accent">más allá de la atención.</span>
+EN: A more efficient contact center creates value <span class="accent">beyond customer service.</span>
+
+129
+ES: Experiencia del cliente · CX
+EN: Customer experience · CX
+
+130
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Atención más ágil y resolutiva.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Faster, more effective service.</span>
+
+131
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Continuidad entre canales.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Continuity across channels.</span>
+
+132
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Menor esfuerzo del cliente.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Less customer effort.</span>
+
+133
+ES: Contact Center
+EN: Contact center
+
+134
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Mayor productividad y capacidad de atención.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Higher productivity and service capacity.</span>
+
+135
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Optimización de recursos y procesos.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Optimized resources and processes.</span>
+
+136
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Control del desempeño y la calidad.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Control over performance and quality.</span>
+
+137
+ES: Dirección, Tecnología &amp; IT
+EN: Leadership, technology &amp; IT
+
+138
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Información para decisiones estratégicas.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Insights for strategic decisions.</span>
+
+139
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Ecosistema tecnológico conectado.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>A connected technology ecosystem.</span>
+
+140
+ES: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Escalabilidad y control de la operación.</span>
+EN: <i class="fa-solid fa-check" aria-hidden="true"/> <span>Scalability and operational control.</span>
+
+141
+ES: Descubre el impacto potencial en tu operación  →
+EN: Discover the potential impact on your operation →
+
+142
+ES: <span class="eyebrow">EL CAMBIO QUE GENERA VALOR</span>
+EN: <span class="eyebrow">THE SHIFT THAT CREATES VALUE</span>
+
+143
+ES: De una operación fragmentada a un Contact Center <span class="accent">conectado, inteligente y eficiente.</span>
+EN: From a fragmented operation to a <span class="accent">connected, intelligent, and efficient contact center.</span>
+
+144
+ES: ANTES · Operación tradicional
+EN: BEFORE · Traditional operation
+
+145
+ES: Fragmentada, manual y reactiva
+EN: Fragmented, manual, and reactive
+
+146
+ES: Canales aislados y sistemas desconectados.
+EN: Siloed channels and disconnected systems.
+
+147
+ES: Procesos manuales y tareas repetitivas.
+EN: Manual processes and repetitive tasks.
+
+148
+ES: Información dispersa y falta de contexto.
+EN: Scattered information and missing context.
+
+149
+ES: Gestión reactiva y visibilidad limitada.
+EN: Reactive management and limited visibility.
+
+150
+ES: Capacidad condicionada por la disponibilidad de recursos.
+EN: Capacity limited by resource availability.
+
+151
+ES: DESPUÉS · Operación optimizada
+EN: AFTER · Optimized operation
+
+152
+ES: Integrada, automatizada e inteligente
+EN: Integrated, automated, and intelligent
+
+153
+ES: Canales conectados y experiencia omnicanal.
+EN: Connected channels and an omnichannel experience.
+
+154
+ES: Procesos automatizados e interacciones inteligentes.
+EN: Automated processes and intelligent interactions.
+
+155
+ES: Información centralizada y contextualizada.
+EN: Centralized, contextualized information.
+
+156
+ES: Supervisión, analítica y gestión proactiva.
+EN: Supervision, analytics, and proactive management.
+
+157
+ES: Mayor capacidad y aprovechamiento de recursos.
+EN: Greater capacity and better use of resources.
+
+158
+ES: No es solo incorporar tecnología. Es cambiar la forma en que tu Contact Center atiende, gestiona y genera resultados.
+EN: It's not just about adding technology. It's about changing how your contact center serves customers, manages its work, and delivers results.
+
+159
+ES: <span class="eyebrow">CONTACT CENTER · OMNICANALIDAD · CX</span>
+EN: <span class="eyebrow">CONTACT CENTER · OMNICHANNEL · CX</span>
+
+160
+ES: Preguntas frecuentes sobre <span class="accent">Soluciones de Contact Center y CX</span>
+EN: Frequently asked questions about <span class="accent">Contact Center &amp; CX Solutions</span>
+
+161
+ES: <span class="faq-q-text">¿Qué soluciones de Contact Center ofrece ICQ24?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What contact center solutions does ICQ24 offer?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+162
+ES: ICQ24 implementa soluciones de Contact Center que integran canales de atención, gestión de interacciones, herramientas para agentes, supervisión, analítica y optimización operativa. Estas capacidades permiten a las organizaciones mejorar la experiencia del cliente, aumentar la productividad y gestionar sus operaciones de atención con mayor eficiencia, visibilidad y control.
+EN: ICQ24 implements contact center solutions that integrate service channels, interaction management, agent tools, supervision, analytics, and operational optimization. These capabilities help organizations improve the customer experience, increase productivity, and run their customer service operations with greater efficiency, visibility, and control.
+
+163
+ES: <span class="faq-q-text">¿Qué es un Contact Center omnicanal y cómo mejora la experiencia del cliente?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">What is an omnichannel contact center, and how does it improve the customer experience?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+164
+ES: Un Contact Center omnicanal conecta canales como voz, chat, WhatsApp y otros medios digitales para gestionar las interacciones desde una operación integrada. Permite mantener el contexto de las conversaciones, dar continuidad a las solicitudes y ofrecer una experiencia consistente, mientras facilita el seguimiento y la gestión de la atención.
+EN: An omnichannel contact center connects channels such as voice, chat, WhatsApp, and other digital channels to manage interactions from a single, integrated operation. It preserves conversation context, ensures continuity for every request, and delivers a consistent experience, while making service easier to track and manage.
+
+165
+ES: <span class="faq-q-text">¿Cómo mejorar la productividad y eficiencia de un Contact Center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can you improve contact center productivity and efficiency?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+166
+ES: La productividad de un Contact Center puede mejorar mediante la integración de canales y sistemas, la automatización de tareas repetitivas, la optimización de los tiempos de atención, una mejor planificación de agentes y el análisis del desempeño operativo. Estas capacidades ayudan a aprovechar mejor los recursos, aumentar la capacidad de atención y mejorar los niveles de resolución.
+EN: Contact center productivity improves by integrating channels and systems, automating repetitive tasks, optimizing handling times, planning agent schedules more effectively, and analyzing operational performance. These capabilities help you make better use of resources, increase service capacity, and raise resolution rates.
+
+167
+ES: <span class="faq-q-text">¿Cómo mejorar la experiencia del cliente en un Contact Center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How can you improve the customer experience in a contact center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+168
+ES: La experiencia del cliente mejora cuando la atención es ágil, consistente y contextualizada. Integrar los canales de comunicación, facilitar el acceso a la información, reducir transferencias innecesarias y dar continuidad a las interacciones permite disminuir el esfuerzo del cliente y ofrecer una atención más resolutiva en cada punto de contacto.
+EN: The customer experience improves when service is fast, consistent, and contextual. Integrating communication channels, making information easy to access, reducing unnecessary transfers, and ensuring continuity across interactions lowers customer effort and delivers more effective service at every touchpoint.
+
+169
+ES: <span class="faq-q-text">¿Un Contact Center se puede integrar con CRM y otros sistemas empresariales?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">Can a contact center integrate with a CRM and other business systems?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+170
+ES: Sí. Las plataformas de Contact Center pueden integrarse con CRM, sistemas de gestión y otras aplicaciones empresariales para conectar información del cliente, facilitar el trabajo de los agentes y mejorar la continuidad de los procesos. Estas integraciones permiten reducir la fragmentación de información, agilizar las interacciones y obtener mayor visibilidad sobre la operación.
+EN: Yes. Contact center platforms can integrate with CRMs, management systems, and other business applications to connect customer information, simplify agents' work, and improve process continuity. These integrations reduce information silos, speed up interactions, and provide greater visibility into the operation.
+
+171
+ES: <span class="faq-q-text">¿Cómo ayuda ICQ24 a transformar y optimizar un Contact Center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+EN: <span class="faq-q-text">How does ICQ24 help transform and optimize a contact center?</span> <span class="faq-icon"> <i class="fa-solid fa-chevron-down" aria-hidden="true"/> </span>
+
+172
+ES: ICQ24 acompaña a las organizaciones en la evolución de sus operaciones de Contact Center mediante la implementación e integración de plataformas, canales, procesos y capacidades de gestión. Con soluciones como Five9, conecta omnicanalidad, herramientas para agentes, analítica y automatización para mejorar el servicio, optimizar recursos y alinear la tecnología con los objetivos del negocio.
+EN: ICQ24 helps organizations evolve their contact center operations by implementing and integrating platforms, channels, processes, and management capabilities. With solutions like Five9, we connect omnichannel service, agent tools, analytics, and automation to improve service, optimize resources, and align technology with business goals.
+
+173 (texto alternativo de imagen)
+ES: Soluciones de Contact Center y CX con ICQ24 y Five9
+EN: Contact Center &amp; CX solutions with ICQ24 and Five9
+
+174
+ES: Identifica las oportunidades de mejora de <span class="accent">tu Contact Center.</span>
+EN: Identify the improvement opportunities in <span class="accent">your contact center.</span>
+
+175
+ES: Evalúa los <strong style="color:#ffffff;font-weight:700">desafíos de tu operación</strong> y descubre cómo integrar <strong style="color:#60a5fa;font-weight:700">omnicanalidad, automatización, inteligencia artificial y optimización</strong> para mejorar la atención, aprovechar mejor tus recursos y fortalecer el <strong style="color:#ffffff;font-weight:700">desempeño de tu negocio</strong>.
+EN: Assess your <strong style="color:#ffffff;font-weight:700">operation's challenges</strong> and discover how to integrate <strong style="color:#60a5fa;font-weight:700">omnichannel, automation, artificial intelligence, and optimization</strong> to improve service, make better use of your resources, and strengthen your <strong style="color:#ffffff;font-weight:700">business performance</strong>.
+
+176
+ES: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Solicita una demo personalizada
+EN: <i class="fa-solid fa-calendar-check" aria-hidden="true"/> Request a personalized demo
+
+177
+ES: Conoce Five9 con ICQ24  →
+EN: Explore Five9 with ICQ24 →

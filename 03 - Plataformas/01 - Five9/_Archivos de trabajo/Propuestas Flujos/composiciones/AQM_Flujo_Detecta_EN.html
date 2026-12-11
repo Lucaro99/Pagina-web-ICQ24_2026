@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<title>AQM_Flujo_Detecta</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="base.css" />
+<link rel="stylesheet" href="slides.css" />
+<link rel="stylesheet" href="flujo.css" />
+<link rel="stylesheet" href="flujos.css" />
+<script>if (location.search.includes("white")) document.documentElement.classList.add("white");</script>
+</head>
+<body data-seq-start="1300" data-seq-step="550">
+<div class="canvas" style="width:1400px;height:1100px">
+  <div class="win" style="left:60px;top:220px;width:900px">
+    <div class="win-h" style="margin-bottom:14px">
+      <div class="l"><div class="ico"><i class="fa-solid fa-crosshairs"></i></div><h3>Findings detected<small>What manual review misses</small></h3></div>
+    </div>
+    <div class="feed">
+      <div class="ev" data-seq="0" data-from="left"><span class="ei" style="background:#fdecea;color:#c2321f"><i class="fa-solid fa-triangle-exclamation"></i></span><div>Compliance risk<small>Legal disclosure not read · Call #5120</small></div><span class="tag" style="background:#fdecea;color:#c2321f;border-color:#f8c9c3">Risk</span></div>
+      <div class="ev" data-seq="1" data-from="left"><span class="ei" style="background:#fef6e4;color:#b27c06"><i class="fa-solid fa-rotate"></i></span><div>Customer friction<small>Repeats the issue 3 times · Chat #2291</small></div><span class="tag yellow">Friction</span></div>
+      <div class="ev" data-seq="2" data-from="left"><span class="ei" style="background:var(--blue-light);color:var(--blue)"><i class="fa-solid fa-user-clock"></i></span><div>Agent behavior<small>Long silences · Call #5133</small></div><span class="tag">Conduct</span></div>
+      <div class="ev" data-seq="3" data-from="left"><span class="ei" style="background:var(--green-bg);color:#1f7a45"><i class="fa-solid fa-lightbulb"></i></span><div>Opportunity<small>Interest in an upgrade · WhatsApp #881</small></div><span class="tag green">Opportunity</span></div>
+    </div>
+  </div>
+  <div class="card fl" style="left:950px;top:40px;width:420px">
+    <div class="t-sub">Detected today</div>
+    <div style="display:flex;align-items:baseline;gap:16px;margin-top:8px"><div class="big">148</div><span class="pill yellow" style="font-size:19px;padding:8px 16px">findings</span></div>
+  </div>
+  <div class="card fl" style="left:840px;top:900px;width:530px;display:flex;gap:22px;align-items:center">
+    <div class="ico md"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+    <div><div class="t-title">Automatic detection</div><div class="t-sub">Without listening call by call</div></div>
+  </div>
+</div>
+</body>
+<script src="anim.js"></script>
+</html>

@@ -1,0 +1,705 @@
+TEXTOS EN INGLÉS (EE. UU.) — Agentes Virtuales (IVA)
+Formato de la ventana de traducción de Odoo · vista: Five9-Intelligent-Virtual-Agents-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001 (igual)
+ES: <span class="eyebrow"> FIVE9 INTELLIGENT VIRTUAL AGENTS (IVAS) </span>
+EN: <span class="eyebrow"> FIVE9 INTELLIGENT VIRTUAL AGENTS (IVAS) </span>
+
+002
+ES: <span class="text-icqBlue">Agentes Virtuales Inteligentes:</span> Automatiza conversaciones complejas con IA que entiende, actúa y resuelve
+EN: <span class="text-icqBlue">Intelligent Virtual Agents:</span> Automate complex conversations with AI that understands, acts, and resolves
+
+003
+ES: <strong style="color:#0f172a;font-weight:700">Los IVAs de Five9</strong> combinan <strong style="color:#0263e2;font-weight:700">IA conversacional</strong>, automatización inteligente y capacidades avanzadas de resolución para atender conversaciones de voz y canales digitales, ayudando a <strong style="color:#0f172a;font-weight:700">reducir costos</strong>, aumentar <strong style="color:#0f172a;font-weight:700">la resolución automática</strong> y mantener experiencias más rápidas, naturales y consistentes para tus clientes.
+EN: <strong style="color:#0f172a;font-weight:700">Five9 IVAs</strong> combine <strong style="color:#0263e2;font-weight:700">conversational AI</strong>, intelligent automation, and advanced resolution capabilities to handle voice and digital conversations — helping you <strong style="color:#0f172a;font-weight:700">reduce costs</strong>, increase <strong style="color:#0f172a;font-weight:700">automated resolution</strong>, and deliver faster, more natural, and more consistent experiences to your customers.
+
+004
+ES: <span>Descubre cuánto puede automatizar tu operación</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Discover how much your operation can automate</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+
+005 (texto alternativo de imagen)
+ES: Demostración visual de Agentes Virtuales Inteligentes Five9 y asistente de voz con IA
+EN: Visual demo of Five9 Intelligent Virtual Agents and an AI voice assistant
+
+006
+ES: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Atención automatizada 24/7</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>IA conversacional con contexto y continuidad</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Mayor resolución sin intervención humana</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Escalabilidad sin aumentar costos operativos</span> </span>
+EN: <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>24/7 automated service</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Conversational AI with context and continuity</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Higher resolution without human intervention</span> </span> <span class="inline-flex items-center gap-1.5"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Scalability without higher operating costs</span> </span>
+
+007
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Atención automatizada 24/7</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>24/7 automated service</span> </span>
+
+008
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>IA conversacional con contexto y continuidad</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Conversational AI with context and continuity</span> </span>
+
+009
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Mayor resolución sin intervención humana</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Higher resolution without human intervention</span> </span>
+
+010
+ES: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Escalabilidad sin aumentar costos operativos</span> </span>
+EN: <span class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100"> <i class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0" aria-hidden="true"/> <span>Scalability without higher operating costs</span> </span>
+
+011
+ES: <span class="eyebrow"> EL VERDADERO DESAFÍO EN LA AUTOMATIZACIÓN </span>
+EN: <span class="eyebrow"> THE REAL CHALLENGE OF AUTOMATION </span>
+
+012
+ES: Cuando automatizar genera más fricción que eficiencia, <span class="text-icqBlue">el problema no es la IA</span>
+EN: When automation creates more friction than efficiency, <span class="text-icqBlue">AI isn't the problem</span>
+
+013
+ES: Muchas organizaciones implementan bots o automatizaciones, pero terminan enfrentando:
+EN: Many organizations deploy bots or automations, only to end up facing:
+
+014
+ES: Conversaciones rígidas y poco naturales
+EN: Rigid, unnatural conversations
+
+015
+ES: Incapacidad para resolver solicitudes complejas
+EN: Inability to resolve complex requests
+
+016
+ES: Transferencias sin contexto hacia agentes humanos
+EN: Handoffs to human agents without context
+
+017
+ES: Automatizaciones difíciles de mantener y escalar
+EN: Automations that are hard to maintain and scale
+
+018
+ES: Experiencias inconsistentes entre canales
+EN: Inconsistent experiences across channels
+
+019
+ES: Falta de control y gobernanza sobre la IA
+EN: Lack of control and governance over AI
+
+020
+ES: El problema no es automatizar.
+EN: Automation isn't the problem.
+
+021
+ES: Es utilizar herramientas desconectadas del customer journey, los datos y la operación real del Contact Center.
+EN: The problem is using tools that are disconnected from the customer journey, the data, and the real contact center operation.
+
+022
+ES: <span class="eyebrow"> DEFINICIÓN &amp; ARQUITECTURA </span>
+EN: <span class="eyebrow"> DEFINITION &amp; ARCHITECTURE </span>
+
+023
+ES: ¿Qué son los <span class="text-icqBlue">Agentes Virtuales Inteligentes de Five9?</span>
+EN: What are <span class="text-icqBlue">Five9 Intelligent Virtual Agents?</span>
+
+024
+ES: Los IVAS son agentes virtuales impulsados por IA conversacional diseñados para automatizar interacciones de voz y canales digitales de forma natural, contextual y segura.
+EN: IVAs are virtual agents powered by conversational AI, designed to automate voice and digital interactions in a natural, contextual, and secure way.
+
+025
+ES: La plataforma permite implementar:
+EN: The platform lets you deploy:
+
+026 (igual)
+ES: Voice Intelligent Virtual Agents (IVAs)
+EN: Voice Intelligent Virtual Agents (IVAs)
+
+027
+ES: Automatizan conversaciones telefónicas mediante IA conversacional avanzada, permitiendo resolver solicitudes de forma natural sin depender de menús rígidos o experiencias tradicionales de IVR.
+EN: Automate phone conversations with advanced conversational AI, resolving requests naturally without relying on rigid menus or traditional IVR experiences.
+
+028 (igual)
+ES: Digital Intelligent Virtual Agents (DIVAs)
+EN: Digital Intelligent Virtual Agents (DIVAs)
+
+029
+ES: Automatizan conversaciones en canales digitales como chat web, aplicaciones de mensajería y otros puntos de contacto digitales, manteniendo el mismo contexto y experiencia de atención.
+EN: Automate conversations on digital channels such as web chat, messaging apps, and other digital touchpoints, keeping the same context and service experience.
+
+030 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta anterior
+EN: Previous card
+
+031 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 1
+EN: Card 1
+
+032 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 2
+EN: Card 2
+
+033 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta siguiente
+EN: Next card
+
+034
+ES: A diferencia de los bots tradicionales, Five9 IVAs:
+EN: Unlike traditional bots, Five9 IVAs:
+
+035
+ES: Comprenden intención, contexto y sentimiento
+EN: Understand intent, context, and sentiment
+
+036
+ES: Ejecutan acciones dentro de sistemas empresariales
+EN: Take action within enterprise systems
+
+037
+ES: Aprenden continuamente de cada interacción
+EN: Learn continuously from every interaction
+
+038
+ES: Escalan conversaciones con contexto completo
+EN: Scale conversations with full context
+
+039
+ES: Operan bajo modelos de gobernanza y control enterprise
+EN: Operate under enterprise governance and control models
+
+040 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 3
+EN: Card 3
+
+041 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 4
+EN: Card 4
+
+042 (etiqueta para lectores de pantalla (no se ve))
+ES: Tarjeta 5
+EN: Card 5
+
+043
+ES: No son simples flujos automatizados.
+EN: They're not just automated flows.
+
+044
+ES: Son una capa de inteligencia diseñada para automatizar CX sin perder calidad humana ni control operativo.
+EN: They're an intelligence layer designed to automate CX without losing the human touch or operational control.
+
+045
+ES: <span>Evalúa tu potencial de automatización con IA conversacional</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"/>
+EN: <span>Assess your automation potential with conversational AI</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"/>
+
+046
+ES: <span class="eyebrow">CAPACIDADES ENTERPRISE </span>
+EN: <span class="eyebrow">ENTERPRISE CAPABILITIES </span>
+
+047
+ES: Capacidades que convierten la IA conversacional <span class="text-icqBlue">en resolución real</span>
+EN: Capabilities that turn conversational AI <span class="text-icqBlue">into real resolution</span>
+
+048 (etiqueta para lectores de pantalla (no se ve))
+ES: Anterior
+EN: Previous
+
+049 (etiqueta para lectores de pantalla (no se ve))
+ES: Siguiente
+EN: Next
+
+050
+ES: Conversaciones naturales con calidad humana
+EN: Natural, human-quality conversations
+
+051
+ES: IA de voz avanzada diseñada para mantener conversaciones fluidas, contextuales y con baja latencia, evitando experiencias robóticas.
+EN: Advanced voice AI designed for fluid, contextual, low-latency conversations — no robotic experiences.
+
+052
+ES: Voice AI y Digital AI en una misma estrategia
+EN: Voice AI and Digital AI in a single strategy
+
+053
+ES: Automatización unificada para voz, chat y canales digitales bajo un único modelo operativo.
+EN: Unified automation for voice, chat, and digital channels under one operating model.
+
+054
+ES: Automatización híbrida con control enterprise
+EN: Hybrid automation with enterprise control
+
+055
+ES: Combinación de workflows determinísticos y automatización agéntica para mantener flexibilidad, precisión y gobernanza operacional.
+EN: A combination of deterministic workflows and agentic automation for flexibility, accuracy, and operational governance.
+
+056
+ES: Resolución conectada al negocio
+EN: Resolution connected to the business
+
+057
+ES: Integración con CRM, sistemas empresariales y bases de conocimiento para ejecutar acciones reales.
+EN: Integration with CRMs, enterprise systems, and knowledge bases to take real action.
+
+058
+ES: IA colaborativa entre agentes virtuales y humanos
+EN: Collaborative AI between virtual and human agents
+
+059
+ES: Transferencias con contexto completo para una experiencia continua.
+EN: Handoffs with full context for a seamless experience.
+
+060
+ES: Gobernanza y control enterprise
+EN: Enterprise governance and control
+
+061
+ES: Políticas de seguridad, monitoreo, trazabilidad y cumplimiento para implementar IA de forma responsable y escalable.
+EN: Security policies, monitoring, traceability, and compliance to implement AI responsibly and at scale.
+
+062
+ES: Soporte multilingüe y regionalizado
+EN: Multilingual, region-ready support
+
+063
+ES: Capacidad para operar en múltiples idiomas y variantes regionales, incluyendo español e inglés contextualizados.
+EN: Ability to operate in multiple languages and regional variants, including contextualized Spanish and English.
+
+064
+ES: Este enfoque permite construir operaciones de CX impulsadas por IA sin perder control, trazabilidad ni calidad de servicio.
+EN: This approach lets you build AI-driven CX operations without losing control, traceability, or service quality.
+
+065
+ES: <span class="eyebrow"> EFICIENCIA OPERACIONAL </span>
+EN: <span class="eyebrow"> OPERATIONAL EFFICIENCY </span>
+
+066
+ES: La fricción operativa que <span class="text-icqBlue">Five9 IVAs elimina</span>
+EN: The operational friction <span class="text-icqBlue">Five9 IVAs eliminate</span>
+
+067
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Altos volúmenes de contactos repetitivos</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">High volumes of repetitive contacts</span>
+
+068
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Saturación de agentes y largas esperas</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Overloaded agents and long wait times</span>
+
+069
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Transferencias sin contexto</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Handoffs without context</span>
+
+070
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Baja adopción del autoservicio</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Low self-service adoption</span>
+
+071
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Escalamiento costoso de operaciones humanas</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Costly scaling of human operations</span>
+
+072
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Experiencias inconsistentes entre canales</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Inconsistent experiences across channels</span>
+
+073
+ES: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Automatizaciones difíciles de mantener</span>
+EN: <i class="fa-solid fa-circle-check text-icqBlue text-lg" aria-hidden="true"/> <span class="text-xs sm:text-sm font-bold text-slate-800">Automations that are hard to maintain</span>
+
+074 (texto alternativo de imagen)
+ES: Diagrama descriptivo de eliminación de fricción operacional mediante Five9 IVAs
+EN: Diagram showing how Five9 IVAs eliminate operational friction
+
+075
+ES: <span class="eyebrow"> CASOS DE USO POR ÁREA </span>
+EN: <span class="eyebrow"> USE CASES BY DEPARTMENT </span>
+
+076
+ES: Dónde generan valor <span class="text-icqBlue">los IVAs</span>
+EN: Where <span class="text-icqBlue">IVAs create value</span>
+
+077
+ES: Casos de uso más comunes para Five9 IVAs.
+EN: The most common use cases for Five9 IVAs.
+
+078
+ES: Los Agentes Virtuales Inteligentes pueden automatizar procesos de alto volumen en distintas áreas del negocio, permitiendo escalar la atención sin incrementar costos operativos.
+EN: Intelligent Virtual Agents can automate high-volume processes across different areas of the business, letting you scale service without increasing operating costs.
+
+079 (etiqueta para lectores de pantalla (no se ve))
+ES: Caso anterior
+EN: Previous case
+
+080 (etiqueta para lectores de pantalla (no se ve))
+ES: Caso siguiente
+EN: Next case
+
+081
+ES: Atención al Cliente
+EN: Customer Service
+
+082
+ES: <span class="text-xs font-bold text-slate-500 block uppercase">Casos de uso:</span>
+EN: <span class="text-xs font-bold text-slate-500 block uppercase">Use cases:</span>
+
+083
+ES: Consultas de estado, seguimiento de solicitudes, validaciones y soporte de primer nivel
+EN: Status inquiries, request tracking, validations, and tier-1 support
+
+084
+ES: <span class="text-xs text-slate-500">Optimización de FCR y autoservicio directo</span>
+EN: <span class="text-xs text-slate-500">Higher FCR and direct self-service</span>
+
+085
+ES: Ventas
+EN: Sales
+
+086
+ES: Calificación de prospectos, agendamiento de citas, seguimiento comercial y recuperación de leads
+EN: Lead qualification, appointment scheduling, sales follow-up, and lead recovery
+
+087
+ES: <span class="text-xs text-slate-500">Conversión 24/7 sin demora comercial</span>
+EN: <span class="text-xs text-slate-500">24/7 conversion with no sales delays</span>
+
+088
+ES: Cobranza
+EN: Collections
+
+089
+ES: Recordatorios de pago, acuerdos de pago, validación de información y gestión preventiva
+EN: Payment reminders, payment arrangements, information validation, and preventive management
+
+090
+ES: <span class="text-xs text-slate-500">Gestión de mora temprana con trato empático</span>
+EN: <span class="text-xs text-slate-500">Early-stage delinquency management with an empathetic approach</span>
+
+091
+ES: Servicio Técnico
+EN: Technical Support
+
+092
+ES: Diagnóstico inicial, apertura de tickets y resolución de incidentes frecuentes
+EN: Initial diagnosis, ticket creation, and resolution of common incidents
+
+093
+ES: <span class="text-xs text-slate-500">Reducción de carga en Nivel 1</span>
+EN: <span class="text-xs text-slate-500">Lighter tier-1 workload</span>
+
+094
+ES: Recursos Humanos
+EN: Human Resources
+
+095
+ES: Solicitudes internas, consultas de empleados y procesos de onboarding
+EN: Internal requests, employee inquiries, and onboarding processes
+
+096
+ES: <span class="text-xs text-slate-500">Atención ágil para colaboradores</span>
+EN: <span class="text-xs text-slate-500">Fast support for employees</span>
+
+097
+ES: Sector Salud
+EN: Healthcare
+
+098
+ES: Confirmación de citas, recordatorios, validación de información y seguimiento de pacientes
+EN: Appointment confirmations, reminders, information validation, and patient follow-up
+
+099
+ES: <span class="text-xs text-slate-500">Reducción de ausentismo médico</span>
+EN: <span class="text-xs text-slate-500">Fewer missed appointments</span>
+
+100
+ES: Los IVAs permiten automatizar interacciones repetitivas mientras los agentes se enfocan en casos de mayor valor para el negocio.
+EN: IVAs automate repetitive interactions while agents focus on higher-value cases for the business.
+
+101
+ES: <span class="eyebrow text-icqBlue"> CASO DE USO APLICADO </span>
+EN: <span class="eyebrow text-icqBlue"> APPLIED USE CASE </span>
+
+102
+ES: Caso de uso: Cómo se aplica la IA conversacional <span class="text-icqBlue">en procesos de ventas reales</span>
+EN: Use case: How conversational AI is applied <span class="text-icqBlue">to real sales processes</span>
+
+103
+ES: Muchas organizaciones comienzan automatizando consultas simples, pero el verdadero valor aparece cuando la IA ayuda a ejecutar procesos completos de negocio.
+EN: Many organizations start by automating simple inquiries, but the real value appears when AI helps execute complete business processes.
+
+104
+ES: En este caso de uso podrás ver cómo <strong style="color:#ffffff;font-weight:700">un Agente Virtual Inteligente</strong> puede atender prospectos, recopilar información, <strong style="color:#ffffff;font-weight:700">calificar oportunidades</strong> y transferir conversaciones listas para el equipo comercial <strong style="color:#ffffff;font-weight:700">sin intervención manual</strong>.
+EN: In this use case, you'll see how <strong style="color:#ffffff;font-weight:700">an Intelligent Virtual Agent</strong> can engage prospects, collect information, <strong style="color:#ffffff;font-weight:700">qualify opportunities</strong>, and hand off sales-ready conversations to the sales team with <strong style="color:#ffffff;font-weight:700">no manual intervention</strong>.
+
+105
+ES: <span style="color: #0f172a !important">Explorar caso de uso de IA Conversacional para Ventas</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" style="color: #0f172a !important" aria-hidden="true"/>
+EN: <span style="color: #0f172a !important">Explore the Conversational AI for Sales use case</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" style="color: #0f172a !important" aria-hidden="true"/>
+
+106 (texto alternativo de imagen)
+ES: Caso de uso de IA Conversacional para Ventas
+EN: Conversational AI for Sales use case
+
+107
+ES: <span class="eyebrow"> BENEFICIOS MULTINIVEL </span>
+EN: <span class="eyebrow"> MULTI-LEVEL BENEFITS </span>
+
+108
+ES: Impacto real en <span class="text-icqBlue">CX, Operaciones y Dirección</span>
+EN: Real impact on <span class="text-icqBlue">CX, Operations, and Leadership</span>
+
+109
+ES: Experiencia del Cliente (CX)
+EN: Customer Experience (CX)
+
+110
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Atención inmediata 24/7</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Immediate 24/7 service</span>
+
+111
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Conversaciones más naturales y personalizadas</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>More natural, personalized conversations</span>
+
+112
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor esfuerzo del cliente</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Less customer effort</span>
+
+113
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor continuidad entre automatización y atención humana</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater continuity between automation and human service</span>
+
+114
+ES: Operación
+EN: Operations
+
+115
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor capacidad de autoservicio efectivo</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater effective self-service capacity</span>
+
+116
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Reducción de carga operativa sobre agentes</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Lighter operational workload for agents</span>
+
+117
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Menor presión sobre canales de voz</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Less pressure on voice channels</span>
+
+118
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Escalabilidad sin aumentar headcount</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Scalability without adding headcount</span>
+
+119
+ES: Dirección e IT
+EN: Leadership &amp; IT
+
+120
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Gobernanza sobre modelos de IA</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Governance over AI models</span>
+
+121
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Integraciones centralizadas y seguras</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Centralized, secure integrations</span>
+
+122
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Mayor previsibilidad operativa</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Greater operational predictability</span>
+
+123
+ES: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Control sobre cumplimiento y seguridad</span>
+EN: <i class="fa-solid fa-check text-icqGreen mt-1" aria-hidden="true"/> <span>Control over compliance and security</span>
+
+124
+ES: <span>Conoce el impacto real en tu operación</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+EN: <span>See the real impact on your operation</span> <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"/>
+
+125
+ES: <span class="eyebrow"> MÉTRICAS DE ÉXITO </span>
+EN: <span class="eyebrow"> SUCCESS METRICS </span>
+
+126
+ES: Resultados medibles cuando la IA conversacional <span class="text-icqBlue">está bien diseñada</span>
+EN: Measurable results when conversational AI <span class="text-icqBlue">is well designed</span>
+
+127
+ES: Las organizaciones que implementan IA conversacional dentro de una estrategia estructurada de CX suelen lograr:
+EN: Organizations that implement conversational AI within a structured CX strategy typically achieve:
+
+128
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Hasta</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Up to</span>
+
+129 (igual)
+ES: 65%
+EN: 65%
+
+130
+ES: Automatización de interacciones
+EN: Interaction automation
+
+131
+ES: Consultas resueltas sin intervención humana.
+EN: Inquiries resolved without human intervention.
+
+132 (igual)
+ES: -20–25%
+EN: -20–25%
+
+133
+ES: Menos costos operativos
+EN: Lower operating costs
+
+134
+ES: Reducción del costo asociado a atención repetitiva.
+EN: Reduced cost of repetitive service.
+
+135
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Menor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Lower</span>
+
+136 (igual)
+ES: AHT
+EN: AHT
+
+137
+ES: Atención más eficiente
+EN: More efficient service
+
+138
+ES: Menos tiempo dedicado a solicitudes simples.
+EN: Less time spent on simple requests.
+
+139
+ES: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Mayor</span>
+EN: <span class="text-xs uppercase font-extrabold text-icqBlue tracking-wider block">Higher</span>
+
+140 (igual)
+ES: CSAT
+EN: CSAT
+
+141
+ES: Mejor experiencia del cliente
+EN: Better customer experience
+
+142
+ES: Respuestas más rápidas y consistentes.
+EN: Faster, more consistent responses.
+
+143 (igual)
+ES: Containment Rate
+EN: Containment Rate
+
+144
+ES: Más resolución en autoservicio
+EN: More self-service resolution
+
+145
+ES: Menos transferencias hacia agentes humanos.
+EN: Fewer handoffs to human agents.
+
+146
+ES: Five9 IVAs ayudan a transformar la IA conversacional en resultados medibles para CX, operaciones y crecimiento del negocio.
+EN: Five9 IVAs help turn conversational AI into measurable results for CX, operations, and business growth.
+
+147
+ES: <span>Descubre cuánto puede automatizar tu operación sin afectar la experiencia</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"/>
+EN: <span>Discover how much your operation can automate without hurting the experience</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs" aria-hidden="true"/>
+
+148
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+149
+ES: Preguntas frecuentes sobre <span class="text-icqBlue">Agentes Virtuales Inteligentes</span>
+EN: Frequently asked questions about <span class="text-icqBlue">Intelligent Virtual Agents</span>
+
+150
+ES: <span>¿Qué son los Agentes Virtuales Inteligentes (IVAs) de Five9?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What are Five9 Intelligent Virtual Agents (IVAs)?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+151
+ES: Son agentes virtuales impulsados por inteligencia artificial que automatizan conversaciones de voz y canales digitales utilizando lenguaje natural, automatización inteligente e integración con sistemas empresariales.
+EN: They're AI-powered virtual agents that automate voice and digital conversations using natural language, intelligent automation, and integration with enterprise systems.
+
+152
+ES: <span>¿Cuál es la diferencia entre un IVA y un chatbot tradicional?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What's the difference between an IVA and a traditional chatbot?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+153
+ES: Un IVA puede comprender intención, mantener contexto, ejecutar acciones dentro de sistemas empresariales y transferir conversaciones con toda la información necesaria a un agente humano.
+EN: An IVA can understand intent, maintain context, take action within enterprise systems, and hand off conversations to a human agent with all the necessary information.
+
+154
+ES: <span>¿Five9 IVAs funcionan en canales digitales?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Do Five9 IVAs work on digital channels?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+155
+ES: Sí. Five9 permite desplegar Digital Intelligent Virtual Agents (DIVAs) para chat web, mensajería y otros canales digitales, además de Voice AI Agents para voz.
+EN: Yes. Five9 lets you deploy Digital Intelligent Virtual Agents (DIVAs) for web chat, messaging, and other digital channels, as well as Voice AI Agents for voice.
+
+156
+ES: <span>¿Los IVAs pueden integrarse con CRM y sistemas empresariales?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Can IVAs integrate with CRMs and enterprise systems?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+157
+ES: Sí. Pueden conectarse con CRM, plataformas de gestión, bases de conocimiento y aplicaciones corporativas para consultar información y ejecutar acciones en tiempo real.
+EN: Yes. They can connect to CRMs, management platforms, knowledge bases, and corporate applications to look up information and take action in real time.
+
+158
+ES: <span>¿Los Five9 IVAs reemplazan a los agentes humanos?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Do Five9 IVAs replace human agents?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+159
+ES: No. Están diseñados para colaborar con los agentes humanos, automatizando solicitudes repetitivas y transfiriendo casos complejos con contexto completo.
+EN: No. They're designed to work alongside human agents, automating repetitive requests and handing off complex cases with full context.
+
+160
+ES: <span>¿Cómo ayudan los IVAs a reducir costos operativos?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>How do IVAs help reduce operating costs?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+161
+ES: Al automatizar consultas repetitivas y procesos transaccionales, disminuyen el volumen de contactos que requieren atención humana y permiten escalar la atención sin aumentar proporcionalmente los recursos.
+EN: By automating repetitive inquiries and transactional processes, they reduce the volume of contacts that require human attention and let you scale service without a proportional increase in resources.
+
+162
+ES: <span>¿Qué industrias pueden beneficiarse de Five9 AI Agents?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Which industries can benefit from Five9 AI Agents?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+163
+ES: Banca, seguros, salud, retail, telecomunicaciones, educación, logística y organizaciones de servicios que buscan optimizar CX, automatización y eficiencia operativa.
+EN: Banking, insurance, healthcare, retail, telecommunications, education, logistics, and service organizations looking to optimize CX, automation, and operational efficiency.
+
+164 (texto alternativo de imagen)
+ES: Representación de la alianza entre ICQ24 y Five9 para la implementación de Agentes Virtuales Inteligentes
+EN: Illustration of the ICQ24 and Five9 partnership for implementing Intelligent Virtual Agents
+
+165
+ES: <span class="eyebrow text-icqBlue"> PARTNER ENTERPRISE FIVE9 </span>
+EN: <span class="eyebrow text-icqBlue"> FIVE9 ENTERPRISE PARTNER </span>
+
+166
+ES: Agentes Virtuales Inteligentes <span class="text-icqBlue">con ICQ24</span>
+EN: Intelligent Virtual Agents <span class="text-icqBlue">with ICQ24</span>
+
+167
+ES: IA conversacional diseñada para resolver, gobernar y escalar operaciones reales
+EN: Conversational AI designed to resolve, govern, and scale real operations
+
+168
+ES: En ICQ24 no solo implementamos agentes virtuales.
+EN: At ICQ24, we don't just implement virtual agents.
+
+169
+ES: Diseñamos modelos conversacionales alineados a procesos, customer journeys, métricas y <strong style="color:#ffffff;font-weight:700">objetivos de negocio</strong> para garantizar automatización y aplicación de <strong style="color:#ffffff;font-weight:700">IA útil, gobernada y escalable</strong>.
+EN: We design conversational models aligned with processes, customer journeys, metrics, and <strong style="color:#ffffff;font-weight:700">business goals</strong> to deliver AI automation that's <strong style="color:#ffffff;font-weight:700">useful, governed, and scalable</strong>.
+
+170
+ES: Más resolución automática, menor fricción operativa y experiencias más inteligentes para el cliente.
+EN: More automated resolution, less operational friction, and smarter customer experiences.
+
+171
+ES: <span>Agenda una demo personalizada</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>
+EN: <span>Schedule a personalized demo</span> <i class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm" aria-hidden="true"/>

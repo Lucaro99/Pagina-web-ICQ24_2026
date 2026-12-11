@@ -1,0 +1,573 @@
+TEXTOS EN INGLÉS (EE. UU.) — Soporte
+Formato de la ventana de traducción de Odoo · vista: Sección-Soporte-ICQ24-Odoo.xml
+======================================================================
+Cómo usarlo:
+1. En Odoo abre la ficha de la página (Sitio web → Páginas), entra a la vista
+   del campo "Ver" y, en el campo Estructura, haz clic en el botón "EN".
+   Se abre la ventana "Traducir: arch_db".
+2. Cada línea ES es igual a la columna del medio de esa ventana, con sus
+   etiquetas (<span class="...">, <strong style="...">, <i .../>).
+   Van en el mismo orden en que aparecen ahí, de arriba hacia abajo.
+3. Copia la línea EN COMPLETA, con las etiquetas, y pégala en la caja de la
+   fila "English (US)" de ese texto.
+4. Si la fila "Spanish / Español" o "Spanish (CO)" muestra el texto viejo,
+   pega ahí la línea ES completa.
+5. Las entradas marcadas (igual) son nombres, marcas o números que no cambian
+   en inglés: puedes dejar esa caja vacía.
+6. Las marcadas (texto alternativo de imagen) u otra nota entre paréntesis
+   son atributos: en la ventana aparecen como una fila más, sin etiquetas.
+7. No borres ni cambies las etiquetas: si una etiqueta no queda igual que en
+   la línea ES, Odoo no guarda la traducción.
+======================================================================
+
+001
+ES: ICQ24 ofrece soporte empresarial especializado y acompañamiento continuo para organizaciones que buscan optimizar sus operaciones mediante una atención más organizada, eficiente y centralizada. Nuestro servicio de soporte permite gestionar incidencias, consultas, solicitudes y seguimiento de casos a través de un portal diseñado para brindar una mejor experiencia de atención. El equipo de ICQ24 acompaña a sus clientes antes, durante y después de la implementación de soluciones tecnológicas, ofreciendo soporte especializado, seguimiento continuo y orientación para mantener la continuidad operativa y maximizar el valor de las plataformas implementadas. Especialistas en Customer Experience, Contact Center Cloud, IT Service Management, DevOps, Jira Service Management, Five9, Atlassian y Transformación Digital.
+EN: ICQ24 provides specialized enterprise support and ongoing guidance for organizations looking to optimize their operations through more organized, efficient, and centralized service. Our support service lets you manage incidents, questions, requests, and case follow-up through a portal designed to deliver a better service experience. The ICQ24 team supports customers before, during, and after the implementation of technology solutions, providing specialized support, continuous follow-up, and guidance to maintain operational continuity and maximize the value of the platforms implemented. Specialists in Customer Experience, Cloud Contact Center, IT Service Management, DevOps, Jira Service Management, Five9, Atlassian, and Digital Transformation.
+
+002
+ES: Portal de Soporte
+EN: Support Portal
+
+003
+ES: <span class="text-icqBlue font-black">Soporte ICQ24:</span> Centraliza tus solicitudes y recibe soporte <span class="text-icqBlue font-black">más ágil y organizado</span>
+EN: <span class="text-icqBlue font-black">ICQ24 Support:</span> Centralize your requests and get <span class="text-icqBlue font-black">faster, more organized support</span>
+
+004
+ES: Gestiona tus solicitudes, consulta el estado de tus casos y mantén seguimiento continuo <strong style="color:#0f172a;font-weight:700">desde un solo lugar</strong>. Nuestro portal está diseñado para brindarte <strong style="color:#0263e2;font-weight:700">una experiencia de soporte más rápida, clara y eficiente</strong>, permitiéndote mantener <strong style="color:#0f172a;font-weight:700">visibilidad y control</strong> sobre cada requerimiento.
+EN: Manage your requests, check the status of your cases, and keep continuous track of them <strong style="color:#0f172a;font-weight:700">from one place</strong>. Our portal is designed to give you <strong style="color:#0263e2;font-weight:700">a faster, clearer, and more efficient support experience</strong>, with <strong style="color:#0f172a;font-weight:700">visibility and control</strong> over every request.
+
+005
+ES: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Seguimiento en tiempo real</span>
+EN: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Real-time tracking</span>
+
+006
+ES: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Atención especializada</span>
+EN: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Specialized service</span>
+
+007
+ES: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Gestión centralizada de solicitudes</span>
+EN: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Centralized request management</span>
+
+008
+ES: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Mayor trazabilidad y control</span>
+EN: <span class="flex-shrink-0 flex items-center justify-center w-6 h-6 bg-icqBlue/10 text-icqBlue rounded-full"> <i class="fa-solid fa-check"/> </span> <span class="font-semibold text-sm">Greater traceability and control</span>
+
+009 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir al portal para crear un ticket de soporte en Jira Service Management
+EN: Go to the portal to create a support ticket in Jira Service Management
+
+010
+ES: Crear Ticket <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/>
+EN: Create Ticket <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"/>
+
+011 (etiqueta para lectores de pantalla (no se ve))
+ES: Ir a la sección de nuestro acompañamiento continuo
+EN: Go to the section about our ongoing support
+
+012
+ES: Nuestro acompañamiento <i class="fa-solid fa-arrow-right" aria-hidden="true"/>
+EN: Our Ongoing Support <i class="fa-solid fa-arrow-right" aria-hidden="true"/>
+
+013 (texto alternativo de imagen)
+ES: Ilustración del portal de soporte técnico enterprise y gestión de tickets de ICQ24
+EN: Illustration of ICQ24's enterprise technical support portal and ticket management
+
+014
+ES: Más control, mejor seguimiento y una experiencia <strong>de soporte diseñada para ayudarte a resolver más rápido.</strong>
+EN: More control, better tracking, and a <strong>support experience designed to help you resolve issues faster.</strong>
+
+015
+ES: Experiencia de Soporte
+EN: Support Experience
+
+016
+ES: Una experiencia de soporte pensada para <span class="text-icqBlue relative inline-block">simplificar tu operación</span>
+EN: A support experience designed to <span class="text-icqBlue relative inline-block">simplify your operation</span>
+
+017
+ES: En <strong>ICQ24</strong> entendemos que una buena experiencia de soporte no solo depende de resolver incidentes, sino también de brindar claridad, seguimiento y una atención organizada durante todo el proceso.
+EN: At <strong>ICQ24</strong>, we understand that a good support experience isn't just about resolving incidents — it's also about providing clarity, follow-up, and organized service throughout the entire process.
+
+018
+ES: Por eso <strong>centralizamos la gestión de solicitudes en una plataforma</strong> diseñada para facilitar la comunicación, mantener visibilidad sobre cada caso y ayudar a nuestros clientes a gestionar soporte de manera más eficiente.
+EN: That's why we <strong>centralize request management on a platform</strong> designed to make communication easier, keep every case visible, and help our customers manage support more efficiently.
+
+019
+ES: Seguimiento en tiempo real
+EN: Real-time tracking
+
+020
+ES: Consulta el estado y avances de tus solicitudes desde un solo lugar y mantén visibilidad continua sobre cada caso.
+EN: Check the status and progress of your requests from one place and keep continuous visibility into every case.
+
+021
+ES: Atención más organizada
+EN: More organized service
+
+022
+ES: Centraliza requerimientos y evita pérdida de información entre correos, llamadas o múltiples canales de comunicación.
+EN: Centralize requests and avoid losing information across emails, calls, or multiple communication channels.
+
+023
+ES: Mayor trazabilidad
+EN: Greater traceability
+
+024
+ES: Mantén historial, contexto y seguimiento estructurado de cada solicitud realizada.
+EN: Keep a structured history, context, and follow-up for every request you submit.
+
+025
+ES: Acompañamiento especializado
+EN: Specialized guidance
+
+026
+ES: Nuestro equipo te acompaña durante todo el proceso para ayudarte a gestionar cada requerimiento de manera más eficiente.
+EN: Our team supports you throughout the entire process to help you manage every request more efficiently.
+
+027 (etiqueta para lectores de pantalla (no se ve))
+ES: Controles del carrusel de beneficios
+EN: Benefits carousel controls
+
+028 (etiqueta para lectores de pantalla (no se ve))
+ES: Beneficio anterior
+EN: Previous benefit
+
+029 (etiqueta para lectores de pantalla (no se ve))
+ES: Indicadores del carrusel
+EN: Carousel indicators
+
+030 (etiqueta para lectores de pantalla (no se ve))
+ES: Beneficio siguiente
+EN: Next benefit
+
+031
+ES: Nuestro Acompañamiento
+EN: Our Ongoing Support
+
+032
+ES: Más que soporte, <span class="text-icqBlue">un acompañamiento continuo</span>
+EN: More than support — <span class="text-icqBlue">ongoing partnership</span>
+
+033
+ES: Conoce cómo en <strong>ICQ24</strong> acompañamos a nuestros clientes antes, durante y especialmente después de cada implementación, <strong>brindando el respaldo necesario para resolver incidencias,</strong> orientar a los usuarios y ayudarles a obtener el máximo valor de sus soluciones.
+EN: See how <strong>ICQ24</strong> supports customers before, during, and especially after every implementation, <strong>providing the backing they need to resolve incidents,</strong> guide users, and get the most value from their solutions.
+
+034 (igual)
+ES: <span class="bg-slate-900/80 backdrop-blur text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider text-slate-300">ICQ24</span>
+EN: <span class="bg-slate-900/80 backdrop-blur text-[10px] font-bold px-2.5 py-1 rounded-md uppercase tracking-wider text-slate-300">ICQ24</span>
+
+035 (etiqueta para lectores de pantalla (no se ve))
+ES: Reproducir video tutorial de acompañamiento en soporte ICQ24
+EN: Play the ICQ24 support guidance video tutorial
+
+036
+ES: SOPORTE
+EN: SUPPORT
+
+037
+ES: Implementar es solo el comienzo.
+EN: Implementation is just the beginning.
+
+038 (título al pasar el mouse)
+ES: Tutorial de Adopción - ICQ24
+EN: Adoption Tutorial - ICQ24
+
+039 (etiqueta para lectores de pantalla (no se ve))
+ES: Cerrar video
+EN: Close video
+
+040
+ES: Modelo de Atención
+EN: Service Model
+
+041
+ES: Gestiona tus solicitudes de forma <span class="text-icqBlue relative inline-block">rápida y sencilla</span>
+EN: Manage your requests <span class="text-icqBlue relative inline-block">quickly and easily</span>
+
+042
+ES: El portal de soporte fue diseñado para <strong>ayudarte a mantener una experiencia de soporte más clara,</strong> organizada y eficiente, reduciendo tiempos de seguimiento y facilitando la gestión de cada solicitud.
+EN: The support portal was designed to <strong>give you a clearer,</strong> more organized, and more efficient support experience, reducing follow-up time and making every request easier to manage.
+
+043 (igual)
+ES: 1
+EN: 1
+
+044
+ES: Accede al portal
+EN: Access the portal
+
+045
+ES: Ingresa fácilmente desde cualquier dispositivo y accede a tu espacio de soporte.
+EN: Log in easily from any device and access your support space.
+
+046 (igual)
+ES: 2
+EN: 2
+
+047
+ES: Crea tu solicitud
+EN: Create your request
+
+048
+ES: Describe tu requerimiento y adjunta la información necesaria para facilitar la atención del caso.
+EN: Describe your request and attach the information needed to help us handle the case.
+
+049 (igual)
+ES: 3
+EN: 3
+
+050
+ES: Da seguimiento en tiempo real
+EN: Track it in real time
+
+051
+ES: Consulta actualizaciones, respuestas y avances directamente desde el portal.
+EN: Check updates, replies, and progress directly from the portal.
+
+052 (igual)
+ES: 4
+EN: 4
+
+053
+ES: Recibe atención especializada
+EN: Get specialized service
+
+054
+ES: Nuestro equipo te acompañará durante todo el proceso hasta la resolución del caso.
+EN: Our team will support you throughout the entire process until your case is resolved.
+
+055 (etiqueta para lectores de pantalla (no se ve))
+ES: Controles del paso a paso
+EN: Step-by-step controls
+
+056 (etiqueta para lectores de pantalla (no se ve))
+ES: Paso anterior
+EN: Previous step
+
+057 (etiqueta para lectores de pantalla (no se ve))
+ES: Indicadores del paso a paso
+EN: Step-by-step indicators
+
+058 (etiqueta para lectores de pantalla (no se ve))
+ES: Paso siguiente
+EN: Next step
+
+059
+ES: Nuestro Compromiso
+EN: Our Commitment
+
+060
+ES: Soporte estructurado para <span class="text-icqBlue relative inline-block">operaciones empresariales</span>
+EN: Structured support for <span class="text-icqBlue relative inline-block">enterprise operations</span>
+
+061
+ES: <strong>ICQ24</strong> combina <strong>experiencia técnica, procesos estructurados y acompañamiento continuo</strong> para brindar una experiencia de soporte alineada a las necesidades de operaciones modernas.
+EN: <strong>ICQ24</strong> combines <strong>technical expertise, structured processes, and ongoing guidance</strong> to deliver a support experience aligned with the needs of modern operations.
+
+062
+ES: Nuestro enfoque permite mantener organización, trazabilidad y seguimiento continuo, ayudando a nuestros clientes a <strong>gestionar sus solicitudes con mayor claridad y control.</strong>
+EN: Our approach keeps everything organized, traceable, and continuously tracked, helping customers <strong>manage their requests with greater clarity and control.</strong>
+
+063
+ES: Atención Especializada
+EN: Specialized service
+
+064
+ES: Un equipo preparado para brindar soporte técnico y acompañamiento continuo durante cada etapa del proceso.
+EN: A team ready to provide technical support and ongoing guidance at every stage of the process.
+
+065
+ES: Procesos Estructurados
+EN: Structured Processes
+
+066
+ES: Gestión organizada y seguimiento claro para mantener visibilidad sobre cada solicitud.
+EN: Organized management and clear follow-up to keep every request visible.
+
+067
+ES: Escalamiento y Seguimiento
+EN: Escalation &amp; Follow-up
+
+068
+ES: Mecanismos de seguimiento y escalamiento que permiten dar continuidad y trazabilidad a cada caso.
+EN: Follow-up and escalation mechanisms that ensure continuity and traceability for every case.
+
+069
+ES: Nuestro diferencial
+EN: What sets us apart
+
+070
+ES: Más que soporte: <span class="text-icqBlue">una experiencia diseñada</span><br/> para acompañar tu operación
+EN: More than support: <span class="text-icqBlue">an experience designed</span><br/> to support your operation
+
+071 (texto alternativo de imagen)
+ES: Interfaz del sistema de mesa de ayuda y portal de gestión de solicitudes ICQ24 en computadora
+EN: ICQ24 help desk system and request management portal interface on a computer
+
+072
+ES: En <strong>ICQ24</strong> creemos que el soporte debe ir más allá de resolver incidentes. Debe <strong>ayudar a mantener continuidad operativa,</strong> facilitar la comunicación y brindar mayor visibilidad sobre cada solicitud.
+EN: At <strong>ICQ24</strong>, we believe support should go beyond resolving incidents. It should <strong>help maintain operational continuity,</strong> make communication easier, and provide greater visibility into every request.
+
+073
+ES: Por eso trabajamos en <strong>una experiencia de soporte </strong>enfocada en: organización, seguimiento, trazabilidad y acompañamiento continuo. Nuestro objetivo es <strong>ofrecer a cada cliente una experiencia más clara, centralizada y eficiente,</strong> alineada a las necesidades de operaciones empresariales modernas.
+EN: That's why we've built <strong>a support experience </strong>focused on organization, follow-up, traceability, and ongoing guidance. Our goal is to <strong>give every customer a clearer, more centralized, and more efficient experience,</strong> aligned with the needs of modern enterprise operations.
+
+074
+ES: Atención cercana y especializada
+EN: Close, specialized service
+
+075
+ES: Acompañamiento continuo durante todo el ciclo de atención.
+EN: Ongoing guidance throughout the entire service cycle.
+
+076
+ES: Gestión centralizada
+EN: Centralized management
+
+077
+ES: Toda la información y seguimiento desde un solo entorno.
+EN: All information and follow-up in a single environment.
+
+078
+ES: Mayor visibilidad operativa
+EN: Greater operational visibility
+
+079
+ES: Consulta avances, estados e historial de solicitudes cuando lo necesites.
+EN: Check request progress, status, and history whenever you need to.
+
+080
+ES: Experiencia orientada al cliente
+EN: Customer-focused experience
+
+081
+ES: Una plataforma diseñada para facilitar la gestión y mejorar la experiencia de soporte.
+EN: A platform designed to simplify management and improve the support experience.
+
+082
+ES: Comienza Aquí
+EN: Start Here
+
+083
+ES: Todo tu soporte centralizado <span class="text-icqBlue">en un solo lugar</span>
+EN: All your support, centralized <span class="text-icqBlue">in one place</span>
+
+084
+ES: Gestiona solicitudes, mantén seguimiento continuo y recibe atención organizada desde una <strong>experiencia diseñada para ayudarte a resolver más rápido</strong> y mantener mayor control sobre cada caso.
+EN: Manage requests, keep continuous track of them, and get organized service through an <strong>experience designed to help you resolve issues faster</strong> and maintain greater control over every case.
+
+085 (etiqueta para lectores de pantalla (no se ve))
+ES: Acceder al portal centralizado para crear un ticket de soporte técnico
+EN: Access the centralized portal to create a technical support ticket
+
+086
+ES: Crear Ticket <i class="fa-solid fa-up-right-from-square" aria-hidden="true"/>
+EN: Create Ticket <i class="fa-solid fa-up-right-from-square" aria-hidden="true"/>
+
+087
+ES: <span>Clientes con Facturación Electrónica</span>
+EN: <span>Electronic Invoicing Customers</span>
+
+088
+ES: Soporte de <span class="text-icqBlue">Facturación Electrónica</span>
+EN: Support for <span class="text-icqBlue">Electronic Invoicing</span>
+
+089
+ES: Esta sección aplica exclusivamente a clientes de <strong>ICQ24</strong> que cuentan con el <strong>servicio de facturación electrónica</strong>. Para otros servicios y soluciones de ICQ24, los canales y condiciones de soporte correspondientes se mantienen según el servicio contratado.
+EN: This section applies only to <strong>ICQ24</strong> customers who use the <strong>electronic invoicing service</strong>. For other ICQ24 services and solutions, support channels and terms remain as defined by the contracted service.
+
+090
+ES: Nuestros clientes de facturación electrónica pueden contactar a nuestro equipo a través de los siguientes canales:
+EN: Our electronic invoicing customers can reach our team through the following channels:
+
+091
+ES: Portal de soporte
+EN: Support Portal
+
+092
+ES: utiliza el botón «Crear Ticket» disponible en esta página para registrar y dar seguimiento a tus solicitudes.
+EN: use the "Create Ticket" button on this page to submit and track your requests.
+
+093
+ES: <span>Crear Ticket</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"/>
+EN: <span>Create Ticket</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"/>
+
+094
+ES: Correo electrónico
+EN: Email
+
+095 (igual)
+ES: support@icq24.com
+EN: support@icq24.com
+
+096
+ES: <i class="fa-solid fa-paper-plane text-[10px]"/> <span>Enviar correo</span>
+EN: <i class="fa-solid fa-paper-plane text-[10px]"/> <span>Send email</span>
+
+097
+ES: Horario de atención
+EN: Support hours
+
+098
+ES: lunes a viernes de 9:00 a. m. a 6:00 p. m., hora de República Dominicana. Los casos críticos se atienden todos los días.
+EN: Monday through Friday, 9:00 a.m. to 6:00 p.m., Dominican Republic time. Critical cases are handled every day.
+
+099
+ES: <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-50 text-red-600 border border-red-200/60"> <i class="fa-solid fa-circle-exclamation text-[10px]"/> <span>Casos críticos todos los días</span> </span>
+EN: <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-red-50 text-red-600 border border-red-200/60"> <i class="fa-solid fa-circle-exclamation text-[10px]"/> <span>Critical cases every day</span> </span>
+
+100
+ES: Tiempos de respuesta y solución
+EN: Response and resolution times
+
+101 (etiqueta para lectores de pantalla (no se ve))
+ES: Alternar visualización de tiempos de respuesta y solución
+EN: Toggle the response and resolution times view
+
+102
+ES: Los siguientes tiempos aplican exclusivamente a solicitudes relacionadas con el servicio de facturación electrónica:
+EN: The following times apply only to requests related to the electronic invoicing service:
+
+103
+ES: Prioridad
+EN: Priority
+
+104
+ES: Ejemplos
+EN: Examples
+
+105
+ES: Primera respuesta
+EN: First response
+
+106
+ES: Solución
+EN: Resolution
+
+107
+ES: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-700 border border-red-200/80"> <i class="fa-solid fa-circle text-[7px] text-red-600"/> Crítica </span>
+EN: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-red-100 text-red-700 border border-red-200/80"> <i class="fa-solid fa-circle text-[7px] text-red-600"/> Critical </span>
+
+108
+ES: No se puede emitir ningún comprobante
+EN: No invoices can be issued
+
+109
+ES: 1 hora
+EN: 1 hour
+
+110
+ES: 8 horas
+EN: 8 hours
+
+111
+ES: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200/80"> <i class="fa-solid fa-circle text-[7px] text-amber-500"/> Alta </span>
+EN: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-200/80"> <i class="fa-solid fa-circle text-[7px] text-amber-500"/> High </span>
+
+112
+ES: Varios comprobantes rechazados; un tipo de comprobante no funciona
+EN: Several invoices rejected; one invoice type isn't working
+
+113
+ES: 4 horas hábiles
+EN: 4 business hours
+
+114
+ES: 1 día hábil
+EN: 1 business day
+
+115
+ES: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-700 border border-blue-200/80"> <i class="fa-solid fa-circle text-[7px] text-icqBlue"/> Media </span>
+EN: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-blue-100 text-blue-700 border border-blue-200/80"> <i class="fa-solid fa-circle text-[7px] text-icqBlue"/> Medium </span>
+
+116
+ES: Un comprobante con error; dudas de configuración
+EN: One invoice with an error; configuration questions
+
+117
+ES: 3 días hábiles
+EN: 3 business days
+
+118
+ES: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200/80"> <i class="fa-solid fa-circle text-[7px] text-emerald-600"/> Baja </span>
+EN: <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800 border border-emerald-200/80"> <i class="fa-solid fa-circle text-[7px] text-emerald-600"/> Low </span>
+
+119
+ES: Consultas generales y capacitación
+EN: General questions and training
+
+120
+ES: 2 días hábiles
+EN: 2 business days
+
+121
+ES: Según lo acordado
+EN: As agreed
+
+122
+ES: Cuando la incidencia corresponde a una falla de la <strong class="text-white">Dirección General de Impuestos Internos (DGII)</strong>, la solución depende de que la DGII restablezca su servicio. Mientras tanto, ICQ24 aplica su
+EN: When the incident is caused by a failure at the <strong class="text-white">Dominican Republic's tax authority (DGII, Dirección General de Impuestos Internos)</strong>, resolution depends on the DGII restoring its service. In the meantime, ICQ24 applies its
+
+123
+ES: Política de Contingencia y Continuidad del Servicio
+EN: Service Contingency and Continuity Policy
+
+124
+ES: <span class="eyebrow"> Resuelve tus dudas </span>
+EN: <span class="eyebrow"> Get your questions answered </span>
+
+125
+ES: Preguntas frecuentes sobre <span class="text-icqBlue" style="color: #0263e2; white-space: nowrap">Soporte ICQ24</span>
+EN: Frequently asked questions about <span class="text-icqBlue" style="color: #0263e2; white-space: nowrap">ICQ24 Support</span>
+
+126
+ES: Encuentra respuestas rápidas para optimizar tu experiencia y resolver inquietudes.
+EN: Find quick answers to improve your experience and resolve your questions.
+
+127
+ES: <span>¿Qué es el Portal de Soporte ICQ24?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What is the ICQ24 Support Portal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+128
+ES: El Portal de Soporte ICQ24 es el canal diseñado para centralizar las solicitudes de soporte y acompañamiento de nuestros clientes. Desde este espacio es posible gestionar requerimientos de forma organizada, realizar seguimiento a los casos y mantener una comunicación más eficiente con nuestro equipo.
+EN: The ICQ24 Support Portal is the channel designed to centralize our customers' support and guidance requests. From here, you can manage requests in an organized way, track your cases, and communicate more efficiently with our team.
+
+129
+ES: <span>¿Qué tipo de soporte brinda ICQ24?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>What kind of support does ICQ24 provide?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+130
+ES: Nuestro equipo brinda soporte y acompañamiento especializado para ayudar a nuestros clientes a resolver incidencias, atender consultas y optimizar el uso de las soluciones implementadas. El objetivo es ofrecer un respaldo continuo que contribuya a la estabilidad y evolución de sus operaciones.
+EN: Our team provides specialized support and guidance to help customers resolve incidents, answer questions, and get the most out of the solutions implemented. The goal is to provide ongoing backing that contributes to the stability and evolution of their operations.
+
+131
+ES: <span>¿Por qué utilizar el Portal de Soporte?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Why use the Support Portal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+132
+ES: El portal permite centralizar las solicitudes en un único lugar, facilitando el seguimiento, la trazabilidad y una atención más organizada. Esto mejora la experiencia del cliente y permite una gestión más eficiente de cada requerimiento.
+EN: The portal centralizes requests in one place, making follow-up, traceability, and organized service easier. This improves the customer experience and makes every request more efficient to manage.
+
+133
+ES: <span>¿El acompañamiento termina después de la implementación?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Does the support end after implementation?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+134
+ES: No. En ICQ24 entendemos que una implementación es solo el comienzo. Nuestro equipo continúa acompañando a los clientes para atender nuevas necesidades, resolver incidencias y apoyar la evolución de sus operaciones a lo largo del tiempo.
+EN: No. At ICQ24, we understand that implementation is just the beginning. Our team continues to support customers as new needs arise, resolving incidents and supporting the evolution of their operations over time.
+
+135
+ES: <span>¿Quiénes pueden acceder al Portal de Soporte ICQ24?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>Who can access the ICQ24 Support Portal?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+136
+ES: El portal está disponible para clientes de ICQ24 que cuentan con servicios de soporte y acompañamiento. Si ya haces parte de nuestros clientes y necesitas acceso, nuestro equipo podrá orientarte durante el proceso de ingreso.
+EN: The portal is available to ICQ24 customers who have support and guidance services. If you're already a customer and need access, our team can guide you through the sign-in process.
+
+137
+ES: <span>¿Cómo puedo contactar al equipo de soporte?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+EN: <span>How can I contact the support team?</span> <span class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform"> <i class="fa-solid fa-chevron-down text-sm" aria-hidden="true"/> </span>
+
+138
+ES: Si eres cliente de ICQ24, puedes acceder al Portal de Soporte desde esta página para registrar tus solicitudes y realizar seguimiento a tus casos. Si deseas conocer más sobre nuestros servicios de soporte y acompañamiento, puedes comunicarte con nuestro equipo a través de los canales de contacto disponibles en nuestro sitio web.
+EN: If you're an ICQ24 customer, you can access the Support Portal from this page to submit requests and track your cases. If you'd like to learn more about our support and guidance services, you can reach our team through the contact channels available on our website.

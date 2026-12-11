@@ -1,0 +1,125 @@
+TEXTOS EN INGLÉS (EE. UU.) — Footer
+======================================================================
+Cómo usarlo:
+1. Abre la página en la versión /en del sitio y activa el modo Traducir.
+2. Busca cada texto ES en la página y reemplázalo por la línea EN.
+3. Van en el mismo orden en que aparecen en la página, de arriba hacia abajo.
+4. Los textos marcados (imagen) son la descripción de una imagen: se cambian en
+   la imagen → panel derecho → "Descripción" / "Texto alternativo".
+   Los marcados (botón) no se ven: son la etiqueta de las flechas del carrusel.
+5. Cuando una línea tiene varios textos separados por  |  (ej. dos botones o
+   varias etiquetas), cada parte es un texto distinto: cámbialas una por una.
+======================================================================
+
+001 (botón)
+ES: ICQ24 Inicio
+EN: ICQ24 Home
+
+002 (imagen)
+ES: ICQ24 - Transformación Digital, Contact Center & ITSM
+EN: ICQ24 - Digital Transformation, Contact Center & ITSM
+
+003
+ES: Más que un implementador: un socio estratégico para transformar operaciones y experiencias.
+EN: More than an implementer: a strategic partner to transform operations and experiences.
+
+004
+ES: Combinamos consultoría experta, tecnología e IA para optimizar operaciones críticas, conectar capacidades y mejorar productividad, control y CX, con acompañamiento desde el diagnóstico hasta la evolución continua.
+EN: We combine expert consulting, technology, and AI to optimize critical operations, connect capabilities, and improve productivity, control, and CX — with support from assessment through continuous evolution.
+
+005 (botón)
+ES: LinkedIn
+EN: LinkedIn   (igual, no se cambia)
+
+006 (botón)
+ES: Instagram
+EN: Instagram   (igual, no se cambia)
+
+007 (botón)
+ES: YouTube
+EN: YouTube   (igual, no se cambia)
+
+008
+ES: PLATAFORMAS
+EN: PLATFORMS
+
+009
+ES: Five9
+EN: Five9   (igual, no se cambia)
+
+010
+ES: Atlassian
+EN: Atlassian   (igual, no se cambia)
+
+011
+ES: ICQ24 suite
+EN: ICQ24 suite   (igual, no se cambia)
+
+012
+ES: Verint
+EN: Verint   (igual, no se cambia)
+
+013
+ES: Khomp
+EN: Khomp   (igual, no se cambia)
+
+014
+ES: Odoo
+EN: Odoo   (igual, no se cambia)
+
+015
+ES: SOLUCIONES
+EN: SOLUTIONS
+
+016
+ES: Contact Center & CX
+EN: Contact Center & CX   (igual, no se cambia)
+
+017
+ES: Automatización & IA
+EN: Automation & AI
+
+018
+ES: Inteligencia & Optimización Operativa
+EN: Intelligence & Operational Optimization
+
+019
+ES: ITSM & Help Desk
+EN: ITSM & Help Desk   (igual, no se cambia)
+
+020
+ES: EMPRESA
+EN: COMPANY
+
+021
+ES: Quiénes somos
+EN: About us
+
+022
+ES: Casos de uso
+EN: Use cases
+
+023
+ES: Blog & Recursos
+EN: Blog & Resources
+
+024
+ES: Certificaciones
+EN: Certifications
+
+025
+ES: Soporte
+EN: Support
+
+026
+ES: Contacto
+EN: Contact
+
+027
+ES: © 2026 ICQ24 International. Todos los derechos reservados. | Política de Privacidad
+EN: © 2026 ICQ24 International. All rights reserved. | Privacy Policy
+
+028
+ES: Estados Unidos | Colombia | Puerto Rico | México | República Dominicana
+EN: United States | Colombia | Puerto Rico | Mexico | Dominican Republic
+

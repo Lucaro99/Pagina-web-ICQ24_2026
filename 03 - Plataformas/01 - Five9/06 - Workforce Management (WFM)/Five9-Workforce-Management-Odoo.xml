@@ -1,0 +1,3669 @@
+<t name="Five9 Workforce Management (WFM) | ICQ24" t-name="website.five9-workforce-management">
+  <t t-call="website.layout">
+    <div id="wrap" class="oe_structure">
+<style>
+      /* ICQ24: neutraliza los estilos base de Odoo solo dentro de esta página (no afecta menú ni footer) */
+      :where(#wrap) *, :where(#wrap) *::before, :where(#wrap) *::after { box-sizing: revert; }
+      :where(#wrap) h1, :where(#wrap) h2, :where(#wrap) h3, :where(#wrap) h4, :where(#wrap) h5, :where(#wrap) h6 { font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; color: revert; letter-spacing: revert; text-transform: revert; margin: revert; }
+      :where(#wrap) p, :where(#wrap) ul, :where(#wrap) ol, :where(#wrap) dl, :where(#wrap) dd, :where(#wrap) figure, :where(#wrap) blockquote, :where(#wrap) pre, :where(#wrap) address { margin: revert; }
+      :where(#wrap) ul, :where(#wrap) ol { padding-left: revert; list-style-type: revert; }
+      :where(#wrap) blockquote { padding: revert; border: revert; font-style: revert; }
+      :where(#wrap) a, :where(#wrap) a:hover, :where(#wrap) a:focus { color: revert; text-decoration: revert; }
+      :where(#wrap) img, :where(#wrap) svg, :where(#wrap) video, :where(#wrap) canvas, :where(#wrap) iframe, :where(#wrap) audio { vertical-align: revert; }
+      :where(#wrap) button, :where(#wrap) input, :where(#wrap) select, :where(#wrap) optgroup, :where(#wrap) textarea { margin: revert; font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; letter-spacing: revert; text-transform: revert; border-radius: revert; color: revert; }
+      :where(#wrap) label { display: revert; }
+      :where(#wrap) summary { display: revert; cursor: revert; }
+      :where(#wrap) small { font-size: revert; }
+      :where(#wrap) b, :where(#wrap) strong, :where(#wrap) dt, :where(#wrap) th { font-weight: revert; }
+      :where(#wrap) sub, :where(#wrap) sup { position: revert; font-size: revert; line-height: revert; vertical-align: revert; top: revert; bottom: revert; }
+      :where(#wrap) table { caption-side: revert; border-collapse: revert; }
+      :where(#wrap) th { text-align: revert; }
+      :where(#wrap) thead, :where(#wrap) tbody, :where(#wrap) tfoot, :where(#wrap) tr, :where(#wrap) td, :where(#wrap) th { border-color: revert; border-style: revert; border-width: revert; }
+      :where(#wrap) hr { margin: revert; color: revert; border: revert; opacity: revert; }
+      :where(#wrap) code, :where(#wrap) pre, :where(#wrap) kbd, :where(#wrap) samp { font-family: revert; font-size: revert; color: revert; direction: revert; unicode-bidi: revert; }
+      :where(#wrap) fieldset, :where(#wrap) legend { min-width: revert; padding: revert; margin: revert; border: revert; float: revert; width: revert; font-size: revert; line-height: revert; }
+</style>
+
+<style>
+/* Neutraliza clases de Bootstrap/Odoo con el mismo nombre */
+:where(#wrap) .btn-primary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+:where(#wrap) .bg-white { color: inherit; }
+</style>
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;display=swap"
+      rel="stylesheet" />
+
+    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "¿Qué es Five9 WFM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Five9 Workforce Management es la capacidad de planificación operativa de Five9 diseñada para forecast, staffing y adherence."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué beneficios ofrece implementar WFM?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ayuda a reducir costos operativos, mejorar adherence y optimizar staffing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Five9 WFM funciona para operaciones omnicanal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Permite forecast y planificación tanto para voz como para canales digitales."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Qué es Real-Time Adherence?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Es la capacidad de monitorear en tiempo real el cumplimiento de horarios y detectar desviaciones operativas."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "¿Five9 WFM se integra con otras capacidades de Five9?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Sí. Se integra con WFO, Quality Management, Analytics y herramientas de desempeño."
+            }
+          }
+        ]
+      }
+    </script>
+
+    
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Five9 Workforce Management",
+        "brand": {
+          "@type": "Brand",
+          "name": "Five9"
+        },
+        "description": "Software enterprise de Workforce Management para forecast, staffing y adherence en Contact Centers omnicanal.",
+        "category": "Workforce Management Software",
+        "provider": {
+          "@type": "Organization",
+          "name": "ICQ24",
+          "url": "https://www.icq24.com"
+        }
+      }
+    </script>
+
+    <style><![CDATA[
+      /* ==========================================================================
+         DESIGN SYSTEM – ICQ24 / FIVE9 THEME (CSS Variables)
+         ========================================================================== */
+      :root {
+        --brand-primary: #0263e2;
+        --brand-primary-hover: #002d6d;
+        --brand-primary-light: #eff6ff;
+        --brand-primary-mid: #1d4ed8;
+        --navy: #0a192f;
+        --navy-dark: #0b132b;
+        --yellow: #f0ad0f;
+        --yellow-bg: #fef6e4;
+        --red: #ed3d2e;
+        --green: #3b935d;
+        --green-bg: #e8f5ee;
+
+        --bg-white: #ffffff;
+        --bg-light: #f8fafc;
+        --bg-card: #f9fafb;
+        --bg-dark: #0f172a;
+        --bg-dark-elevated: #1e293b;
+
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --text-light: #94a3b8;
+        --text-inverse: #ffffff;
+
+        --border-light: #e2e8f0;
+        --border-dark: #334155;
+
+        --shadow-card: 0 4px 20px rgba(2, 99, 226, 0.1);
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: #1e293b !important;
+        background-color: #f8fafc !important;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+
+      /* Componentes del Sistema de Diseño */
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #475569 !important;
+        margin-bottom: 14px !important;
+        letter-spacing: 0.12em;
+      }
+
+      .eyebrow.text-icqBlue {
+        color: #0263e2 !important;
+      }
+
+      .eyebrow.text-icqBlue:not(#icq24-x) {
+        color: #0263e2 !important;
+      }
+
+      .btn-primary {
+        background-color: var(--brand-primary) !important;
+        color: #ffffff !important;
+        font-weight: 700;
+        padding: 0.875rem 1.75rem !important;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem !important;
+        transition: all 0.25s ease;
+        box-shadow: 0 4px 14px rgba(2, 99, 226, 0.35) !important;
+        text-decoration: none;
+      }
+
+      .btn-primary:not(#icq24-x) {
+        color: #ffffff !important;
+      }
+
+      .btn-primary:hover {
+        background-color: var(--brand-primary-hover) !important;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(2, 99, 226, 0.45) !important;
+        color: #ffffff !important;
+      }
+
+      .btn-primary:hover:not(#icq24-x) {
+        color: #ffffff !important;
+      }
+
+      .btn-secondary {
+        background-color: #ffffff !important;
+        color: var(--navy-dark) !important;
+        font-weight: 700;
+        padding: 0.875rem 1.75rem !important;
+        border-radius: 9999px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem !important;
+        transition: all 0.25s ease;
+        border: 2px solid var(--border-light) !important;
+        text-decoration: none;
+      }
+
+      .btn-secondary:not(#icq24-x) {
+        color: var(--navy-dark) !important;
+      }
+
+      .btn-secondary:hover {
+        border-color: var(--brand-primary) !important;
+        color: var(--brand-primary) !important;
+        transform: translateY(-2px);
+      }
+
+      .btn-secondary:hover:not(#icq24-x) {
+        color: var(--brand-primary) !important;
+      }
+
+      .card-five9 {
+        background: #ffffff;
+        border: 1px solid var(--border-light) !important;
+        border-radius: 1.25rem;
+        padding: 2rem !important;
+        transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      .card-five9:hover {
+        transform: translateY(-4px);
+        border-color: rgba(2, 99, 226, 0.3) !important;
+        box-shadow: 0 12px 30px rgba(2, 99, 226, 0.1) !important;
+      }
+
+      .gradient-hero {
+        background:
+          radial-gradient(
+            circle at top right,
+            rgba(2, 99, 226, 0.08) 0%,
+            transparent 50%
+          ),
+          radial-gradient(
+            circle at bottom left,
+            rgba(2, 99, 226, 0.05) 0%,
+            transparent 50%
+          ),
+          #f8fafc;
+      }
+
+      /* Animación Marquee Infinito para Desafíos */
+      @keyframes scrollMarquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+
+      .marquee-container {
+        overflow: hidden !important;
+        width: 100%;
+        mask-image: linear-gradient(
+          to right,
+          transparent 0%,
+          black 5%,
+          black 95%,
+          transparent 100%
+        );
+        -webkit-mask-image: linear-gradient(
+          to right,
+          transparent 0%,
+          black 5%,
+          black 95%,
+          transparent 100%
+        );
+      }
+
+      .marquee-track {
+        display: flex;
+        width: max-content;
+        animation: scrollMarquee 35s linear infinite;
+      }
+
+      .marquee-track:hover {
+        animation-play-state: paused;
+      }
+
+      /* Acordeón de FAQ Personalizado */
+      summary::-webkit-details-marker,
+      details summary::-webkit-details-marker {
+        display: none;
+      }
+      details summary {
+        list-style: none;
+      }
+
+      /* Transición suave para el acordeón principal y preguntas */
+      .faq-main-content,
+      .faq-item-content {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition:
+          grid-template-rows 0.4s ease-in-out,
+          opacity 0.4s ease-in-out;
+        opacity: 0;
+      }
+      details[open] > .faq-main-content,
+      details[open] > .faq-item-content {
+        grid-template-rows: 1fr;
+        opacity: 1;
+      }
+      .faq-main-content-inner,
+      .faq-item-content-inner {
+        overflow: hidden !important;
+      }
+
+      /* ==========================================================================
+         CARRUSELES MÓVILES EXCLUSIVOS (RESPONSIVE)
+         ========================================================================== */
+      /* 1. Carrusel de Impacto Multinivel (< 768px carrusel con dots y botones, >= 768px grid 3 columnas) */
+      .imp-carousel-track {
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+      @media (max-width: 767px) {
+        .imp-carousel-track {
+          display: flex !important;
+          width: 100% !important;
+        }
+        .imp-card {
+          flex: 0 0 100% !important;
+          min-width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+      @media (min-width: 768px) {
+        .imp-carousel-track {
+          display: grid !important;
+          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+          gap: 2rem !important;
+          transform: none !important;
+        }
+        .imp-carousel-track:not(#icq24-x) {
+          gap: 2rem !important;
+        }
+      }
+
+      /* 2. Carrusel de Métricas / KPIs (< 640px carrusel con dots y botones, 640-1023px grid 2 col, >= 1024px grid 5 col) */
+      .marquee-track h3,
+      .kpi-card h3,
+      .kpi-card p {
+        margin: 0 !important;
+      }
+      .marquee-track h3:not(#icq24-x),
+      .kpi-card h3:not(#icq24-x),
+      .kpi-card p:not(#icq24-x) {
+        margin: 0 !important;
+      }
+
+      .kpi-carousel-track {
+        transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+      }
+      @media (max-width: 639px) {
+        .kpi-carousel-track {
+          display: flex !important;
+          width: 100% !important;
+        }
+        .kpi-card {
+          flex: 0 0 100% !important;
+          min-width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+      @media (min-width: 640px) and (max-width: 1023px) {
+        .kpi-carousel-track {
+          display: flex !important;
+          flex-wrap: wrap !important;
+          justify-content: center !important;
+          gap: 1.5rem !important;
+          transform: none !important;
+        }
+        .kpi-carousel-track:not(#icq24-x) {
+          flex-wrap: wrap !important;
+          gap: 1.5rem !important;
+        }
+        .kpi-card {
+          flex: 0 0 calc(50% - 0.75rem) !important;
+          min-width: 0 !important;
+          width: calc(50% - 0.75rem) !important;
+          max-width: calc(50% - 0.75rem) !important;
+          box-sizing: border-box !important;
+        }
+      }
+      @media (min-width: 1024px) {
+        .kpi-carousel-track {
+          display: grid !important;
+          grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+          gap: 1.25rem !important;
+          transform: none !important;
+        }
+        .kpi-carousel-track:not(#icq24-x) {
+          gap: 1.25rem !important;
+        }
+        .kpi-card {
+          flex: 1 1 auto !important;
+          min-width: 0 !important;
+          width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+
+      /* 3. Carrusel Automático de Beneficios Rápidos (Quick Value) (< 768px carrusel automático sin flechas ni dots, >= 768px inline) */
+      .qv-desktop-view {
+        display: none !important;
+      }
+      .qv-mobile-view {
+        display: flex !important;
+      }
+      @media (min-width: 768px) {
+        .qv-desktop-view {
+          display: flex !important;
+          flex-wrap: wrap !important;
+          align-items: center !important;
+          justify-content: center !important;
+          gap: 0.5rem 1.15rem !important;
+        }
+        .qv-desktop-view:not(#icq24-x) {
+          flex-wrap: wrap !important;
+          gap: 0.5rem 1.15rem !important;
+        }
+        .qv-mobile-view {
+          display: none !important;
+        }
+      }
+
+      .qv-slide {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+        min-width: 100% !important;
+        max-width: 100% !important;
+        box-sizing: border-box !important;
+      }
+      #qvTrack {
+        gap: 0 !important;
+      }
+      #qvTrack:not(#icq24-x) {
+        gap: 0 !important;
+      }
+      /* Quick Value: siempre en una sola línea. En escritorio el script ajusta la letra
+         (13 a 11 px); si aun así no cabe, la franja pasa a carrusel automático. */
+      .qv-desktop-view {
+        flex-wrap: nowrap !important;
+        white-space: nowrap;
+        overflow: hidden !important;
+        width: 100%;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view:not(#icq24-x) {
+        flex-wrap: nowrap !important;
+        column-gap: 1.25rem !important;
+      }
+      .qv-desktop-view > span {
+        flex-shrink: 0 !important;
+      }
+      .qv-slide > * {
+        white-space: nowrap;
+        font-size: clamp(10px, 3.1vw, 14px) !important;
+      }
+      .qv-slide {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      .qv-slide:not(#icq24-x) {
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+      }
+      #quick-value.qv-carousel-on .qv-desktop-view {
+        display: none !important;
+      }
+      #quick-value.qv-carousel-on .qv-mobile-view {
+        display: flex !important;
+      }
+    ]]></style>
+  
+<style><![CDATA[
+/* Tailwind 3.4.17 compilado para esta página (sin CDN). Base limitada a #wrap. */
+:where(#wrap) *, :where(#wrap) ::before, :where(#wrap) ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) ::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) *,
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  --tw-content: '';
+}
+:where(#wrap) {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+     tab-size: 4;
+  font-family: Montserrat, sans-serif;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(#wrap) hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+:where(#wrap) abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+:where(#wrap) a {
+  color: inherit;
+  text-decoration: inherit;
+}
+:where(#wrap) b,
+:where(#wrap) strong {
+  font-weight: bolder;
+}
+:where(#wrap) code,
+:where(#wrap) kbd,
+:where(#wrap) samp,
+:where(#wrap) pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+:where(#wrap) small {
+  font-size: 80%;
+}
+:where(#wrap) sub,
+:where(#wrap) sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:where(#wrap) sub {
+  bottom: -0.25em;
+}
+:where(#wrap) sup {
+  top: -0.5em;
+}
+:where(#wrap) table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:where(#wrap) button,
+:where(#wrap) input,
+:where(#wrap) optgroup,
+:where(#wrap) select,
+:where(#wrap) textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) button,
+:where(#wrap) select {
+  text-transform: none;
+}
+:where(#wrap) button,
+:where(#wrap) input:where([type='button']),
+:where(#wrap) input:where([type='reset']),
+:where(#wrap) input:where([type='submit']) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+:where(#wrap) :-moz-focusring {
+  outline: auto;
+}
+:where(#wrap) :-moz-ui-invalid {
+  box-shadow: none;
+}
+:where(#wrap) progress {
+  vertical-align: baseline;
+}
+:where(#wrap) ::-webkit-inner-spin-button,
+:where(#wrap) ::-webkit-outer-spin-button {
+  height: auto;
+}
+:where(#wrap) [type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+:where(#wrap) ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+:where(#wrap) ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+:where(#wrap) summary {
+  display: list-item;
+}
+:where(#wrap) blockquote,
+:where(#wrap) dl,
+:where(#wrap) dd,
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6,
+:where(#wrap) hr,
+:where(#wrap) figure,
+:where(#wrap) p,
+:where(#wrap) pre {
+  margin: 0;
+}
+:where(#wrap) fieldset {
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) legend {
+  padding: 0;
+}
+:where(#wrap) ol,
+:where(#wrap) ul,
+:where(#wrap) menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) dialog {
+  padding: 0;
+}
+:where(#wrap) textarea {
+  resize: vertical;
+}
+:where(#wrap) input::-moz-placeholder, :where(#wrap) textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) input::placeholder,
+:where(#wrap) textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) button,
+:where(#wrap) [role="button"] {
+  cursor: pointer;
+}
+:where(#wrap) :disabled {
+  cursor: default;
+}
+:where(#wrap) img,
+:where(#wrap) svg,
+:where(#wrap) video,
+:where(#wrap) canvas,
+:where(#wrap) audio,
+:where(#wrap) iframe,
+:where(#wrap) embed,
+:where(#wrap) object {
+  display: block;
+  vertical-align: middle;
+}
+:where(#wrap) img,
+:where(#wrap) video {
+  max-width: 100%;
+  height: auto;
+}
+:where(#wrap) [hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.\!container {
+  width: 100% !important
+}
+.container {
+  width: 100%
+}
+@media (min-width: 640px) {
+  .\!container {
+    max-width: 640px !important
+  }
+  .container {
+    max-width: 640px
+  }
+}
+@media (min-width: 768px) {
+  .\!container {
+    max-width: 768px !important
+  }
+  .container {
+    max-width: 768px
+  }
+}
+@media (min-width: 1024px) {
+  .\!container {
+    max-width: 1024px !important
+  }
+  .container {
+    max-width: 1024px
+  }
+}
+@media (min-width: 1280px) {
+  .\!container {
+    max-width: 1280px !important
+  }
+  .container {
+    max-width: 1280px
+  }
+}
+@media (min-width: 1536px) {
+  .\!container {
+    max-width: 1536px !important
+  }
+  .container {
+    max-width: 1536px
+  }
+}
+.invisible {
+  visibility: hidden
+}
+.relative {
+  position: relative
+}
+.z-10 {
+  z-index: 10
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important
+}
+.mb-0 {
+  margin-bottom: 0px !important
+}
+.mt-0\.5 {
+  margin-top: 0.125rem !important
+}
+.mt-1 {
+  margin-top: 0.25rem !important
+}
+.mt-12 {
+  margin-top: 3rem !important
+}
+.mt-4 {
+  margin-top: 1rem !important
+}
+.mt-6 {
+  margin-top: 1.5rem !important
+}
+.mt-8 {
+  margin-top: 2rem !important
+}
+.block {
+  display: block
+}
+.inline {
+  display: inline
+}
+.flex {
+  display: flex
+}
+.inline-flex {
+  display: inline-flex
+}
+.grid {
+  display: grid
+}
+.hidden {
+  display: none
+}
+.h-10 {
+  height: 2.5rem !important
+}
+.h-11 {
+  height: 2.75rem !important
+}
+.h-12 {
+  height: 3rem !important
+}
+.h-2 {
+  height: 0.5rem !important
+}
+.h-8 {
+  height: 2rem !important
+}
+.h-auto {
+  height: auto !important
+}
+.min-h-\[160px\] {
+  min-height: 160px
+}
+.min-h-\[84px\] {
+  min-height: 84px
+}
+.min-h-screen {
+  min-height: 100vh
+}
+.w-10 {
+  width: 2.5rem
+}
+.w-11 {
+  width: 2.75rem
+}
+.w-12 {
+  width: 3rem
+}
+.w-2 {
+  width: 0.5rem
+}
+.w-6 {
+  width: 1.5rem
+}
+.w-8 {
+  width: 2rem
+}
+.w-\[320px\] {
+  width: 320px
+}
+.w-full {
+  width: 100%
+}
+.max-w-2xl {
+  max-width: 42rem
+}
+.max-w-3xl {
+  max-width: 48rem
+}
+.max-w-4xl {
+  max-width: 56rem
+}
+.max-w-7xl {
+  max-width: 80rem
+}
+.max-w-\[1400px\] {
+  max-width: 1400px
+}
+.max-w-xl {
+  max-width: 36rem
+}
+.flex-1 {
+  flex: 1 1 0%
+}
+.flex-shrink {
+  flex-shrink: 1 !important
+}
+.flex-shrink-0 {
+  flex-shrink: 0 !important
+}
+.flex-grow {
+  flex-grow: 1
+}
+.origin-center {
+  transform-origin: center
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.cursor-default {
+  cursor: default !important
+}
+.cursor-pointer {
+  cursor: pointer !important
+}
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none
+}
+.resize {
+  resize: both
+}
+.snap-x {
+  scroll-snap-type: x var(--tw-scroll-snap-strictness)
+}
+.snap-mandatory {
+  --tw-scroll-snap-strictness: mandatory
+}
+.snap-start {
+  scroll-snap-align: start
+}
+.list-none {
+  list-style-type: none
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+.flex-col {
+  flex-direction: column
+}
+.flex-wrap {
+  flex-wrap: wrap !important
+}
+.items-start {
+  align-items: flex-start
+}
+.items-center {
+  align-items: center
+}
+.items-stretch {
+  align-items: stretch
+}
+.justify-start {
+  justify-content: flex-start
+}
+.justify-center {
+  justify-content: center
+}
+.justify-between {
+  justify-content: space-between
+}
+.gap-0 {
+  gap: 0px !important
+}
+.gap-1\.5 {
+  gap: 0.375rem !important
+}
+.gap-2 {
+  gap: 0.5rem !important
+}
+.gap-2\.5 {
+  gap: 0.625rem !important
+}
+.gap-3 {
+  gap: 0.75rem !important
+}
+.gap-3\.5 {
+  gap: 0.875rem !important
+}
+.gap-4 {
+  gap: 1rem !important
+}
+.gap-6 {
+  gap: 1.5rem !important
+}
+.gap-8 {
+  gap: 2rem !important
+}
+.gap-x-4 {
+  -moz-column-gap: 1rem;
+       column-gap: 1rem !important
+}
+.gap-y-2 {
+  row-gap: 0.5rem !important
+}
+.space-y-1 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.25rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.25rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-12 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(3rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(3rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse)) !important
+}
+.self-start {
+  align-self: flex-start
+}
+.overflow-hidden {
+  overflow: hidden !important
+}
+.overflow-x-auto {
+  overflow-x: auto !important
+}
+.scroll-smooth {
+  scroll-behavior: smooth
+}
+.whitespace-nowrap {
+  white-space: nowrap
+}
+.rounded-2xl {
+  border-radius: 1rem
+}
+.rounded-3xl {
+  border-radius: 1.5rem
+}
+.rounded-full {
+  border-radius: 9999px
+}
+.rounded-xl {
+  border-radius: 0.75rem
+}
+.border {
+  border-width: 1px !important
+}
+.border-y {
+  border-top-width: 1px !important;
+  border-bottom-width: 1px !important
+}
+.border-b {
+  border-bottom-width: 1px !important
+}
+.border-t {
+  border-top-width: 1px !important
+}
+.border-none {
+  border-style: none !important
+}
+.border-red-200\/70 {
+  border-color: rgb(254 202 202 / 0.7) !important
+}
+.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-200\/80 {
+  border-color: rgb(226 232 240 / 0.8) !important
+}
+.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-700\/60 {
+  border-color: rgb(51 65 85 / 0.6) !important
+}
+.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1)) !important
+}
+.bg-\[\#0B1120\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(11 17 32 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#0b132b\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(11 19 43 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#141e3d\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(20 30 61 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-blue-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(219 234 254 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-blue-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(239 246 255 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-icqBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-icqBlue\/15 {
+  background-color: rgb(2 99 226 / 0.15) !important
+}
+.bg-red-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 226 226 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-red-50\/60 {
+  background-color: rgb(254 242 242 / 0.6) !important
+}
+.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-300 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(203 213 225 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-cover {
+  background-size: cover
+}
+.bg-fixed {
+  background-attachment: fixed
+}
+.bg-center {
+  background-position: center
+}
+.bg-no-repeat {
+  background-repeat: no-repeat
+}
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain
+}
+.p-4 {
+  padding: 1rem !important
+}
+.p-6 {
+  padding: 1.5rem !important
+}
+.p-8 {
+  padding: 2rem !important
+}
+.\!px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.\!px-4:not(#icq24-x) {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.px-1 {
+  padding-left: 0.25rem !important;
+  padding-right: 0.25rem !important
+}
+.px-2 {
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important
+}
+.px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.px-5 {
+  padding-left: 1.25rem !important;
+  padding-right: 1.25rem !important
+}
+.px-6 {
+  padding-left: 1.5rem !important;
+  padding-right: 1.5rem !important
+}
+.py-12 {
+  padding-top: 3rem !important;
+  padding-bottom: 3rem !important
+}
+.py-14 {
+  padding-top: 3.5rem !important;
+  padding-bottom: 3.5rem !important
+}
+.py-16 {
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important
+}
+.py-2 {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important
+}
+.py-3\.5 {
+  padding-top: 0.875rem !important;
+  padding-bottom: 0.875rem !important
+}
+.py-4 {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important
+}
+.pb-3 {
+  padding-bottom: 0.75rem !important
+}
+.pt-2 {
+  padding-top: 0.5rem !important
+}
+.pt-3 {
+  padding-top: 0.75rem !important
+}
+.pt-4 {
+  padding-top: 1rem !important
+}
+.pt-8 {
+  padding-top: 2rem !important
+}
+.text-left {
+  text-align: left !important
+}
+.text-center {
+  text-align: center !important
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+.font-black {
+  font-weight: 900
+}
+.font-bold {
+  font-weight: 700
+}
+.font-medium {
+  font-weight: 500
+}
+.font-semibold {
+  font-weight: 600
+}
+.uppercase {
+  text-transform: uppercase
+}
+.leading-none {
+  line-height: 1
+}
+.leading-relaxed {
+  line-height: 1.625
+}
+.leading-snug {
+  line-height: 1.375
+}
+.leading-tight {
+  line-height: 1.25
+}
+.tracking-tight {
+  letter-spacing: -0.025em
+}
+.tracking-wide {
+  letter-spacing: 0.025em
+}
+.text-icqBlue {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1)) !important
+}
+.text-icqGreen {
+  --tw-text-opacity: 1;
+  color: rgb(59 147 93 / var(--tw-text-opacity, 1)) !important
+}
+.text-icqRed {
+  --tw-text-opacity: 1;
+  color: rgb(237 61 46 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1)) !important
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-md {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-icqBlue\/30 {
+  --tw-shadow-color: rgb(2 99 226 / 0.3);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.outline {
+  outline-style: solid
+}
+.drop-shadow-xl {
+  --tw-drop-shadow: drop-shadow(0 20px 13px rgb(0 0 0 / 0.03)) drop-shadow(0 8px 5px rgb(0 0 0 / 0.08));
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.duration-300 {
+  transition-duration: 300ms
+}
+.duration-500 {
+  transition-duration: 500ms
+}
+.duration-700 {
+  transition-duration: 700ms
+}
+.ease-out {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1)
+}
+.will-change-transform {
+  will-change: transform
+}
+.\[-ms-overflow-style\:none\] {
+  -ms-overflow-style: none
+}
+.\[scrollbar-width\:none\] {
+  scrollbar-width: none
+}
+.focus-within\:ring-2:focus-within {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important
+}
+.focus-within\:ring-icqBlue:focus-within {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(2 99 226 / var(--tw-ring-opacity, 1))
+}
+.hover\:-translate-y-1:hover {
+  --tw-translate-y: -0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:scale-105:hover {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:border-blue-400:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(96 165 250 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:border-icqBlue:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(2 99 226 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:border-red-400:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(248 113 113 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:bg-blue-600:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(37 99 235 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:bg-icqBlue:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:bg-red-50:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(254 242 242 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:shadow-lg:hover {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.hover\:shadow-md:hover {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.hover\:shadow-blue-500\/10:hover {
+  --tw-shadow-color: rgb(59 130 246 / 0.1);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.hover\:shadow-blue-500\/20:hover {
+  --tw-shadow-color: rgb(59 130 246 / 0.2);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.hover\:shadow-icqBlue\/50:hover {
+  --tw-shadow-color: rgb(2 99 226 / 0.5);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.hover\:shadow-red-500\/10:hover {
+  --tw-shadow-color: rgb(239 68 68 / 0.1);
+  --tw-shadow: var(--tw-shadow-colored)
+}
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px
+}
+.focus\:ring-2:focus {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important
+}
+.focus\:ring-icqBlue:focus {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(2 99 226 / var(--tw-ring-opacity, 1))
+}
+.focus\:ring-offset-2:focus {
+  --tw-ring-offset-width: 2px
+}
+.active\:scale-95:active {
+  --tw-scale-x: .95;
+  --tw-scale-y: .95;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group\/item[open] .group-open\/item\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group[open] .group-open\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+@media (min-width: 640px) {
+  .sm\:col-span-2 {
+    grid-column: span 2 / span 2
+  }
+  .sm\:hidden {
+    display: none
+  }
+  .sm\:h-9 {
+    height: 2.25rem !important
+  }
+  .sm\:w-\[390px\] {
+    width: 390px
+  }
+  .sm\:w-\[calc\(50\%-12px\)\] {
+    width: calc(50% - 12px)
+  }
+  .sm\:flex-shrink {
+    flex-shrink: 1 !important
+  }
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .sm\:flex-wrap {
+    flex-wrap: wrap !important
+  }
+  .sm\:justify-center {
+    justify-content: center
+  }
+  .sm\:gap-6 {
+    gap: 1.5rem !important
+  }
+  .sm\:overflow-visible {
+    overflow: visible !important
+  }
+  .sm\:p-5 {
+    padding: 1.25rem !important
+  }
+  .sm\:\!px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:\!px-6:not(#icq24-x) {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:px-4 {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important
+  }
+  .sm\:px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .sm\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem
+  }
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem
+  }
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem
+  }
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem
+  }
+}
+@media (min-width: 768px) {
+  .md\:flex {
+    display: flex
+  }
+  .md\:grid {
+    display: grid
+  }
+  .md\:hidden {
+    display: none
+  }
+  .md\:flex-shrink {
+    flex-shrink: 1 !important
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+  .md\:flex-row {
+    flex-direction: row
+  }
+  .md\:items-end {
+    align-items: flex-end
+  }
+  .md\:gap-8 {
+    gap: 2rem !important
+  }
+  .md\:self-end {
+    align-self: flex-end
+  }
+  .md\:overflow-visible {
+    overflow: visible !important
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:col-span-5 {
+    grid-column: span 5 / span 5
+  }
+  .lg\:col-span-7 {
+    grid-column: span 7 / span 7
+  }
+  .lg\:w-\[calc\(33\.333\%-16px\)\] {
+    width: calc(33.333% - 16px)
+  }
+  .lg\:max-w-none {
+    max-width: none
+  }
+  .lg\:scale-110 {
+    --tw-scale-x: 1.1;
+    --tw-scale-y: 1.1;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+  }
+  .lg\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr))
+  }
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .lg\:gap-10 {
+    gap: 2.5rem !important
+  }
+  .lg\:gap-12 {
+    gap: 3rem !important
+  }
+  .lg\:gap-x-5 {
+    -moz-column-gap: 1.25rem;
+         column-gap: 1.25rem !important
+  }
+  .lg\:px-8 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important
+  }
+  .lg\:py-16 {
+    padding-top: 4rem !important;
+    padding-bottom: 4rem !important
+  }
+  .lg\:py-20 {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important
+  }
+  .lg\:text-2xl {
+    font-size: 1.5rem;
+    line-height: 2rem
+  }
+  .lg\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .lg\:text-\[13px\] {
+    font-size: 13px
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+  .xl\:text-base {
+    font-size: 1rem;
+    line-height: 1.5rem
+  }
+  .xl\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem
+  }
+}
+.\[\&\:\:-webkit-scrollbar\]\:hidden::-webkit-scrollbar {
+  display: none
+}
+]]></style>
+
+
+<div class="icq24-page min-h-screen flex flex-col justify-between text-slate-800 bg-slate-50">
+    <main class="flex-grow">
+      
+      <section
+        class="relative py-16 lg:py-20 gradient-hero overflow-hidden border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <div class="lg:col-span-5 space-y-6">
+              <span class="eyebrow">FIVE9 WORKFORCE MANAGEMENT (WFM)</span>
+
+              <h1
+                class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight">
+                <span class="text-icqBlue">Workforce Management:</span>
+                Planifica con precisión, reduce costos y cumple SLAs sin
+                improvisar.
+              </h1>
+
+              <p
+                class="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+                Muchos Contact Centers siguen gestionando su operación con
+                <strong style="color:#0f172a;font-weight:700">modelos reactivos</strong>, generando sobrecostos, incumplimiento de SLAs
+                y <strong style="color:#0f172a;font-weight:700">baja visibilidad sobre la demanda real</strong>.
+              </p>
+              <p
+                class="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+                Five9 Workforce Management permite <strong style="color:#0f172a;font-weight:700">anticipar demanda</strong>, optimizar
+                horarios y gestionar adherencia en tiempo real para equilibrar
+                <strong style="color:#0263e2;font-weight:700">eficiencia operativa</strong>, productividad y experiencia del cliente.
+              </p>
+
+              <div class="pt-2">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="btn-primary text-xs sm:text-sm !px-4 sm:!px-6 whitespace-nowrap shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-icqBlue"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  <span>Descubre cómo planificar con datos reales</span>
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm"
+                    aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+
+            
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="w-full relative">
+                <img
+                  src="https://www.icq24.com/web/image/38787-8b796f75/Hero_WFM.webp"
+                  alt="Five9 Workforce Management WFM para Contact Center"
+                  width="1920"
+                  height="1440"
+                  class="w-full h-auto object-contain lg:scale-110 transform origin-center transition-transform duration-500 hover:scale-115 mx-auto"
+                  loading="eager"
+                  fetchpriority="high" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section
+        id="quick-value"
+        class="proof-strip bg-[#0b132b] text-white py-3.5 px-2 sm:px-4 border-y border-slate-800 select-none relative flex justify-center">
+        <div class="max-w-[1400px] mx-auto flex items-center justify-center w-full">
+          
+          <div
+            class="qv-desktop-view hidden md:flex flex-wrap items-center justify-center gap-y-2 gap-x-4 lg:gap-x-5 text-xs lg:text-[13px] font-semibold text-slate-200 text-center">
+            <span class="inline-flex items-center gap-1.5">
+              <i
+                class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                aria-hidden="true"></i>
+              <span>Forecasting omnicanal basado en datos reales</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i
+                class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                aria-hidden="true"></i>
+              <span>Optimización de horarios y staffing</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i
+                class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                aria-hidden="true"></i>
+              <span>Control de adherence en tiempo real</span>
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i
+                class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                aria-hidden="true"></i>
+              <span>Menor costo operativo y mejor cumplimiento de SLAs</span>
+            </span>
+          </div>
+
+          
+          <div
+            id="qvCarouselWindow"
+            class="qv-mobile-view md:hidden overflow-hidden w-full max-w-xl h-8 sm:h-9 flex items-center justify-center relative cursor-default">
+            <div
+              id="qvTrack"
+              class="flex w-full transition-transform duration-700 ease-out will-change-transform">
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Forecasting omnicanal basado en datos reales</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Optimización de horarios y staffing</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Control de adherence en tiempo real</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Menor costo operativo y mejor cumplimiento de SLAs</span
+                  >
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="py-16 bg-white text-slate-900 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          <div class="max-w-3xl mx-auto text-center space-y-4">
+            <span class="eyebrow">EL DESAFÍO EN LA OPERACIÓN</span>
+            <h2
+              class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight">
+              Cuando la planificación falla, <span class="text-icqBlue">toda la operación se ve afectada</span>
+            </h2>
+            <p class="text-slate-600 text-base sm:text-lg font-medium">
+              Muchas organizaciones siguen gestionando su fuerza laboral con
+              modelos reactivos o herramientas desconectadas, lo que genera:
+            </p>
+          </div>
+
+          
+          <div class="mt-12 marquee-container py-4">
+            <div class="marquee-track flex gap-6 items-stretch">
+              
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Forecast inexacto frente a demanda variable
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Exceso de horas extra o agentes subutilizados
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Incumplimiento de SLAs en picos operativos
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Baja adherencia a horarios
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Decisiones tardías por falta de visibilidad
+                </h3>
+              </div>
+
+              
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]"
+                aria-hidden="true">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Forecast inexacto frente a demanda variable
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]"
+                aria-hidden="true">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Exceso de horas extra o agentes subutilizados
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]"
+                aria-hidden="true">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Incumplimiento de SLAs en picos operativos
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]"
+                aria-hidden="true">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Baja adherencia a horarios
+                </h3>
+              </div>
+
+              <div
+                class="w-[320px] sm:w-[390px] flex-shrink-0 bg-red-50/60 py-4 px-5 rounded-2xl border border-red-200/70 flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:bg-red-50 hover:border-red-400 hover:shadow-lg hover:shadow-red-500/10 min-h-[84px]"
+                aria-hidden="true">
+                <div
+                  class="w-10 h-10 rounded-xl bg-red-100 text-icqRed flex items-center justify-center flex-shrink-0 text-base font-bold">
+                  <i
+                    class="fa-solid fa-triangle-exclamation"
+                    aria-hidden="true"></i>
+                </div>
+                <h3
+                  class="mb-0 font-bold text-slate-900 text-sm xl:text-base leading-snug">
+                  Decisiones tardías por falta de visibilidad
+                </h3>
+              </div>
+            </div>
+          </div>
+
+          
+          <div class="mt-8 text-center space-y-4">
+            <p
+              class="text-sm sm:text-base text-slate-600 font-medium max-w-2xl mx-auto">
+              Sin una gestión de Workforce Management integrada, la operación
+              pierde control y eficiencia.
+            </p>
+            <div>
+              <a
+                href="https://www.icq24.com/contactus"
+                class="btn-primary bg-icqBlue text-white hover:bg-blue-600 border-none px-6 py-3.5 text-sm sm:text-base font-bold rounded-full inline-flex items-center gap-2 shadow-lg shadow-icqBlue/30 hover:shadow-icqBlue/50 transition-all duration-300"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>Evalúa qué tan precisa es hoy la planificación de tu Contact
+                  Center</span
+                >
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm"
+                  aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="py-16 lg:py-20 bg-slate-50 text-slate-900">
+        <style>
+          .five9-card-hover {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+          }
+          .five9-card-hover:hover {
+            transform: translateY(-4px) !important;
+            box-shadow: 0 12px 24px rgba(2, 99, 226, 0.12) !important;
+            border-color: rgba(2, 99, 226, 0.25) !important;
+          }
+          .five9-card-hover:hover:not(#icq24-x) {
+            box-shadow: 0 12px 24px rgba(2, 99, 226, 0.12) !important;
+            border-color: rgba(2, 99, 226, 0.25) !important;
+          }
+        </style>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          
+          <div class="max-w-3xl mx-auto text-center space-y-4">
+            <span class="eyebrow">CONCEPTOS CLAVE</span>
+            <h2
+              class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+              ¿Qué es <span class="text-icqBlue">Five9 Workforce Management?</span>
+            </h2>
+            <p
+              class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              Five9 Workforce Management (WFM)
+              es la capacidad de
+              Five9 diseñada
+              para
+              <strong class="text-slate-900 font-bold">pronosticar demanda, planificar recursos y gestionar adherence
+                en tiempo real</strong>
+              dentro de operaciones omnicanal.
+            </p>
+            <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
+              No es solo crear horarios. Es tomar
+              <strong class="text-slate-900 font-bold">control operativo</strong>
+              basado en datos y previsión real.
+            </p>
+          </div>
+
+          
+          <div
+            class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div
+                class="relative w-full flex justify-center items-center py-2">
+                <img
+                  src="https://www.icq24.com/web/image/38784-35ac6950/Dash_WFM.webp"
+                  alt="Five9 Workforce Management WFM Dashboard y Planificación en Acción"
+                  width="1920"
+                  height="1200"
+                  class="w-full h-auto max-w-xl lg:max-w-none transform transition-transform duration-500 hover:scale-105 filter drop-shadow-xl"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+            </div>
+
+            
+            <div class="lg:col-span-5 space-y-6 text-left">
+              <div class="space-y-1">
+                <h3
+                  class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">
+                  Permite alinear:
+                </h3>
+                <p class="text-xs sm:text-sm text-slate-500 font-medium">
+                  Todo dentro de un modelo predictivo y conectado a la operación
+                  diaria.
+                </p>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div
+                  class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm five9-card-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/10">
+                  <i
+                    class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span class="text-sm font-semibold text-slate-800">Volumen de interacciones</span
+                  >
+                </div>
+
+                <div
+                  class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm five9-card-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/10">
+                  <i
+                    class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span class="text-sm font-semibold text-slate-800">Disponibilidad de agentes</span
+                  >
+                </div>
+
+                <div
+                  class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm five9-card-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/10">
+                  <i
+                    class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span class="text-sm font-semibold text-slate-800">Cobertura operativa</span
+                  >
+                </div>
+
+                <div
+                  class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm five9-card-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/10">
+                  <i
+                    class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span class="text-sm font-semibold text-slate-800">Productividad</span
+                  >
+                </div>
+
+                <div
+                  class="flex items-start gap-3 bg-white p-4 rounded-xl border border-slate-200/80 shadow-sm five9-card-hover transition-all duration-300 hover:-translate-y-1 hover:shadow-lg hover:shadow-blue-500/10 sm:col-span-2">
+                  <i
+                    class="fa-solid fa-circle-check text-icqBlue text-base mt-0.5 flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span class="text-sm font-semibold text-slate-800">Cumplimiento de SLAs</span
+                  >
+                </div>
+              </div>
+
+              <div class="pt-2">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="btn-primary text-xs sm:text-sm !px-4 sm:!px-6 whitespace-nowrap shadow-lg focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-icqBlue"
+                  target="_blank"
+                  rel="noopener noreferrer">
+                  <span>Descubre cómo Five9 WFM mejora control y eficiencia
+                    operativa</span
+                  >
+                  <i
+                    class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm"
+                    aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <section
+        class="w-full py-12 lg:py-16 bg-[#0b132b] text-white text-center border-b border-slate-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+          <h3
+            class="text-base sm:text-base lg:text-2xl font-black text-white tracking-tight">
+            No es solo crear horarios.
+          </h3>
+          <p
+            class="text-base sm:text-base text-slate-300 font-medium max-w-3xl mx-auto leading-relaxed">
+            Es tomar control operativo basado en datos y previsión real.
+          </p>
+          <div>
+            <a
+              href="https://www.icq24.com/contactus"
+              class="btn-primary bg-icqBlue text-white hover:bg-blue-600 border-none px-6 py-3.5 text-sm sm:text-base font-bold rounded-full inline-flex items-center gap-2 shadow-lg shadow-icqBlue/30 hover:shadow-icqBlue/50 transition-all duration-300"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>Descubre cómo Five9 WFM mejora control y eficiencia
+                operativa</span
+              >
+              <i
+                class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm"
+                aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section
+        class="py-16 lg:py-20 bg-white text-slate-900 border-b border-slate-200">
+        <style>
+          @keyframes flujoFadeUp {
+            from {
+              opacity: 0;
+              transform: translateY(14px);
+            }
+            to {
+              opacity: 1;
+              transform: translateY(0);
+            }
+          }
+          .flujo-stage-item {
+            display: none;
+            width: 100%;
+          }
+          .flujo-stage-item.is-active {
+            display: block;
+            animation: flujoFadeUp 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+          }
+          .flujo-stage-item img {
+            max-width: 520px;
+            width: 100%;
+            height: auto !important;
+            margin: 0 auto !important;
+            display: block;
+          }
+          .flujo-step {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0 !important;
+            border-radius: 14px;
+            padding: 12px 16px !important;
+            transition: all 0.25s ease;
+          }
+          .flujo-step:hover {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.25) !important;
+          }
+          .flujo-step.is-active {
+            background: #ffffff;
+            border-color: rgba(2, 99, 226, 0.35) !important;
+            box-shadow: 0 4px 20px rgba(2, 99, 226, 0.1) !important;
+          }
+          .flujo-step:focus-visible {
+            outline: 2px solid #0263e2;
+            outline-offset: 2px;
+          }
+          .flujo-step-num {
+            background: #dbeafe;
+            color: #0263e2 !important;
+            transition: all 0.25s ease;
+          }
+          .flujo-step.is-active .flujo-step-num {
+            background: #0263e2;
+            color: #ffffff !important;
+          }
+          .flujo-step-desc {
+            display: none;
+          }
+          .flujo-step.is-active .flujo-step-desc {
+            display: block;
+          }
+        </style>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="max-w-3xl mx-auto text-center space-y-3">
+            <span class="eyebrow">FLUJO OPERATIVO</span>
+            <h2
+              class="text-2xl sm:text-3xl font-black text-slate-900 leading-tight">
+              ¿Cómo funciona <span class="text-icqBlue">Five9 WFM?</span>
+            </h2>
+            <p class="text-slate-600 text-sm sm:text-base">
+              Five9 WFM conecta previsión, planificación y ejecución operativa:
+            </p>
+          </div>
+
+          
+          <div
+            class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center"
+            data-flujo-showcase="data-flujo-showcase">
+            
+            <div class="lg:col-span-7 flex items-center justify-center">
+              <div class="flujo-stage-item is-active" id="flujo-wfm-0" data-flujo-panel="0">
+                <img
+                  src="https://www.icq24.com/web/image/39188-e97cfa78/WFM_Flujo_Forecast.gif"
+                  alt="Pronóstico de demanda por hora basado en históricos omnicanal"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <div class="flujo-stage-item" id="flujo-wfm-1" data-flujo-panel="1">
+                <img
+                  src="https://www.icq24.com/web/image/39190-79a3818c/WFM_Flujo_Turnos.gif"
+                  alt="Horarios y turnos de agentes generados según el forecast"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <div class="flujo-stage-item" id="flujo-wfm-2" data-flujo-panel="2">
+                <img
+                  src="https://www.icq24.com/web/image/39192-b500fdd4/WFM_Flujo_Adherencia.gif"
+                  alt="Adherencia de agentes en tiempo real con alerta al supervisor"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <div class="flujo-stage-item" id="flujo-wfm-3" data-flujo-panel="3">
+                <img
+                  src="https://www.icq24.com/web/image/39189-53edb50d/WFM_Flujo_Replanifica.gif"
+                  alt="Replanificación intradía ante un pico de demanda no previsto"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+              <div class="flujo-stage-item" id="flujo-wfm-4" data-flujo-panel="4">
+                <img
+                  src="https://www.icq24.com/web/image/39191-7e7ef94d/WFM_Flujo_Visibilidad.gif"
+                  alt="Tablero en vivo con nivel de servicio, adherencia y ocupación"
+                  width="800"
+                  height="629"
+                  class="w-full h-auto block"
+                  loading="lazy"
+                  decoding="async" />
+              </div>
+            </div>
+
+            
+            <div class="lg:col-span-5 flex flex-col gap-2.5">
+              
+              <button
+                type="button"
+                class="flujo-step is-active w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="0"
+                aria-controls="flujo-wfm-0"
+                aria-pressed="true">
+                <span
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">1</span
+                >
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Forecast automático basado en históricos y comportamiento omnicanal</span>
+                </span>
+              </button>
+
+              
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="1"
+                aria-controls="flujo-wfm-1"
+                aria-pressed="false">
+                <span
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">2</span
+                >
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Generación optimizada de turnos y horarios</span>
+                </span>
+              </button>
+
+              
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="2"
+                aria-controls="flujo-wfm-2"
+                aria-pressed="false">
+                <span
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">3</span
+                >
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Gestión de adherencia en tiempo real</span>
+                </span>
+              </button>
+
+              
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="3"
+                aria-controls="flujo-wfm-3"
+                aria-pressed="false">
+                <span
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">4</span
+                >
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Replanificación dinámica ante cambios de demanda</span>
+                </span>
+              </button>
+
+              
+              <button
+                type="button"
+                class="flujo-step w-full text-left flex items-center gap-3.5 cursor-pointer"
+                data-flujo-step="4"
+                aria-controls="flujo-wfm-4"
+                aria-pressed="false">
+                <span
+                  class="flujo-step-num w-8 h-8 rounded-full font-black text-sm flex items-center justify-center flex-shrink-0">5</span
+                >
+                <span class="flex-1">
+                  <span class="block font-bold text-slate-900 text-sm sm:text-base leading-snug">Visibilidad continua para equipos de operaciones y WFM</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          
+          <div class="mt-8 p-4 text-center max-w-3xl mx-auto">
+            <p class="font-bold text-slate-900 text-sm sm:text-base">
+              Este modelo permite pasar de la improvisación a una operación predecible y controlada.
+            </p>
+          </div>
+        </div>
+      </section>
+      
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          document
+            .querySelectorAll("[data-flujo-showcase]")
+            .forEach(function (showcase) {
+              const steps = showcase.querySelectorAll("[data-flujo-step]");
+              const panels = showcase.querySelectorAll("[data-flujo-panel]");
+              steps.forEach(function (step) {
+                step.addEventListener("click", function () {
+                  const target = step.dataset.flujoStep;
+                  steps.forEach(function (s) {
+                    const on = s.dataset.flujoStep === target;
+                    s.classList.toggle("is-active", on);
+                    s.setAttribute("aria-pressed", on ? "true" : "false");
+                  });
+                  panels.forEach(function (p) {
+                    p.classList.toggle("is-active", p.dataset.flujoPanel === target);
+                  });
+                });
+              });
+            });
+        });
+      </script>
+
+      
+      <section
+        class="py-16 lg:py-20 bg-slate-50 text-slate-900 border-b border-slate-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          
+          <div
+            class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div class="max-w-3xl space-y-4 text-left">
+              <span class="eyebrow">CAPACIDADES CLAVE</span>
+              <h2
+                class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+                Capacidades que convierten planificación <span class="text-icqBlue">en eficiencia real</span>
+              </h2>
+              <p class="text-slate-600 text-base sm:text-lg">
+                Planificación inteligente integrada a la operación
+              </p>
+            </div>
+
+            
+            <div class="flex items-center gap-3 self-start md:self-end">
+              <button
+                id="arsenal-prev"
+                aria-label="Anterior"
+                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95">
+                <i
+                  class="fa-solid fa-chevron-left text-base"
+                  aria-hidden="true"></i>
+              </button>
+              <button
+                id="arsenal-next"
+                aria-label="Siguiente"
+                class="w-12 h-12 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm active:scale-95">
+                <i
+                  class="fa-solid fa-chevron-right text-base"
+                  aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          
+          <div
+            id="arsenal-carousel"
+            class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth py-4 px-1 [scrollbar-width:none] [-ms-overflow-style:none] [&amp;::-webkit-scrollbar]:hidden">
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white p-8 rounded-2xl border border-slate-200 shadow-sm five9-card-hover space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-icqBlue flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-chart-line" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">
+                Forecasting omnicanal
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Predicción de demanda por voz y canales digitales para
+                dimensionar la operación con mayor precisión.
+              </p>
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white p-8 rounded-2xl border border-slate-200 shadow-sm five9-card-hover space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-icqBlue flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-calendar-check" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">
+                Planificación de turnos y staffing
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Creación de schedules eficientes que equilibran cobertura,
+                productividad y bienestar del agente.
+              </p>
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white p-8 rounded-2xl border border-slate-200 shadow-sm five9-card-hover space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-icqBlue flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-clock-rotate-left" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">
+                Real-Time Adherence
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Visibilidad en tiempo real del cumplimiento de turnos para
+                actuar antes de que se rompan los SLAs.
+              </p>
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white p-8 rounded-2xl border border-slate-200 shadow-sm five9-card-hover space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-icqBlue flex items-center justify-center text-xl font-bold">
+                <i
+                  class="fa-solid fa-arrows-split-up-and-left"
+                  aria-hidden="true"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">
+                Gestión de cambios y excepciones
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Ajustes dinámicos ante picos, ausencias o eventos inesperados
+                sin perder control.
+              </p>
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-white p-8 rounded-2xl border border-slate-200 shadow-sm five9-card-hover space-y-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-blue-50 text-icqBlue flex items-center justify-center text-xl font-bold">
+                <i class="fa-solid fa-diagram-project" aria-hidden="true"></i>
+              </div>
+              <h3 class="text-xl font-bold text-slate-900">
+                Integración con WFO y CX
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Conexión directa con calidad, desempeño y experiencia para una
+                gestión end-to-end.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const container = document.getElementById("arsenal-carousel");
+          const prevBtn = document.getElementById("arsenal-prev");
+          const nextBtn = document.getElementById("arsenal-next");
+
+          if (!container || !prevBtn || !nextBtn) return;
+
+          function getScrollAmount() {
+            const card = container.querySelector(".flex-shrink-0");
+            return card ? card.offsetWidth + 24 : 340;
+          }
+
+          prevBtn.addEventListener("click", function () {
+            container.scrollBy({
+              left: -getScrollAmount(),
+              behavior: "smooth",
+            });
+          });
+
+          nextBtn.addEventListener("click", function () {
+            container.scrollBy({ left: getScrollAmount(), behavior: "smooth" });
+          });
+        });
+      </script>
+
+      
+      <section
+        class="py-16 lg:py-20 bg-[#0b132b] text-white border-b border-slate-800 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          
+          <div class="max-w-3xl space-y-4 text-left">
+            <span class="eyebrow text-icqBlue">CONTROL OPERATIVO REAL</span>
+            <h2
+              class="text-3xl sm:text-4xl font-black text-white leading-tight">
+              La ineficiencia operativa que <span class="text-icqBlue">Five9 WFM elimina</span>
+            </h2>
+          </div>
+
+          
+          <div
+            id="optimizacion-carousel"
+            class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth py-4 px-1 [scrollbar-width:none] [-ms-overflow-style:none] [&amp;::-webkit-scrollbar]:hidden">
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20">
+              <div
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+              </div>
+              <span
+                class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Dimensionamiento incorrecto de la operación</span
+              >
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20">
+              <div
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+              </div>
+              <span
+                class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Horas extras innecesarias</span
+              >
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20">
+              <div
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+              </div>
+              <span
+                class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Agentes ociosos o saturados</span
+              >
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20">
+              <div
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+              </div>
+              <span
+                class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Reacción tardía ante picos de demanda</span
+              >
+            </div>
+
+            
+            <div
+              class="snap-start flex-shrink-0 w-full sm:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] bg-[#141e3d] p-6 rounded-2xl border border-slate-700/60 shadow-md five9-card-hover flex items-center gap-4 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/20">
+              <div
+                class="w-10 h-10 rounded-xl bg-icqBlue/15 text-icqBlue flex items-center justify-center text-lg font-bold flex-shrink-0">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+              </div>
+              <span
+                class="font-bold text-slate-100 text-sm sm:text-base leading-snug">Falta de visibilidad para decisiones oportunas</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const container = document.getElementById("optimizacion-carousel");
+          if (!container) return;
+
+          function getScrollAmount() {
+            const card = container.querySelector(".flex-shrink-0");
+            return card ? card.offsetWidth + 24 : 350;
+          }
+
+          function scrollNext() {
+            const maxScroll = container.scrollWidth - container.clientWidth;
+            if (container.scrollLeft >= maxScroll - 10) {
+              container.scrollTo({ left: 0, behavior: "smooth" });
+            } else {
+              container.scrollBy({
+                left: getScrollAmount(),
+                behavior: "smooth",
+              });
+            }
+          }
+
+          let autoPlayTimer = setInterval(scrollNext, 1500);
+
+          function startAutoPlay() {
+            clearInterval(autoPlayTimer);
+            autoPlayTimer = setInterval(scrollNext, 1500);
+          }
+
+          container.addEventListener("mouseenter", function () {
+            clearInterval(autoPlayTimer);
+          });
+
+          container.addEventListener("mouseleave", function () {
+            startAutoPlay();
+          });
+        });
+      </script>
+
+      
+      <section class="py-16 bg-slate-50 border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <div class="max-w-3xl mx-auto text-center space-y-4">
+            <span class="eyebrow"> IMPACTO MULTINIVEL </span>
+            <h2 class="text-3xl font-black text-slate-900">
+              Impacto real en <span class="text-icqBlue">Operaciones, CX y Dirección</span>
+            </h2>
+          </div>
+
+          
+          <div class="relative w-full">
+            <div
+              class="imp-carousel-window overflow-hidden w-full md:overflow-visible py-2">
+              <div
+                id="impTrack"
+                class="imp-carousel-track flex md:grid md:grid-cols-3 gap-0 md:gap-8">
+                
+                <div
+                  class="imp-card w-full flex-shrink-0 md:flex-shrink bg-white p-8 rounded-3xl border border-slate-200 space-y-6 five9-card-hover flex flex-col justify-between">
+                  <div class="space-y-6">
+                    <div
+                      class="w-12 h-12 rounded-2xl bg-blue-100 text-icqBlue flex items-center justify-center text-xl font-bold">
+                      <i class="fa-solid fa-gears" aria-hidden="true"></i>
+                    </div>
+                    <h3
+                      class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
+                      Operación
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Mejor utilización de la fuerza laboral</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Menos ajustes reactivos y reprocesos</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Mayor estabilidad en la ejecución diaria</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="imp-card w-full flex-shrink-0 md:flex-shrink bg-white p-8 rounded-3xl border border-slate-200 space-y-6 five9-card-hover flex flex-col justify-between">
+                  <div class="space-y-6">
+                    <div
+                      class="w-12 h-12 rounded-2xl bg-blue-100 text-icqBlue flex items-center justify-center text-xl font-bold">
+                      <i class="fa-solid fa-face-smile" aria-hidden="true"></i>
+                    </div>
+                    <h3
+                      class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
+                      Experiencia del Cliente
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Menores tiempos de espera</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Mayor consistencia en niveles de servicio</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Mejora sostenida de CSAT</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="imp-card w-full flex-shrink-0 md:flex-shrink bg-white p-8 rounded-3xl border border-slate-200 space-y-6 five9-card-hover flex flex-col justify-between">
+                  <div class="space-y-6">
+                    <div
+                      class="w-12 h-12 rounded-2xl bg-blue-100 text-icqBlue flex items-center justify-center text-xl font-bold">
+                      <i
+                        class="fa-solid fa-network-wired"
+                        aria-hidden="true"></i>
+                    </div>
+                    <h3
+                      class="text-xl font-bold text-slate-900 border-b border-slate-100 pb-3">
+                      Dirección e IT
+                    </h3>
+                    <ul class="space-y-3 text-sm text-slate-700 font-medium">
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Planeación basada en datos reales</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Control de costos laborales</span>
+                      </li>
+                      <li class="flex items-start gap-2">
+                        <i
+                          class="fa-solid fa-check text-icqGreen mt-1"
+                          aria-hidden="true"></i>
+                        <span>Escalabilidad sin aumentar complejidad</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            
+            <div
+              id="impCarouselNav"
+              class="flex md:hidden items-center justify-center gap-4 mt-6">
+              <button
+                type="button"
+                id="impPrevBtn"
+                class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+                aria-label="Tarjeta anterior">
+                <i
+                  class="fa-solid fa-chevron-left text-sm"
+                  aria-hidden="true"></i>
+              </button>
+
+              <div class="flex items-center gap-2" id="impDots">
+                <span
+                  class="imp-dot w-6 h-2 rounded-full bg-icqBlue transition-all duration-300 cursor-pointer"
+                  data-index="0"
+                  aria-label="Tarjeta 1"></span>
+                <span
+                  class="imp-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="1"
+                  aria-label="Tarjeta 2"></span>
+                <span
+                  class="imp-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="2"
+                  aria-label="Tarjeta 3"></span>
+              </div>
+
+              <button
+                type="button"
+                id="impNextBtn"
+                class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+                aria-label="Tarjeta siguiente">
+                <i
+                  class="fa-solid fa-chevron-right text-sm"
+                  aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="text-center pt-4">
+            <a
+              href="https://www.icq24.com/contactus"
+              class="btn-primary"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>Descubre cómo Five9 WFM mejora eficiencia y cumplimiento
+                operativo</span
+              >
+              <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      
+      <section class="py-16 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
+          <div class="max-w-3xl mx-auto text-center space-y-4">
+            <span class="eyebrow"> KPIS Y RESULTADOS </span>
+            <h2 class="text-3xl font-black text-slate-900">
+              Resultados medibles cuando la planificación <span class="text-icqBlue">es precisa</span>
+            </h2>
+          </div>
+
+          
+          <div class="relative w-full">
+            <div
+              class="kpi-carousel-window overflow-hidden w-full sm:overflow-visible py-2">
+              <div
+                id="kpiTrack"
+                class="kpi-carousel-track flex sm:flex-wrap sm:justify-center gap-0 sm:gap-6 items-stretch">
+                
+                <div
+                  class="kpi-card w-full flex-shrink-0 sm:flex-shrink p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-3xl text-center flex flex-col justify-center space-y-2 five9-card-hover min-h-[160px]">
+                  <div class="flex flex-col justify-center items-center">
+                    <div
+                      class="text-2xl xl:text-3xl font-black text-icqBlue leading-none">
+                      5–15 %
+                    </div>
+                  </div>
+                  <div class="space-y-1 flex flex-col justify-start">
+                    <p class="mb-0 text-sm font-medium text-slate-600 leading-snug">
+                      de mejora en forecast accuracy
+                    </p>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="kpi-card w-full flex-shrink-0 sm:flex-shrink p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-3xl text-center flex flex-col justify-center space-y-2 five9-card-hover min-h-[160px]">
+                  <div class="flex flex-col justify-center items-center">
+                    <div
+                      class="text-lg xl:text-xl font-black text-icqBlue leading-tight uppercase">
+                      Incremento
+                    </div>
+                  </div>
+                  <div class="flex flex-col justify-start">
+                    <p class="mb-0 text-sm font-medium text-slate-600 leading-snug">
+                      en schedule adherence
+                    </p>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="kpi-card w-full flex-shrink-0 sm:flex-shrink p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-3xl text-center flex flex-col justify-center space-y-2 five9-card-hover min-h-[160px]">
+                  <div class="flex flex-col justify-center items-center">
+                    <div
+                      class="text-lg xl:text-xl font-black text-icqBlue leading-tight uppercase">
+                      Reducción
+                    </div>
+                  </div>
+                  <div class="flex flex-col justify-start">
+                    <p class="mb-0 text-sm font-medium text-slate-600 leading-snug">
+                      de horas extras y costos laborales
+                    </p>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="kpi-card w-full flex-shrink-0 sm:flex-shrink p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-3xl text-center flex flex-col justify-center space-y-2 five9-card-hover min-h-[160px]">
+                  <div class="flex flex-col justify-center items-center">
+                    <div
+                      class="text-lg xl:text-xl font-black text-icqBlue leading-tight uppercase">
+                      Mayor cumplimiento
+                    </div>
+                  </div>
+                  <div class="flex flex-col justify-start">
+                    <p class="mb-0 text-sm font-medium text-slate-600 leading-snug">
+                      de SLAs
+                    </p>
+                  </div>
+                </div>
+
+                
+                <div
+                  class="kpi-card w-full flex-shrink-0 sm:flex-shrink p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-3xl text-center flex flex-col justify-center space-y-2 five9-card-hover min-h-[160px]">
+                  <div class="flex flex-col justify-center items-center">
+                    <div
+                      class="text-lg xl:text-xl font-black text-icqBlue leading-tight uppercase">
+                      Mejor balance
+                    </div>
+                  </div>
+                  <div class="flex flex-col justify-start">
+                    <p class="mb-0 text-sm font-medium text-slate-600 leading-snug">
+                      entre productividad y bienestar del agente
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            
+            <div
+              id="kpiCarouselNav"
+              class="flex sm:hidden items-center justify-center gap-4 mt-6">
+              <button
+                type="button"
+                id="kpiPrevBtn"
+                class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+                aria-label="Tarjeta anterior">
+                <i
+                  class="fa-solid fa-chevron-left text-sm"
+                  aria-hidden="true"></i>
+              </button>
+
+              <div class="flex items-center gap-2" id="kpiDots">
+                <span
+                  class="kpi-dot w-6 h-2 rounded-full bg-icqBlue transition-all duration-300 cursor-pointer"
+                  data-index="0"
+                  aria-label="Tarjeta 1"></span>
+                <span
+                  class="kpi-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="1"
+                  aria-label="Tarjeta 2"></span>
+                <span
+                  class="kpi-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="2"
+                  aria-label="Tarjeta 3"></span>
+                <span
+                  class="kpi-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="3"
+                  aria-label="Tarjeta 4"></span>
+                <span
+                  class="kpi-dot w-2 h-2 rounded-full bg-slate-300 transition-all duration-300 cursor-pointer"
+                  data-index="4"
+                  aria-label="Tarjeta 5"></span>
+              </div>
+
+              <button
+                type="button"
+                id="kpiNextBtn"
+                class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+                aria-label="Tarjeta siguiente">
+                <i
+                  class="fa-solid fa-chevron-right text-sm"
+                  aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="text-center pt-4">
+            <a
+              href="https://www.icq24.com/contactus"
+              class="btn-primary"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>Conoce el impacto que un WFM bien diseñado puede tener en tu
+                operación</span
+              >
+              <i class="fa-solid fa-arrow-right text-xs" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      
+      <section
+        class="py-16 border-b border-slate-200 bg-cover bg-center bg-no-repeat bg-fixed relative"
+        style="
+          background-image:
+            linear-gradient(
+              to bottom,
+              rgba(255, 255, 255, 0.75),
+              rgba(255, 255, 255, 0.65)
+            ),
+            url(https://www.icq24.com/web/image/37691-5879228f/Background.webp);
+        ">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+          
+          <details class="group">
+            <summary
+              class="text-center space-y-4 flex flex-col items-center cursor-pointer list-none select-none focus:outline-none">
+              <span class="eyebrow"> Resuelve tus dudas </span>
+              <h2 class="text-3xl font-black text-slate-900">
+                Preguntas frecuentes sobre <span class="text-icqBlue">Workforce Management</span>
+              </h2>
+              <div class="pt-2">
+                <span
+                  class="w-10 h-10 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-icqBlue group-open:rotate-180 transition-transform duration-300 hover:border-icqBlue hover:shadow-md">
+                  <i
+                    class="fa-solid fa-chevron-down text-base"
+                    aria-hidden="true"></i>
+                </span>
+              </div>
+            </summary>
+
+            <div class="faq-main-content">
+              <div class="faq-main-content-inner space-y-4 pt-8">
+                
+                <details
+                  name="five9-wfm-faq"
+                  class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                  <summary
+                    class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                    <span>¿Qué es Five9 WFM?</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                      <i
+                        class="fa-solid fa-chevron-down text-sm"
+                        aria-hidden="true"></i>
+                    </span>
+                  </summary>
+                  <div class="faq-item-content">
+                    <div
+                      class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      Five9 Workforce Management es la capacidad de
+                      planificación operativa de Five9 diseñada para forecast,
+                      staffing y adherence.
+                    </div>
+                  </div>
+                </details>
+
+                
+                <details
+                  name="five9-wfm-faq"
+                  class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                  <summary
+                    class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                    <span>¿Qué beneficios ofrece implementar WFM?</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                      <i
+                        class="fa-solid fa-chevron-down text-sm"
+                        aria-hidden="true"></i>
+                    </span>
+                  </summary>
+                  <div class="faq-item-content">
+                    <div
+                      class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      Ayuda a reducir costos operativos, mejorar adherence y
+                      optimizar staffing.
+                    </div>
+                  </div>
+                </details>
+
+                
+                <details
+                  name="five9-wfm-faq"
+                  class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                  <summary
+                    class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                    <span>¿Five9 WFM funciona para operaciones omnicanal?</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                      <i
+                        class="fa-solid fa-chevron-down text-sm"
+                        aria-hidden="true"></i>
+                    </span>
+                  </summary>
+                  <div class="faq-item-content">
+                    <div
+                      class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      Sí. Permite forecast y planificación tanto para voz como
+                      para canales digitales.
+                    </div>
+                  </div>
+                </details>
+
+                
+                <details
+                  name="five9-wfm-faq"
+                  class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                  <summary
+                    class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                    <span>¿Qué es Real-Time Adherence?</span>
+                    <span
+                      class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                      <i
+                        class="fa-solid fa-chevron-down text-sm"
+                        aria-hidden="true"></i>
+                    </span>
+                  </summary>
+                  <div class="faq-item-content">
+                    <div
+                      class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      Es la capacidad de monitorear en tiempo real el
+                      cumplimiento de horarios y detectar desviaciones
+                      operativas.
+                    </div>
+                  </div>
+                </details>
+
+                
+                <details
+                  name="five9-wfm-faq"
+                  class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                  <summary
+                    class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                    <span>¿Five9 WFM se integra con otras capacidades de
+                      Five9?</span
+                    >
+                    <span
+                      class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                      <i
+                        class="fa-solid fa-chevron-down text-sm"
+                        aria-hidden="true"></i>
+                    </span>
+                  </summary>
+                  <div class="faq-item-content">
+                    <div
+                      class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                      Sí. Se integra con WFO, Quality Management, Analytics y
+                      herramientas de desempeño.
+                    </div>
+                  </div>
+                </details>
+              </div>
+            </div>
+          </details>
+        </div>
+      </section>
+
+      
+      <section
+        class="w-full py-14 lg:py-18 bg-[#0B1120] text-white border-b border-slate-800">
+        <div
+          class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+          
+          <div class="w-full flex justify-center items-center">
+            <img
+              src="https://www.icq24.com/web/image/38783-13d6d6c9/Footer_WFM.webp"
+              alt="Five9 Workforce Management con ICQ24"
+              width="1400"
+              height="1320"
+              class="w-full flex justify-center items-center"
+              loading="lazy"
+              decoding="async" />
+          </div>
+
+          
+          <div class="space-y-6 text-left">
+            <span class="eyebrow text-icqBlue">
+              PARTNER ENTERPRISE FIVE9
+            </span>
+
+            <h2
+              class="text-3xl sm:text-4xl font-black text-white leading-tight">
+              Five9 WFM <span class="text-icqBlue">con ICQ24</span>
+            </h2>
+
+            <h3 class="text-lg sm:text-xl font-bold text-white">
+              Planificación diseñada para operar, no solo para reportar
+            </h3>
+
+            <div
+              class="space-y-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+              <p>En ICQ24 no solo configuramos WFM.</p>
+              <p>
+                Diseñamos modelos de planificación operativa alineados a <strong style="color:#ffffff;font-weight:700">la realidad de cada Contact Center</strong>, integrando forecasting, turnos,
+                adherence y <strong style="color:#ffffff;font-weight:700">métricas de negocio</strong>.
+              </p>
+              <p class="font-bold text-white text-sm sm:text-base pt-2">
+                Nuestro enfoque es claro: menos desperdicio, más control y
+                resultados sostenibles.
+              </p>
+            </div>
+
+            <div class="pt-3">
+              <a
+                href="https://www.icq24.com/contactus"
+                class="btn-primary bg-icqBlue text-white hover:bg-blue-600 px-6 py-3.5 text-sm sm:text-base font-bold rounded-full inline-flex items-center gap-2 shadow-lg shadow-icqBlue/30 hover:shadow-icqBlue/50 transition-all duration-300"
+                target="_blank"
+                rel="noopener noreferrer">
+                <span>Agenda una demo personalizada de Five9 WFM</span>
+                <i
+                  class="fa-solid fa-arrow-up-right-from-square text-xs sm:text-sm"
+                  aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    
+    
+    <script
+      src="https://kit.fontawesome.com/3f2f44a158.js"
+      crossorigin="anonymous"
+      defer="defer"
+    ></script>
+
+    
+    
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const faqDetails = document.querySelectorAll("details.faq-item");
+        faqDetails.forEach((targetDetail) => {
+          targetDetail.addEventListener("toggle", () => {
+            if (targetDetail.open) {
+              faqDetails.forEach((detail) => {
+                if (detail !== targetDetail) {
+                  detail.open = false;
+                }
+              });
+            }
+          });
+        });
+      });
+    </script>
+
+    
+    <script><![CDATA[
+      (function () {
+        function initMobileCarousel({
+          trackId,
+          prevBtnId,
+          nextBtnId,
+          dotsSelector,
+          cardsSelector,
+          windowSelector,
+          breakpoint = 768,
+          activeDotClass = "bg-icqBlue",
+          inactiveDotClass = "bg-slate-300",
+        }) {
+          const track = document.getElementById(trackId);
+          const cards = document.querySelectorAll(cardsSelector);
+          if (!track || cards.length === 0) return;
+
+          const prevBtn = document.getElementById(prevBtnId);
+          const nextBtn = document.getElementById(nextBtnId);
+          const dots = document.querySelectorAll(dotsSelector);
+          const total = cards.length;
+          let currentIndex = 0;
+
+          function update() {
+            if (window.innerWidth < breakpoint) {
+              track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            } else {
+              track.style.transform = "none";
+            }
+
+            dots.forEach((dot, idx) => {
+              if (idx === currentIndex) {
+                dot.classList.remove("w-2", inactiveDotClass);
+                dot.classList.add("w-6", activeDotClass);
+              } else {
+                dot.classList.remove("w-6", activeDotClass);
+                dot.classList.add("w-2", inactiveDotClass);
+              }
+            });
+          }
+
+          if (nextBtn) {
+            nextBtn.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = (currentIndex + 1) % total;
+              update();
+            });
+          }
+
+          if (prevBtn) {
+            prevBtn.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = (currentIndex - 1 + total) % total;
+              update();
+            });
+          }
+
+          dots.forEach((dot, idx) => {
+            dot.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = idx;
+              update();
+            });
+          });
+
+          // Soporte táctil / swipe móvil
+          let startX = 0;
+          let isSwiping = false;
+          const carouselWindow = document.querySelector(windowSelector);
+          if (carouselWindow) {
+            carouselWindow.addEventListener(
+              "touchstart",
+              function (e) {
+                if (window.innerWidth < breakpoint) {
+                  startX = e.changedTouches[0].screenX;
+                  isSwiping = true;
+                }
+              },
+              { passive: true },
+            );
+
+            carouselWindow.addEventListener(
+              "touchend",
+              function (e) {
+                if (!isSwiping || window.innerWidth >= breakpoint) return;
+                isSwiping = false;
+                const diff = e.changedTouches[0].screenX - startX;
+                if (Math.abs(diff) > 40) {
+                  currentIndex =
+                    diff < 0
+                      ? (currentIndex + 1) % total
+                      : (currentIndex - 1 + total) % total;
+                  update();
+                }
+              },
+              { passive: true },
+            );
+          }
+
+          window.addEventListener("resize", update);
+          update();
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+          // 1. Carrusel de Impacto Multinivel (breakpoint: 768px)
+          initMobileCarousel({
+            trackId: "impTrack",
+            prevBtnId: "impPrevBtn",
+            nextBtnId: "impNextBtn",
+            dotsSelector: "#impDots .imp-dot",
+            cardsSelector: ".imp-card",
+            windowSelector: ".imp-carousel-window",
+            breakpoint: 768,
+          });
+
+          // 2. Carrusel de KPIs y Resultados (breakpoint: 640px)
+          initMobileCarousel({
+            trackId: "kpiTrack",
+            prevBtnId: "kpiPrevBtn",
+            nextBtnId: "kpiNextBtn",
+            dotsSelector: "#kpiDots .kpi-dot",
+            cardsSelector: ".kpi-card",
+            windowSelector: ".kpi-carousel-window",
+            breakpoint: 640,
+          });
+
+          // 3. Carrusel Automático de Beneficios Rápidos (Quick Value) para móviles
+          
+        });
+      })();
+    ]]></script>
+    
+    <script><![CDATA[
+      (function () {
+        var section = document.getElementById("quick-value");
+        if (!section) return;
+        var row = section.querySelector(".qv-desktop-view");
+        var track = document.getElementById("qvTrack");
+        var slides = section.querySelectorAll(".qv-slide");
+        var index = 0;
+        var timer = null;
+        var resizeTimer = null;
+
+        function isCarousel() {
+          return window.innerWidth < 768 || section.classList.contains("qv-carousel-on");
+        }
+        function fit() {
+          section.classList.remove("qv-carousel-on");
+          if (!row || window.innerWidth < 768) return;
+          var size = 13;
+          row.style.fontSize = size + "px";
+          while (row.scrollWidth > row.clientWidth + 1 && size > 11) {
+            size -= 0.5;
+            row.style.fontSize = size + "px";
+          }
+          if (row.scrollWidth > row.clientWidth + 1) section.classList.add("qv-carousel-on");
+        }
+        function fitSlides() {
+          slides.forEach(function (s) {
+            var c = s.firstElementChild;
+            if (!c) return;
+            c.style.removeProperty("font-size");
+            if (!isCarousel()) return;
+            var cs = getComputedStyle(s);
+            var avail = s.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+            var size = parseFloat(getComputedStyle(c).fontSize);
+            while (c.scrollWidth > avail && size > 9) {
+              size -= 0.5;
+              c.style.setProperty("font-size", size + "px", "important");
+            }
+          });
+        }
+        function show() {
+          if (track) track.style.transform = isCarousel() ? "translateX(-" + index * 100 + "%)" : "none";
+        }
+        function stop() {
+          if (timer) clearInterval(timer);
+          timer = null;
+        }
+        function start() {
+          stop();
+          if (!isCarousel() || slides.length < 2) return;
+          timer = setInterval(function () {
+            index = (index + 1) % slides.length;
+            show();
+          }, 4000);
+        }
+        function refresh() {
+          fit();
+          fitSlides();
+          show();
+          start();
+        }
+
+        section.addEventListener("mouseenter", stop);
+        section.addEventListener("mouseleave", start);
+        var startX = 0;
+        section.addEventListener("touchstart", function (e) {
+          stop();
+          startX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        section.addEventListener("touchend", function (e) {
+          var diff = e.changedTouches[0].screenX - startX;
+          if (isCarousel() && Math.abs(diff) > 35) {
+            index = (index + (diff < 0 ? 1 : slides.length - 1)) % slides.length;
+            show();
+          }
+          start();
+        }, { passive: true });
+        window.addEventListener("resize", function () {
+          clearTimeout(resizeTimer);
+          resizeTimer = setTimeout(refresh, 150);
+        });
+        window.addEventListener("load", refresh);
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(refresh);
+        refresh();
+      })();
+    ]]></script>
+  </div>
+    </div>
+  </t>
+</t>

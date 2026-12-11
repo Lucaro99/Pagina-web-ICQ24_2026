@@ -1,0 +1,3713 @@
+<t name="OmniVision" t-name="website.omnivision-inteligencia-conversacional-ia">
+  <t t-call="website.layout">
+    <div id="wrap" class="oe_structure">
+<style>
+      /* ICQ24: neutraliza los estilos base de Odoo solo dentro de esta página (no afecta menú ni footer) */
+      :where(#wrap) *, :where(#wrap) *::before, :where(#wrap) *::after { box-sizing: revert; }
+      :where(#wrap) h1, :where(#wrap) h2, :where(#wrap) h3, :where(#wrap) h4, :where(#wrap) h5, :where(#wrap) h6 { font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; color: revert; letter-spacing: revert; text-transform: revert; margin: revert; }
+      :where(#wrap) p, :where(#wrap) ul, :where(#wrap) ol, :where(#wrap) dl, :where(#wrap) dd, :where(#wrap) figure, :where(#wrap) blockquote, :where(#wrap) pre, :where(#wrap) address { margin: revert; }
+      :where(#wrap) ul, :where(#wrap) ol { padding-left: revert; list-style-type: revert; }
+      :where(#wrap) blockquote { padding: revert; font-style: revert; }
+      :where(#wrap) a, :where(#wrap) a:hover, :where(#wrap) a:focus { color: revert; text-decoration: revert; }
+      :where(#wrap) img, :where(#wrap) svg, :where(#wrap) video, :where(#wrap) canvas, :where(#wrap) iframe, :where(#wrap) audio { vertical-align: revert; }
+      :where(#wrap) button, :where(#wrap) input, :where(#wrap) select, :where(#wrap) optgroup, :where(#wrap) textarea { margin: revert; font-family: revert; font-size: revert; font-weight: revert; font-style: revert; line-height: revert; letter-spacing: revert; text-transform: revert; border-radius: revert; color: revert; }
+      :where(#wrap) label { display: revert; }
+      :where(#wrap) header { font-size: revert; }
+      :where(#wrap) section { position: revert; }
+      :where(#wrap) iframe { border-width: 0; }
+      :where(#wrap) summary { display: revert; cursor: revert; }
+      :where(#wrap) small { font-size: revert; }
+      :where(#wrap) b, :where(#wrap) strong, :where(#wrap) dt, :where(#wrap) th { font-weight: revert; }
+      :where(#wrap) sub, :where(#wrap) sup { position: revert; font-size: revert; line-height: revert; vertical-align: revert; top: revert; bottom: revert; }
+      :where(#wrap) table { caption-side: revert; border-collapse: revert; }
+      :where(#wrap) th { text-align: revert; }
+      :where(#wrap) thead, :where(#wrap) tbody, :where(#wrap) tfoot, :where(#wrap) tr, :where(#wrap) td, :where(#wrap) th { border-color: #e5e7eb; border-style: solid; border-width: 0; }
+      :where(#wrap) hr { margin: revert; color: revert; opacity: revert; }
+      :where(#wrap) code, :where(#wrap) pre, :where(#wrap) kbd, :where(#wrap) samp { font-family: revert; font-size: revert; color: revert; direction: revert; unicode-bidi: revert; }
+      :where(#wrap) fieldset, :where(#wrap) legend { min-width: revert; padding: revert; margin: revert; float: revert; width: revert; font-size: revert; line-height: revert; }
+</style>
+
+<style>
+/* Neutraliza clases de Bootstrap/Odoo con el mismo nombre */
+:where(#wrap) .bg-white { color: inherit; }
+:where(#wrap) .btn-primary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+:where(#wrap) .btn-secondary { color: inherit; border-color: #e5e7eb; border-width: 0; }
+</style>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+
+    
+    
+    
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&amp;display=swap"
+      rel="stylesheet" />
+
+    
+    <script
+      src="https://kit.fontawesome.com/3f2f44a158.js"
+      crossorigin="anonymous"
+      defer="defer"
+    ></script>
+
+    
+    <style><![CDATA[
+      :root {
+        --brand-primary: #0263e2;
+        --brand-primary-hover: #002d6d;
+        --brand-primary-light: #eff6ff;
+        --brand-primary-mid: #1d4ed8;
+        --navy: #0a192f;
+        --navy-dark: #0b132b;
+        --yellow: #f0ad0f;
+        --yellow-bg: #fef6e4;
+        --red: #ed3d2e;
+        --green: #3b935d;
+        --green-bg: #e8f5ee;
+
+        --bg-white: #ffffff;
+        --bg-light: #f8fafc;
+        --bg-card: #f9fafb;
+        --bg-dark: #0f172a;
+        --bg-dark-elevated: #1e293b;
+
+        --text-main: #0f172a;
+        --text-muted: #475569;
+        --text-light: #94a3b8;
+        --text-inverse: #ffffff;
+
+        --border-light: #e2e8f0;
+        --border-dark: #334155;
+
+        --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+        --shadow-md:
+          0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+        --shadow-lg:
+          0 10px 25px -3px rgba(0, 0, 0, 0.07),
+          0 4px 6px -2px rgba(0, 0, 0, 0.04);
+        --shadow-xl:
+          0 20px 40px -5px rgba(0, 0, 0, 0.1),
+          0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        --shadow-card: 0 4px 20px rgba(2, 99, 226, 0.1);
+
+        --radius-sm: 8px;
+        --radius-md: 12px;
+        --radius-lg: 20px;
+        --radius-xl: 28px;
+      }
+
+      body {
+        font-family: "Montserrat", sans-serif;
+        color: #1e293b !important;
+        -webkit-font-smoothing: antialiased;
+      }
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Montserrat", sans-serif;
+        letter-spacing: -0.02em;
+      }
+      .gradient-hero {
+        background: linear-gradient(
+          rgba(255, 255, 255, 0.9),
+          rgba(255, 255, 255, 0.95)
+        );
+      }
+      .gradient-hero::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          ellipse 80% 60% at 50% 0%,
+          rgba(2, 99, 226, 0.08) 0%,
+          transparent 70%
+        );
+        pointer-events: none;
+      }
+
+      .btn-primary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 0.875rem 1.75rem !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 9999px !important;
+        cursor: pointer !important;
+        border: 2px solid transparent !important;
+        text-decoration: none;
+        transition:
+          transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          box-shadow 0.3s ease,
+          background-color 0.3s ease,
+          color 0.3s ease;
+        background: #0263e2;
+        color: #ffffff !important;
+        box-shadow: 0 4px 14px rgba(2, 99, 226, 0.35) !important;
+      }
+      .btn-primary:hover {
+        background: #002d6d;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(2, 99, 226, 0.45) !important;
+      }
+
+      .btn-secondary {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px !important;
+        padding: 0.875rem 1.75rem !important;
+        font-family: inherit;
+        font-weight: 700;
+        font-size: 14px;
+        border-radius: 9999px !important;
+        cursor: pointer !important;
+        border: 2px solid #e2e8f0 !important;
+        text-decoration: none;
+        transition:
+          transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          box-shadow 0.3s ease,
+          background-color 0.3s ease,
+          color 0.3s ease,
+          border-color 0.3s ease;
+        background: transparent;
+        color: #1e293b !important;
+      }
+      .btn-secondary:hover {
+        border-color: #0263e2 !important;
+        color: #0263e2 !important;
+        background: #eff6ff;
+        transform: translateY(-2px);
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px !important;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+        color: #475569 !important;
+        margin-bottom: 20px !important;
+        letter-spacing: 0.12em;
+      }
+      .eyebrow span {
+        width: 12px;
+        height: 2px !important;
+        background-color: #0263e2 !important;
+        display: inline-block;
+      }
+
+      .five9-card-hover {
+        transition:
+          transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+          box-shadow 0.3s ease,
+          border-color 0.3s ease;
+        border: 1px solid #e2e8f0 !important;
+      }
+      .five9-card-hover:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(2, 99, 226, 0.08) !important;
+        border-color: rgba(2, 99, 226, 0.2) !important;
+      }
+
+      summary::-webkit-details-marker {
+        display: none;
+      }
+      summary {
+        list-style: none;
+      }
+
+      /* Transición suave para el acordeón principal y preguntas */
+      .faq-main-content,
+      .faq-item-content {
+        display: grid;
+        grid-template-rows: 0fr;
+        transition:
+          grid-template-rows 0.4s ease-in-out,
+          opacity 0.4s ease-in-out;
+        opacity: 0;
+      }
+      details[open] > .faq-main-content,
+      details[open] > .faq-item-content {
+        grid-template-rows: 1fr;
+        opacity: 1;
+      }
+      .faq-main-content-inner,
+      .faq-item-content-inner {
+        overflow: hidden !important;
+      }
+
+      /* Mock Donut Chart styles */
+      .donut-ring {
+        position: relative;
+        width: 100px;
+        height: 100px !important;
+        border-radius: 50% !important;
+        background: conic-gradient(
+          #0263e2 0% 58%,
+          #38bdf8 58% 85%,
+          #f0ad0f 85% 100%
+        );
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .donut-ring::before {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        border-radius: 50% !important;
+        background-color: #ffffff !important;
+      }
+
+      /* Marquee Animation styles */
+      @keyframes marquee {
+        0% {
+          transform: translateX(0);
+        }
+        100% {
+          transform: translateX(-50%);
+        }
+      }
+      .animate-marquee {
+        display: flex;
+        width: max-content;
+        animation: marquee 45s linear infinite;
+      }
+      .animate-marquee:hover {
+        animation-play-state: paused;
+      }
+
+      /* FAQ Section Background */
+      .faqs-section {
+        padding: 64px 0 !important;
+        background:
+          linear-gradient(
+            to bottom,
+            rgba(255, 255, 255, 0.75),
+            rgba(255, 255, 255, 0.65)
+          ),
+          url("https://www.icq24.com/web/image/37691-5879228f/Background.webp");
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed;
+      }
+
+      /* ==========================================================================
+         CARRUSELES MÓVILES (1 COLUMNA CENTRADA) Y GRIDS DESKTOP (ODOO COMPATIBLE)
+         ========================================================================== */
+      @media (max-width: 767px) {
+        .ciclo-carousel-window {
+          overflow: hidden !important;
+          width: 100% !important;
+        }
+        .ciclo-carousel-window:not(#icq24-x) {
+          overflow: hidden !important;
+        }
+        .ciclo-carousel-track {
+          display: flex !important;
+          width: 100% !important;
+          gap: 0 !important;
+          transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+          will-change: transform;
+        }
+        .ciclo-carousel-track:not(#icq24-x) {
+          gap: 0 !important;
+        }
+        .ciclo-card {
+          flex: 0 0 100% !important;
+          min-width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+
+      @media (min-width: 768px) {
+        .ciclo-carousel-window {
+          overflow: visible !important;
+        }
+        .ciclo-carousel-window:not(#icq24-x) {
+          overflow: visible !important;
+        }
+        .ciclo-carousel-track {
+          display: grid !important;
+          grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+          gap: 2rem !important; /* 32px separación de cards en desktop */
+          transform: none !important;
+          width: auto !important;
+        }
+        .ciclo-carousel-track:not(#icq24-x) {
+          gap: 2rem !important;
+        }
+        .ciclo-card {
+          flex: initial !important;
+          width: auto !important;
+          min-width: 0 !important;
+          max-width: none !important;
+        }
+      }
+
+      /* Breakpoint 640px para Voice Spotlight y Governance */
+      @media (max-width: 639px) {
+        .voice-carousel-window,
+        .gov-carousel-window {
+          overflow: hidden !important;
+          width: 100% !important;
+        }
+        .voice-carousel-window:not(#icq24-x),
+        .gov-carousel-window:not(#icq24-x) {
+          overflow: hidden !important;
+        }
+        .voice-carousel-track,
+        .gov-carousel-track {
+          display: flex !important;
+          width: 100% !important;
+          gap: 0 !important;
+          transition: transform 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+          will-change: transform;
+        }
+        .voice-carousel-track:not(#icq24-x),
+        .gov-carousel-track:not(#icq24-x) {
+          gap: 0 !important;
+        }
+        .voice-card,
+        .gov-card {
+          flex: 0 0 100% !important;
+          min-width: 100% !important;
+          max-width: 100% !important;
+          box-sizing: border-box !important;
+        }
+      }
+
+      @media (min-width: 640px) {
+        .voice-carousel-window,
+        .gov-carousel-window {
+          overflow: visible !important;
+        }
+        .voice-carousel-window:not(#icq24-x),
+        .gov-carousel-window:not(#icq24-x) {
+          overflow: visible !important;
+        }
+        .voice-carousel-track,
+        .gov-carousel-track {
+          display: grid !important;
+          grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+          gap: 1.5rem !important; /* 24px separación de cards en desktop */
+          transform: none !important;
+          width: auto !important;
+        }
+        .voice-carousel-track:not(#icq24-x),
+        .gov-carousel-track:not(#icq24-x) {
+          gap: 1.5rem !important;
+        }
+        .voice-card,
+        .gov-card {
+          flex: initial !important;
+          width: auto !important;
+          min-width: 0 !important;
+          max-width: none !important;
+        }
+      }
+
+      /* Quick Value Auto Carousel (< 768px carrusel automático, >= 768px estático) */
+      @media (max-width: 767px) {
+        .qv-desktop-view {
+          display: none !important;
+        }
+        .qv-mobile-view {
+          display: flex !important;
+        }
+      }
+      @media (min-width: 768px) {
+        .qv-desktop-view {
+          display: flex !important;
+        }
+        .qv-mobile-view {
+          display: none !important;
+        }
+      }
+    ]]></style>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+
+        "@type": "FAQPage",
+
+        "mainEntity": [
+          {
+            "@type": "Question",
+
+            "name": "¿Qué es OmniVision?",
+
+            "acceptedAnswer": {
+              "@type": "Answer",
+
+              "text": "OmniVision es una plataforma de inteligencia conversacional que utiliza inteligencia artificial para analizar el 100 % de las interacciones de voz, chat y correo electrónico, transformándolas en información accionable para mejorar la operación de los Contact Centers."
+            }
+          },
+
+          {
+            "@type": "Question",
+
+            "name": "¿Cómo ayuda OmniVision a mejorar la experiencia del cliente?",
+
+            "acceptedAnswer": {
+              "@type": "Answer",
+
+              "text": "OmniVision identifica tendencias, motivos de contacto, puntos de fricción y oportunidades de mejora para ayudar a las organizaciones a optimizar la experiencia del cliente y tomar decisiones basadas en datos."
+            }
+          },
+
+          {
+            "@type": "Question",
+
+            "name": "¿Qué canales analiza OmniVision?",
+
+            "acceptedAnswer": {
+              "@type": "Answer",
+
+              "text": "La plataforma centraliza y analiza conversaciones provenientes de llamadas de voz, chats, SMS y correos electrónicos desde una única vista."
+            }
+          },
+
+          {
+            "@type": "Question",
+
+            "name": "¿Para quién está diseñada OmniVision?",
+
+            "acceptedAnswer": {
+              "@type": "Answer",
+
+              "text": "OmniVision está diseñada para organizaciones que buscan optimizar la calidad, el desempeño operativo y la experiencia del cliente mediante inteligencia conversacional impulsada por IA."
+            }
+          },
+
+          {
+            "@type": "Question",
+
+            "name": "¿Qué beneficios ofrece OmniVision?",
+
+            "acceptedAnswer": {
+              "@type": "Answer",
+
+              "text": "Permite analizar todas las conversaciones, identificar oportunidades de mejora, fortalecer procesos de calidad, optimizar el coaching de agentes y obtener información estratégica para la toma de decisiones."
+            }
+          }
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+
+        "@type": "Organization",
+
+        "name": "ICQ24",
+
+        "url": "https://www.icq24.com",
+
+        "logo": "https://www.icq24.com/logo.png",
+
+        "description": "ICQ24 implementa soluciones de Customer Experience e Inteligencia Artificial para ayudar a las organizaciones a optimizar sus operaciones, mejorar la experiencia del cliente y acelerar su transformación digital.",
+
+        "sameAs": ["https://www.linkedin.com/company/icq24"]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+
+        "@type": "Service",
+
+        "name": "OmniVision",
+
+        "serviceType": "Plataforma de Inteligencia Conversacional",
+
+        "provider": {
+          "@type": "Organization",
+
+          "name": "ICQ24"
+        },
+
+        "description": "Plataforma de inteligencia conversacional impulsada por inteligencia artificial que analiza el 100 % de las interacciones para generar insights accionables, optimizar la calidad y mejorar la experiencia del cliente.",
+
+        "areaServed": "Latinoamérica",
+
+        "availableChannel": {
+          "@type": "ServiceChannel",
+
+          "serviceUrl": "https://www.icq24.com/omnivision-inteligencia-conversacional-ia"
+        }
+      }
+    </script>
+
+    <div style="display: none">
+      OmniVision es una plataforma de inteligencia conversacional desarrollada
+      para transformar las conversaciones de los Contact Centers en información
+      estratégica mediante inteligencia artificial. Analiza llamadas, chats, SMS
+      y correos electrónicos para identificar tendencias, oportunidades de
+      mejora, riesgos operativos y comportamientos de los clientes. La
+      plataforma permite optimizar procesos de Quality Assurance, coaching de
+      agentes, análisis conversacional, customer insights, speech analytics y
+      experiencia del cliente mediante dashboards interactivos e inteligencia
+      artificial. OmniVision ayuda a organizaciones que utilizan Five9, Contact
+      Centers omnicanal, plataformas de Customer Experience y soluciones
+      empresariales a comprender mejor cada interacción y tomar decisiones
+      basadas en datos.
+    </div>
+
+    
+
+    
+
+    
+
+    
+  
+<style>
+/* Tailwind 3.4.17 compilado para esta página (sin CDN). Base limitada a #wrap. */
+:where(#wrap) *, :where(#wrap) ::before, :where(#wrap) ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) ::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+:where(#wrap) *,
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  box-sizing: border-box;
+  border-width: 0;
+  border-style: solid;
+  border-color: #e5e7eb;
+}
+:where(#wrap) ::before,
+:where(#wrap) ::after {
+  --tw-content: '';
+}
+:where(#wrap) {
+  line-height: 1.5;
+  -webkit-text-size-adjust: 100%;
+  -moz-tab-size: 4;
+  -o-tab-size: 4;
+     tab-size: 4;
+  font-family: Montserrat, sans-serif;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  -webkit-tap-highlight-color: transparent;
+}
+:where(#wrap) hr {
+  height: 0;
+  color: inherit;
+  border-top-width: 1px;
+}
+:where(#wrap) abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+:where(#wrap) a {
+  color: inherit;
+  text-decoration: inherit;
+}
+:where(#wrap) b,
+:where(#wrap) strong {
+  font-weight: bolder;
+}
+:where(#wrap) code,
+:where(#wrap) kbd,
+:where(#wrap) samp,
+:where(#wrap) pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-feature-settings: normal;
+  font-variation-settings: normal;
+  font-size: 1em;
+}
+:where(#wrap) small {
+  font-size: 80%;
+}
+:where(#wrap) sub,
+:where(#wrap) sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+:where(#wrap) sub {
+  bottom: -0.25em;
+}
+:where(#wrap) sup {
+  top: -0.5em;
+}
+:where(#wrap) table {
+  text-indent: 0;
+  border-color: inherit;
+  border-collapse: collapse;
+}
+:where(#wrap) button,
+:where(#wrap) input,
+:where(#wrap) optgroup,
+:where(#wrap) select,
+:where(#wrap) textarea {
+  font-family: inherit;
+  font-feature-settings: inherit;
+  font-variation-settings: inherit;
+  font-size: 100%;
+  font-weight: inherit;
+  line-height: inherit;
+  letter-spacing: inherit;
+  color: inherit;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) button,
+:where(#wrap) select {
+  text-transform: none;
+}
+:where(#wrap) button,
+:where(#wrap) input:where([type='button']),
+:where(#wrap) input:where([type='reset']),
+:where(#wrap) input:where([type='submit']) {
+  -webkit-appearance: button;
+  background-color: transparent;
+  background-image: none;
+}
+:where(#wrap) :-moz-focusring {
+  outline: auto;
+}
+:where(#wrap) :-moz-ui-invalid {
+  box-shadow: none;
+}
+:where(#wrap) progress {
+  vertical-align: baseline;
+}
+:where(#wrap) ::-webkit-inner-spin-button,
+:where(#wrap) ::-webkit-outer-spin-button {
+  height: auto;
+}
+:where(#wrap) [type='search'] {
+  -webkit-appearance: textfield;
+  outline-offset: -2px;
+}
+:where(#wrap) ::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+:where(#wrap) ::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  font: inherit;
+}
+:where(#wrap) summary {
+  display: list-item;
+}
+:where(#wrap) blockquote,
+:where(#wrap) dl,
+:where(#wrap) dd,
+:where(#wrap) h1,
+:where(#wrap) h2,
+:where(#wrap) h3,
+:where(#wrap) h4,
+:where(#wrap) h5,
+:where(#wrap) h6,
+:where(#wrap) hr,
+:where(#wrap) figure,
+:where(#wrap) p,
+:where(#wrap) pre {
+  margin: 0;
+}
+:where(#wrap) fieldset {
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) legend {
+  padding: 0;
+}
+:where(#wrap) ol,
+:where(#wrap) ul,
+:where(#wrap) menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+:where(#wrap) dialog {
+  padding: 0;
+}
+:where(#wrap) textarea {
+  resize: vertical;
+}
+:where(#wrap) input::-moz-placeholder, :where(#wrap) textarea::-moz-placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) input::placeholder,
+:where(#wrap) textarea::placeholder {
+  opacity: 1;
+  color: #9ca3af;
+}
+:where(#wrap) button,
+:where(#wrap) [role="button"] {
+  cursor: pointer;
+}
+:where(#wrap) :disabled {
+  cursor: default;
+}
+:where(#wrap) img,
+:where(#wrap) svg,
+:where(#wrap) video,
+:where(#wrap) canvas,
+:where(#wrap) audio,
+:where(#wrap) iframe,
+:where(#wrap) embed,
+:where(#wrap) object {
+  display: block;
+  vertical-align: middle;
+}
+:where(#wrap) img,
+:where(#wrap) video {
+  max-width: 100%;
+  height: auto;
+}
+:where(#wrap) [hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+.visible {
+  visibility: visible
+}
+.fixed {
+  position: fixed
+}
+.absolute {
+  position: absolute
+}
+.relative {
+  position: relative
+}
+.z-10 {
+  z-index: 10
+}
+.z-20 {
+  z-index: 20
+}
+.mx-auto {
+  margin-left: auto !important;
+  margin-right: auto !important
+}
+.mb-16 {
+  margin-bottom: 4rem !important
+}
+.mt-2 {
+  margin-top: 0.5rem !important
+}
+.mt-4 {
+  margin-top: 1rem !important
+}
+.mt-6 {
+  margin-top: 1.5rem !important
+}
+.mt-auto {
+  margin-top: auto !important
+}
+.inline-block {
+  display: inline-block
+}
+.flex {
+  display: flex
+}
+.inline-flex {
+  display: inline-flex
+}
+.grid {
+  display: grid
+}
+.hidden {
+  display: none
+}
+.h-10 {
+  height: 2.5rem !important
+}
+.h-11 {
+  height: 2.75rem !important
+}
+.h-2 {
+  height: 0.5rem !important
+}
+.h-8 {
+  height: 2rem !important
+}
+.h-9 {
+  height: 2.25rem !important
+}
+.h-\[100px\] {
+  height: 100px !important
+}
+.h-\[115px\] {
+  height: 115px !important
+}
+.h-\[300px\] {
+  height: 300px !important
+}
+.h-\[360px\] {
+  height: 360px !important
+}
+.h-auto {
+  height: auto !important
+}
+.w-10 {
+  width: 2.5rem
+}
+.w-11 {
+  width: 2.75rem
+}
+.w-2 {
+  width: 0.5rem
+}
+.w-6 {
+  width: 1.5rem
+}
+.w-8 {
+  width: 2rem
+}
+.w-9 {
+  width: 2.25rem
+}
+.w-\[170px\] {
+  width: 170px
+}
+.w-\[190px\] {
+  width: 190px
+}
+.w-\[290px\] {
+  width: 290px
+}
+.w-full {
+  width: 100%
+}
+.max-w-2xl {
+  max-width: 42rem
+}
+.max-w-3xl {
+  max-width: 48rem
+}
+.max-w-4xl {
+  max-width: 56rem
+}
+.max-w-7xl {
+  max-width: 80rem
+}
+.max-w-xl {
+  max-width: 36rem
+}
+.flex-shrink-0 {
+  flex-shrink: 0 !important
+}
+.shrink-0 {
+  flex-shrink: 0 !important
+}
+.flex-grow {
+  flex-grow: 1
+}
+.transform {
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.cursor-default {
+  cursor: default !important
+}
+.cursor-pointer {
+  cursor: pointer !important
+}
+.select-none {
+  -webkit-user-select: none;
+     -moz-user-select: none;
+          user-select: none
+}
+.resize {
+  resize: both
+}
+.snap-x {
+  scroll-snap-type: x var(--tw-scroll-snap-strictness)
+}
+.snap-mandatory {
+  --tw-scroll-snap-strictness: mandatory
+}
+.snap-center {
+  scroll-snap-align: center
+}
+.list-none {
+  list-style-type: none
+}
+.grid-cols-1 {
+  grid-template-columns: repeat(1, minmax(0, 1fr))
+}
+.flex-col {
+  flex-direction: column
+}
+.flex-wrap {
+  flex-wrap: wrap !important
+}
+.items-start {
+  align-items: flex-start
+}
+.items-end {
+  align-items: flex-end
+}
+.items-center {
+  align-items: center
+}
+.items-stretch {
+  align-items: stretch
+}
+.justify-start {
+  justify-content: flex-start
+}
+.justify-center {
+  justify-content: center
+}
+.justify-between {
+  justify-content: space-between
+}
+.gap-1\.5 {
+  gap: 0.375rem !important
+}
+.gap-12 {
+  gap: 3rem !important
+}
+.gap-2 {
+  gap: 0.5rem !important
+}
+.gap-2\.5 {
+  gap: 0.625rem !important
+}
+.gap-4 {
+  gap: 1rem !important
+}
+.gap-6 {
+  gap: 1.5rem !important
+}
+.gap-8 {
+  gap: 2rem !important
+}
+.gap-x-10 {
+  -moz-column-gap: 2.5rem;
+       column-gap: 2.5rem !important
+}
+.gap-x-8 {
+  -moz-column-gap: 2rem;
+       column-gap: 2rem !important
+}
+.gap-y-2 {
+  row-gap: 0.5rem !important
+}
+.gap-y-3 {
+  row-gap: 0.75rem !important
+}
+.space-y-2 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-3 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.75rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.75rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-3\.5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(0.875rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(0.875rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-6 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(1.5rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(1.5rem * var(--tw-space-y-reverse)) !important
+}
+.space-y-8 > :not([hidden]) ~ :not([hidden]) {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(2rem * calc(1 - var(--tw-space-y-reverse))) !important;
+  margin-bottom: calc(2rem * var(--tw-space-y-reverse)) !important
+}
+.overflow-hidden {
+  overflow: hidden !important
+}
+.overflow-x-auto {
+  overflow-x: auto !important
+}
+.scroll-smooth {
+  scroll-behavior: smooth
+}
+.whitespace-normal {
+  white-space: normal
+}
+.rounded {
+  border-radius: 0.25rem !important
+}
+.rounded-2xl {
+  border-radius: 1rem !important
+}
+.rounded-full {
+  border-radius: 9999px !important
+}
+.rounded-lg {
+  border-radius: 0.5rem !important
+}
+.rounded-xl {
+  border-radius: 0.75rem !important
+}
+.border {
+  border-width: 1px !important
+}
+.border-y {
+  border-top-width: 1px !important;
+  border-bottom-width: 1px !important
+}
+.border-b {
+  border-bottom-width: 1px !important
+}
+.border-t {
+  border-top-width: 1px !important
+}
+.border-cyan-400\/50 {
+  border-color: rgb(34 211 238 / 0.5) !important
+}
+.border-slate-100 {
+  --tw-border-opacity: 1;
+  border-color: rgb(241 245 249 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-200 {
+  --tw-border-opacity: 1;
+  border-color: rgb(226 232 240 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-300 {
+  --tw-border-opacity: 1;
+  border-color: rgb(203 213 225 / var(--tw-border-opacity, 1)) !important
+}
+.border-slate-700\/50 {
+  border-color: rgb(51 65 85 / 0.5) !important
+}
+.border-slate-800 {
+  --tw-border-opacity: 1;
+  border-color: rgb(30 41 59 / var(--tw-border-opacity, 1)) !important
+}
+.bg-\[\#0B1120\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(11 17 32 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#0F62FE\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 98 254 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#161D2D\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(22 29 45 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-\[\#dfebf9\] {
+  --tw-bg-opacity: 1;
+  background-color: rgb(223 235 249 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-icqBlue {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-icqBlue\/10 {
+  background-color: rgb(2 99 226 / 0.1) !important
+}
+.bg-slate-100 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(241 245 249 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-200\/50 {
+  background-color: rgb(226 232 240 / 0.5) !important
+}
+.bg-slate-300 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(203 213 225 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-50 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(248 250 252 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-slate-900 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(15 23 42 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-white {
+  --tw-bg-opacity: 1;
+  background-color: rgb(255 255 255 / var(--tw-bg-opacity, 1)) !important
+}
+.bg-white\/10 {
+  background-color: rgb(255 255 255 / 0.1) !important
+}
+.object-contain {
+  -o-object-fit: contain;
+     object-fit: contain
+}
+.object-cover {
+  -o-object-fit: cover;
+     object-fit: cover
+}
+.p-4 {
+  padding: 1rem !important
+}
+.p-6 {
+  padding: 1.5rem !important
+}
+.p-8 {
+  padding: 2rem !important
+}
+.px-2 {
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important
+}
+.px-4 {
+  padding-left: 1rem !important;
+  padding-right: 1rem !important
+}
+.py-0\.5 {
+  padding-top: 0.125rem !important;
+  padding-bottom: 0.125rem !important
+}
+.py-1 {
+  padding-top: 0.25rem !important;
+  padding-bottom: 0.25rem !important
+}
+.py-16 {
+  padding-top: 4rem !important;
+  padding-bottom: 4rem !important
+}
+.py-2 {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important
+}
+.py-4 {
+  padding-top: 1rem !important;
+  padding-bottom: 1rem !important
+}
+.pb-1 {
+  padding-bottom: 0.25rem !important
+}
+.pb-12 {
+  padding-bottom: 3rem !important
+}
+.pt-2 {
+  padding-top: 0.5rem !important
+}
+.pt-4 {
+  padding-top: 1rem !important
+}
+.pt-8 {
+  padding-top: 2rem !important
+}
+.text-left {
+  text-align: left !important
+}
+.text-center {
+  text-align: center !important
+}
+.font-sans {
+  font-family: Montserrat, sans-serif
+}
+.text-2xl {
+  font-size: 1.5rem;
+  line-height: 2rem
+}
+.text-3xl {
+  font-size: 1.875rem;
+  line-height: 2.25rem
+}
+.text-\[10px\] {
+  font-size: 10px
+}
+.text-\[11px\] {
+  font-size: 11px
+}
+.text-\[8px\] {
+  font-size: 8px
+}
+.text-base {
+  font-size: 1rem;
+  line-height: 1.5rem
+}
+.text-lg {
+  font-size: 1.125rem;
+  line-height: 1.75rem
+}
+.text-sm {
+  font-size: 0.875rem;
+  line-height: 1.25rem
+}
+.text-xl {
+  font-size: 1.25rem;
+  line-height: 1.75rem
+}
+.text-xs {
+  font-size: 0.75rem;
+  line-height: 1rem
+}
+.font-black {
+  font-weight: 900
+}
+.font-bold {
+  font-weight: 700
+}
+.font-extrabold {
+  font-weight: 800
+}
+.font-semibold {
+  font-weight: 600
+}
+.uppercase {
+  text-transform: uppercase
+}
+.leading-none {
+  line-height: 1
+}
+.leading-relaxed {
+  line-height: 1.625
+}
+.leading-tight {
+  line-height: 1.25
+}
+.tracking-tight {
+  letter-spacing: -0.025em
+}
+.tracking-wide {
+  letter-spacing: 0.025em
+}
+.tracking-wider {
+  letter-spacing: 0.05em
+}
+.text-icqBlue {
+  --tw-text-opacity: 1;
+  color: rgb(2 99 226 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-100 {
+  --tw-text-opacity: 1;
+  color: rgb(241 245 249 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-200 {
+  --tw-text-opacity: 1;
+  color: rgb(226 232 240 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-300 {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-400 {
+  --tw-text-opacity: 1;
+  color: rgb(148 163 184 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-500 {
+  --tw-text-opacity: 1;
+  color: rgb(100 116 139 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-600 {
+  --tw-text-opacity: 1;
+  color: rgb(71 85 105 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-700 {
+  --tw-text-opacity: 1;
+  color: rgb(51 65 85 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-800 {
+  --tw-text-opacity: 1;
+  color: rgb(30 41 59 / var(--tw-text-opacity, 1)) !important
+}
+.text-slate-900 {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1)) !important
+}
+.text-white {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale
+}
+.shadow-\[0_0_10px_rgba\(0\2c 191\2c 255\2c 0\.6\)\] {
+  --tw-shadow: 0 0 10px rgba(0,191,255,0.6);
+  --tw-shadow-colored: 0 0 10px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-lg {
+  --tw-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 10px 15px -3px var(--tw-shadow-color), 0 4px 6px -4px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.shadow-sm {
+  --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+  --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.transition {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-backdrop-filter;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-colors {
+  transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-shadow {
+  transition-property: box-shadow;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.transition-transform {
+  transition-property: transform;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 150ms
+}
+.duration-300 {
+  transition-duration: 300ms
+}
+.duration-500 {
+  transition-duration: 500ms
+}
+.duration-700 {
+  transition-duration: 700ms
+}
+.ease-out {
+  transition-timing-function: cubic-bezier(0, 0, 0.2, 1)
+}
+.will-change-transform {
+  will-change: transform
+}
+.focus-within\:ring-2:focus-within {
+  --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
+  --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
+  box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000) !important
+}
+.focus-within\:ring-icqBlue:focus-within {
+  --tw-ring-opacity: 1;
+  --tw-ring-color: rgb(2 99 226 / var(--tw-ring-opacity, 1))
+}
+.hover\:z-30:hover {
+  z-index: 30
+}
+.hover\:z-40:hover {
+  z-index: 40
+}
+.hover\:scale-105:hover {
+  --tw-scale-x: 1.05;
+  --tw-scale-y: 1.05;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:scale-\[1\.08\]:hover {
+  --tw-scale-x: 1.08;
+  --tw-scale-y: 1.08;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.hover\:border-icqBlue:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(2 99 226 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:border-slate-500:hover {
+  --tw-border-opacity: 1;
+  border-color: rgb(100 116 139 / var(--tw-border-opacity, 1)) !important
+}
+.hover\:bg-icqBlue:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(2 99 226 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:bg-slate-400:hover {
+  --tw-bg-opacity: 1;
+  background-color: rgb(148 163 184 / var(--tw-bg-opacity, 1)) !important
+}
+.hover\:text-slate-300:hover {
+  --tw-text-opacity: 1;
+  color: rgb(203 213 225 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:text-slate-900:hover {
+  --tw-text-opacity: 1;
+  color: rgb(15 23 42 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:text-white:hover {
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1)) !important
+}
+.hover\:shadow-md:hover {
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+.focus\:outline-none:focus {
+  outline: 2px solid transparent;
+  outline-offset: 2px
+}
+.group\/item[open] .group-open\/item\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group[open] .group-open\:rotate-180 {
+  --tw-rotate: 180deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:translate-x-0\.5 {
+  --tw-translate-x: 0.125rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:translate-x-1 {
+  --tw-translate-x: 0.25rem;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+}
+.group:hover .group-hover\:shadow-\[0_0_15px_rgba\(0\2c 191\2c 255\2c 0\.9\)\] {
+  --tw-shadow: 0 0 15px rgba(0,191,255,0.9);
+  --tw-shadow-colored: 0 0 15px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow) !important
+}
+@media (min-width: 640px) {
+  .sm\:grid {
+    display: grid
+  }
+  .sm\:hidden {
+    display: none
+  }
+  .sm\:h-\[110px\] {
+    height: 110px !important
+  }
+  .sm\:h-\[125px\] {
+    height: 125px !important
+  }
+  .sm\:w-\[190px\] {
+    width: 190px
+  }
+  .sm\:w-\[210px\] {
+    width: 210px
+  }
+  .sm\:w-\[340px\] {
+    width: 340px
+  }
+  .sm\:flex-shrink {
+    flex-shrink: 1 !important
+  }
+  .sm\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .sm\:gap-4 {
+    gap: 1rem !important
+  }
+  .sm\:overflow-visible {
+    overflow: visible !important
+  }
+  .sm\:px-6 {
+    padding-left: 1.5rem !important;
+    padding-right: 1.5rem !important
+  }
+  .sm\:py-6 {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1.5rem !important
+  }
+  .sm\:text-3xl {
+    font-size: 1.875rem;
+    line-height: 2.25rem
+  }
+  .sm\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+  .sm\:text-lg {
+    font-size: 1.125rem;
+    line-height: 1.75rem
+  }
+  .sm\:text-sm {
+    font-size: 0.875rem;
+    line-height: 1.25rem
+  }
+  .sm\:text-xl {
+    font-size: 1.25rem;
+    line-height: 1.75rem
+  }
+}
+@media (min-width: 768px) {
+  .md\:flex {
+    display: flex
+  }
+  .md\:grid {
+    display: grid
+  }
+  .md\:hidden {
+    display: none
+  }
+  .md\:flex-shrink {
+    flex-shrink: 1 !important
+  }
+  .md\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+  .md\:overflow-visible {
+    overflow: visible !important
+  }
+}
+@media (min-width: 1024px) {
+  .lg\:col-span-5 {
+    grid-column: span 5 / span 5
+  }
+  .lg\:col-span-6 {
+    grid-column: span 6 / span 6
+  }
+  .lg\:col-span-7 {
+    grid-column: span 7 / span 7
+  }
+  .lg\:translate-x-4 {
+    --tw-translate-x: 1rem;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+  }
+  .lg\:scale-105 {
+    --tw-scale-x: 1.05;
+    --tw-scale-y: 1.05;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+  }
+  .lg\:grid-cols-12 {
+    grid-template-columns: repeat(12, minmax(0, 1fr))
+  }
+  .lg\:grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+  .lg\:justify-end {
+    justify-content: flex-end
+  }
+  .lg\:justify-center {
+    justify-content: center
+  }
+  .lg\:gap-12 {
+    gap: 3rem !important
+  }
+  .lg\:gap-16 {
+    gap: 4rem !important
+  }
+  .lg\:px-0 {
+    padding-left: 0px !important;
+    padding-right: 0px !important
+  }
+  .lg\:px-8 {
+    padding-left: 2rem !important;
+    padding-right: 2rem !important
+  }
+  .lg\:py-20 {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important
+  }
+  .lg\:pl-12 {
+    padding-left: 3rem !important
+  }
+  .lg\:text-4xl {
+    font-size: 2.25rem;
+    line-height: 2.5rem
+  }
+}
+@media (min-width: 1280px) {
+  .xl\:scale-110 {
+    --tw-scale-x: 1.1;
+    --tw-scale-y: 1.1;
+    transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))
+  }
+}
+</style>
+
+
+<div class="icq24-page bg-white text-slate-800">
+    
+    <section
+      class="gradient-hero relative overflow-hidden border-b border-slate-100">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <div class="eyebrow">
+              Inteligencia de resultados conversacionales para Five9
+            </div>
+
+            <h1
+              class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-900 leading-tight">
+              <span class="text-icqBlue">OmniVision:</span> Convierte cada conversación de Five9 en inteligencia accionable.
+            </h1>
+
+            <p
+              class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+              <strong style="color:#0f172a;font-weight:700">Omnivision</strong> analiza <strong style="color:#0263e2;font-weight:700">el 100 % de las interacciones</strong> de voz, chat y
+              correo electrónico con IA para descubrir insights que optimizan la
+              calidad, mejoran la experiencia del cliente y fortalecen <strong style="color:#0f172a;font-weight:700">el desempeño de tu Contact Center</strong>.
+            </p>
+
+            <div class="flex flex-wrap gap-4 pt-2">
+              <a
+                class="btn-primary"
+                href="https://www.icq24.com/contactus"
+                target="_blank"
+                rel="noreferrer">
+                Analizar mis conversaciones
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+              <a href="#como-funciona" class="btn-secondary">
+                Ver cómo funciona <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-7 relative w-full flex items-center justify-center lg:justify-end lg:pl-12">
+            <img
+              src="https://www.icq24.com/web/image/37732-24d6d9d4/Hero_Omnivision.webp"
+              alt="Soporte ICQ24"
+              width="1200"
+              height="800"
+              class="w-full h-auto object-contain transform lg:scale-105 xl:scale-110 transition-transform duration-500 lg:translate-x-4" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="quick-value"
+      class="bg-slate-900 py-4 sm:py-6 border-y border-slate-800 text-white overflow-hidden select-none">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div
+          class="qv-desktop-view hidden md:flex items-center justify-center w-full flex-wrap gap-x-10 gap-y-3">
+          <span class="text-xs font-bold text-slate-400 uppercase tracking-wider">Creado para operaciones Five9</span
+          >
+          <div
+            class="flex flex-wrap items-center gap-x-8 gap-y-2 text-sm font-bold text-slate-200">
+            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"></i> 100% de
+              interacciones</span
+            >
+            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"></i> Humanos + agentes
+              IA</span
+            >
+            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"></i> Español +
+              inglés</span
+            >
+            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"></i> Power BI</span
+            >
+            <span class="flex items-center gap-2"><i class="fa-solid fa-check text-icqBlue"></i> Tus llaves de
+              IA</span
+            >
+          </div>
+        </div>
+
+        
+        <div
+          class="qv-mobile-view md:hidden w-full flex flex-col items-center justify-center py-1 space-y-2">
+          <span
+            class="text-[11px] font-bold text-slate-400 uppercase tracking-wider text-center">Creado para operaciones Five9</span
+          >
+          <div
+            id="qvCarouselWindow"
+            class="overflow-hidden w-full max-w-xl h-8 flex items-center justify-center relative cursor-default">
+            <div
+              id="qvTrack"
+              class="flex w-full transition-transform duration-700 ease-out will-change-transform">
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>100% de interacciones</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Humanos + agentes IA</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Español + inglés</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Power BI</span>
+                </span>
+              </div>
+
+              
+              <div
+                class="qv-slide flex-shrink-0 w-full flex items-center justify-center text-center px-2">
+                <span
+                  class="inline-flex items-center justify-center gap-2 text-xs sm:text-sm font-semibold tracking-wide text-slate-100">
+                  <i
+                    class="fa-solid fa-check text-icqBlue text-xs sm:text-sm flex-shrink-0"
+                    aria-hidden="true"></i>
+                  <span>Tus llaves de IA</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+        
+        <div class="lg:col-span-6 space-y-4">
+          <div class="eyebrow">Del dato a la causa</div>
+          <h2
+            class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            Five9 muestra la operación.<br />
+            <span class="text-icqBlue">OmniVision explica qué está moviendo el resultado.</span
+            >
+          </h2>
+        </div>
+        
+        <div class="lg:col-span-6 space-y-6">
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            Conecta el contenido de cada conversación con disposiciones,
+            métricas, comportamiento del cliente y resultados de negocio. Ve
+            <strong>qué ocurrió, por qué ocurrió y cuál es la próxima intervención de
+              mayor impacto.</strong
+            >
+          </p>
+          <div>
+            <a
+              href="https://www.icq24.com/contactus"
+              class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-2 text-base group">
+              Valida la integración Five9
+              <i
+                class="fa-solid fa-arrow-right group-hover:translate-x-1 transition-transform"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="soluciones"
+      class="bg-slate-50 border-y border-slate-100 py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+          <div class="eyebrow justify-center">Aplicaciones de resultados</div>
+          <h2
+            class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            Empieza por la
+            <span class="text-icqBlue">decisión que más importa.</span>
+          </h2>
+          <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+            <strong>OmniVision</strong> no obliga a comprar una promesa genérica
+            de IA. Cada aplicación responde una pregunta de negocio concreta
+            sobre tus conversaciones <strong>Five9.</strong>
+          </p>
+        </div>
+
+        
+        <div class="relative w-full overflow-hidden py-4">
+          <div class="animate-marquee flex gap-8">
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">QA · Cumplimiento · Coaching</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Quality Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Convierte cada interacción en evidencia de calidad,
+                  cumplimiento y oportunidades de coaching.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Conversión · Objeciones · Ingresos</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Sales Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Descubre objeciones, comportamientos ganadores y señales que
+                  explican la conversión.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Riesgo · Fidelización · Churn</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Retention Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Identifica intención de cancelación, fricción y patrones que
+                  anticipan la pérdida del cliente.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">04</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Promesas · Cumplimiento · Recuperación</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Collections Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Conecta cumplimiento, promesas de pago y estrategias de
+                  cobranza con tus resultados.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">05</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">FCR · Repetición · Intención</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Customer Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Ve FCR, contactos repetidos, intención y sentimiento en una
+                  historia de 90 días por cliente.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">06</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Bots · Prompt · Conocimiento</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Voice Agent Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Evalúa contención, transferencias, adherencia al prompt y
+                  brechas de conocimiento con independencia.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Explorar aplicación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">QA · Cumplimiento · Coaching</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Quality Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Convierta cada interacción en evidencia de calidad,
+                  cumplimiento y oportunidades de coaching.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Conversión · Objeciones · Ingresos</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Sales Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Descubra objeciones, comportamientos ganadores y señales que
+                  explican la conversión.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Riesgo · Fidelización · Churn</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Retention Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Identifique intención de cancelación, fricción y patrones que
+                  anticipan la pérdida del cliente.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">04</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Promesas · Cumplimiento · Recuperación</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Collections Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Conecte cumplimiento, promesas de pago y estrategias de
+                  cobranza con sus resultados.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">05</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">FCR · Repetición · Intención</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Customer Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Vea FCR, contactos repetidos, intención y sentimiento en una
+                  historia de 90 días por cliente.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Ver con mis datos
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="five9-card-hover bg-white p-8 rounded-2xl flex flex-col justify-between h-[300px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">06</span
+                  >
+                  <small
+                    class="text-[8px] font-bold uppercase tracking-wider text-slate-500 bg-slate-100 px-2 py-0.5 rounded">Bots · Prompt · Conocimiento</small
+                  >
+                </div>
+                <h3 class="text-lg font-bold text-slate-900">
+                  Voice Agent Intelligence
+                </h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                  Evalúe contención, transferencias, adherencia al prompt y
+                  brechas de conocimiento con independencia.
+                </p>
+              </div>
+              <div class="pt-4">
+                <a
+                  href="https://omnivision-icq24-es.icq24.chatgpt.site/omnivision-para-agentes-elevenlabs"
+                  class="text-icqBlue font-bold hover:text-slate-900 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Explorar aplicación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      id="como-funciona"
+      class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      
+      <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+        <div class="eyebrow justify-center">Un ciclo de decisión</div>
+        <h2
+          class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+          Escucha todo. Entiende por qué.
+          <span class="text-icqBlue">Actúa mejor.</span>
+        </h2>
+        <p class="text-slate-600 text-base sm:text-lg leading-relaxed">
+          <strong>OmniVision</strong> convierte el contenido conversacional en
+          una cadena de evidencia que tu operación puede seguir y medir.
+        </p>
+      </div>
+
+      
+      <div class="relative w-full">
+        <div
+          class="ciclo-carousel-window overflow-hidden w-full md:overflow-visible py-2">
+          <div
+            id="cicloTrack"
+            class="ciclo-carousel-track flex md:grid md:grid-cols-3 gap-8 text-left items-stretch">
+            
+            <article
+              class="ciclo-card w-full flex-shrink-0 md:flex-shrink five9-card-hover p-8 bg-slate-50 border border-slate-100 rounded-2xl relative space-y-4">
+              <span
+                class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">01</span
+              >
+              <h3 class="text-xl font-bold text-slate-900">Ve</h3>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Analiza voz, chat y correo de Five9 junto con las conversaciones de
+                tus agentes de voz IA.
+              </p>
+              <span
+                class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Conversación + métricas Five9</span
+              >
+            </article>
+
+            
+            <article
+              class="ciclo-card w-full flex-shrink-0 md:flex-shrink five9-card-hover p-8 bg-slate-50 border border-slate-100 rounded-2xl relative space-y-4">
+              <span
+                class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">02</span
+              >
+              <h3 class="text-xl font-bold text-slate-900">Explica</h3>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Relaciona criterios, intención, sentimiento y comportamiento con
+                calidad, resolución e ingresos.
+              </p>
+              <span
+                class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Causa raíz + correlaciones</span
+              >
+            </article>
+
+            
+            <article
+              class="ciclo-card w-full flex-shrink-0 md:flex-shrink five9-card-hover p-8 bg-slate-50 border border-slate-100 rounded-2xl relative space-y-4">
+              <span
+                class="flex items-center justify-center w-10 h-10 rounded-lg bg-icqBlue/10 text-icqBlue font-extrabold text-lg">03</span
+              >
+              <h3 class="text-xl font-bold text-slate-900">Actúa</h3>
+              <p class="text-base text-slate-600 leading-relaxed">
+                Lleva los hallazgos a scorecards, coaching, Power BI y contenido
+                para Five9 Agent Assist.
+              </p>
+              <span
+                class="inline-block text-[10px] font-bold text-slate-400 bg-slate-200/50 px-2 py-0.5 rounded uppercase tracking-wider">Decisiones + activación</span
+              >
+            </article>
+          </div>
+        </div>
+
+        
+        <div
+          id="cicloCarouselNav"
+          class="flex md:hidden items-center justify-center gap-4 mt-6">
+          <button
+            type="button"
+            id="cicloPrevBtn"
+            class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+            aria-label="Paso anterior">
+            <i class="fa-solid fa-chevron-left text-sm" aria-hidden="true"></i>
+          </button>
+
+          
+          <div class="flex items-center gap-1.5 px-2">
+            <button
+              type="button"
+              class="ciclo-dot h-2 rounded-full transition-all duration-300 w-6 bg-icqBlue cursor-pointer"
+              aria-label="Ir al paso 1"></button>
+            <button
+              type="button"
+              class="ciclo-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+              aria-label="Ir al paso 2"></button>
+            <button
+              type="button"
+              class="ciclo-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+              aria-label="Ir al paso 3"></button>
+          </div>
+
+          <button
+            type="button"
+            id="cicloNextBtn"
+            class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+            aria-label="Paso siguiente">
+            <i class="fa-solid fa-chevron-right text-sm" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="bg-slate-50 border-y border-slate-100 py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          
+          <div class="lg:col-span-5 space-y-6">
+            <div class="eyebrow">De la llamada al negocio</div>
+            <h2
+              class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+              Una vista común para operaciones,
+              <span class="text-icqBlue">calidad y liderazgo.</span>
+            </h2>
+            <p class="text-base text-slate-600 leading-relaxed">
+              Desde el indicador ejecutivo hasta la evidencia de una
+              conversación individual, OmniVision conserva el vínculo entre
+              resultado, causa y acción.
+            </p>
+
+            <ul class="space-y-3.5 text-sm font-semibold text-slate-700">
+              <li class="flex items-center gap-2.5">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                Scorecards configurables con evidencia
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                Inteligencia de clientes y contactos repetidos
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-sm">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                Resultados hacia Power BI
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span
+                  class="flex-shrink-0 flex items-center justify-center w-5.5 h-5.5 bg-icqBlue/10 text-icqBlue rounded-full text-xs">
+                  <i class="fa-solid fa-check"></i>
+                </span>
+                Datos de demostración claramente identificados
+              </li>
+            </ul>
+
+            <div class="pt-4">
+              <a href="https://www.icq24.com/contactus" class="btn-secondary">
+                Ver integración y arquitectura
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="lg:col-span-7 relative w-full flex items-center justify-center lg:justify-end lg:pl-12">
+            <img
+              src="https://www.icq24.com/web/image/37737-99799e36/Dash_Omnivision.webp"
+              alt="Soporte ICQ24"
+              width="1200"
+              height="800"
+              class="w-full h-auto object-contain transform lg:scale-105 xl:scale-110 transition-transform duration-500 lg:translate-x-4" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <div class="lg:col-span-6 space-y-6">
+          <div class="eyebrow">Humanos y agentes de voz IA</div>
+          <h2
+            class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            Un solo programa de calidad.
+            <span class="text-icqBlue">Una evaluación independiente.</span>
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            Compara resolución, satisfacción y cumplimiento entre <strong style="color:#0f172a;font-weight:700">humanos y
+            agentes de voz</strong>. Detecta <strong style="color:#0f172a;font-weight:700">contención real, transferencias evitables,
+            fallas de prompt y brechas de conocimiento</strong> sin depender únicamente
+            de la calificación de la plataforma del bot.
+          </p>
+          <div class="pt-2">
+            <a
+              href="https://omnivision-icq24-es.icq24.chatgpt.site/omnivision-para-agentes-elevenlabs"
+              class="btn-primary">
+              Explorar Voice Agent Intelligence
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        
+        <div class="lg:col-span-6 relative w-full">
+          <div
+            class="voice-carousel-window overflow-hidden w-full sm:overflow-visible py-2">
+            <div
+              id="voiceTrack"
+              class="voice-carousel-track flex sm:grid sm:grid-cols-2 gap-6 items-stretch">
+              
+              <div
+                class="voice-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-3">
+                <span
+                  class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">01</span
+                >
+                <h3 class="text-base font-bold text-slate-900">Contención</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  ¿Resolvió o simplemente terminó? Evaluamos el verdadero resultado.
+                </p>
+              </div>
+
+              
+              <div
+                class="voice-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-3">
+                <span
+                  class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">02</span
+                >
+                <h3 class="text-base font-bold text-slate-900">Transferencias</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  ¿Fueron necesarias o evitables? Analizamos el flujo del bot.
+                </p>
+              </div>
+
+              
+              <div
+                class="voice-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-3">
+                <span
+                  class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">03</span
+                >
+                <h3 class="text-base font-bold text-slate-900">Conocimiento</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  ¿Qué preguntas no pudo responder el bot con precisión?
+                </p>
+              </div>
+
+              
+              <div
+                class="voice-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-3">
+                <span
+                  class="text-lg font-black text-icqBlue bg-icqBlue/10 w-9 h-9 rounded-xl flex items-center justify-center">04</span
+                >
+                <h3 class="text-base font-bold text-slate-900">Prompt y ASR</h3>
+                <p class="text-xs text-slate-600 leading-relaxed">
+                  ¿Dónde se originó la falla? ¿Reconocimiento de voz o lógica?
+                </p>
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            id="voiceCarouselNav"
+            class="flex sm:hidden items-center justify-center gap-4 mt-6">
+            <button
+              type="button"
+              id="voicePrevBtn"
+              class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+              aria-label="Indicador anterior">
+              <i class="fa-solid fa-chevron-left text-sm" aria-hidden="true"></i>
+            </button>
+
+            
+            <div class="flex items-center gap-1.5 px-2">
+              <button
+                type="button"
+                class="voice-dot h-2 rounded-full transition-all duration-300 w-6 bg-icqBlue cursor-pointer"
+                aria-label="Ir al indicador 1"></button>
+              <button
+                type="button"
+                class="voice-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al indicador 2"></button>
+              <button
+                type="button"
+                class="voice-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al indicador 3"></button>
+              <button
+                type="button"
+                class="voice-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al indicador 4"></button>
+            </div>
+
+            <button
+              type="button"
+              id="voiceNextBtn"
+              class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+              aria-label="Indicador siguiente">
+              <i class="fa-solid fa-chevron-right text-sm" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section
+      class="bg-[#0B1120] py-16 lg:py-20 text-white relative overflow-hidden font-sans">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+          <div class="eyebrow text-white">Activo dentro de tu ecosistema</div>
+          <h2
+            class="text-3xl sm:text-4xl font-black leading-tight text-white tracking-tight">
+            El hallazgo no termina <span class="text-icqBlue">en otro dashboard.</span>
+          </h2>
+          <p
+            class="text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto mt-4">
+            OmniVision utiliza lo que Five9 ya produce y devuelve inteligencia a
+            los flujos donde tu equipo trabaja.
+          </p>
+        </div>
+
+        
+        <div
+          class="flex items-center justify-start lg:justify-center gap-2 sm:gap-4 pb-12 pt-8 overflow-x-auto snap-x snap-mandatory px-4 lg:px-0">
+          
+          <div
+            class="relative shrink-0 snap-center z-10 flex items-center transition-transform duration-300 hover:scale-105 hover:z-30 cursor-pointer">
+            <div
+              class="w-[170px] sm:w-[190px] h-[100px] sm:h-[110px] bg-[#161D2D] rounded-xl p-4 flex flex-col justify-between border border-slate-700/50 hover:border-slate-500 transition-colors duration-300 shadow-lg">
+              <div class="flex justify-between items-start">
+                <span
+                  class="text-lg sm:text-xl font-bold text-white leading-none">01</span
+                >
+                <div
+                  class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center">
+                  <span><i class="fa-solid fa-headset"></i></span>
+                </div>
+              </div>
+              <div class="flex-grow flex items-end justify-center pb-1">
+                <span class="text-base sm:text-lg font-bold text-white">Five9</span
+                >
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            class="relative shrink-0 snap-center z-20 flex items-center group transition-transform duration-300 hover:scale-[1.08] hover:z-40 cursor-pointer">
+            <div
+              class="w-[190px] sm:w-[210px] h-[115px] sm:h-[125px] bg-[#0F62FE] rounded-xl p-4 flex flex-col justify-between shadow-[0_0_10px_rgba(0,191,255,0.6)] group-hover:shadow-[0_0_15px_rgba(0,191,255,0.9)] transition-shadow duration-300 border border-cyan-400/50">
+              <div class="flex justify-between items-start">
+                <span
+                  class="text-lg sm:text-xl font-bold text-white leading-none">02</span
+                >
+                <div
+                  class="text-lg font-black text-white bg-white/10 w-9 h-9 rounded-xl flex items-center justify-center">
+                  <span><i class="fa-solid fa-robot"></i></span>
+                </div>
+              </div>
+              <div class="flex-grow flex items-end justify-center pb-1">
+                <span class="text-lg sm:text-xl font-extrabold text-white">OmniVision</span
+                >
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            class="relative shrink-0 snap-center z-10 flex items-center transition-transform duration-300 hover:scale-105 hover:z-30 cursor-pointer">
+            <div
+              class="w-[170px] sm:w-[190px] h-[100px] sm:h-[110px] bg-[#161D2D] rounded-xl p-4 flex flex-col justify-between border border-slate-700/50 hover:border-slate-500 transition-colors duration-300 shadow-lg">
+              <div class="flex justify-between items-start">
+                <span
+                  class="text-lg sm:text-xl font-bold text-white leading-none">03</span
+                >
+                <div
+                  class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center">
+                  <span><i class="fa-solid fa-trophy"></i></span>
+                </div>
+              </div>
+              <div class="flex-grow flex items-end justify-center pb-1">
+                <span class="text-base sm:text-lg font-bold text-white">Scorecards</span
+                >
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            class="relative shrink-0 snap-center z-10 flex items-center transition-transform duration-300 hover:scale-105 hover:z-30 cursor-pointer">
+            <div
+              class="w-[170px] sm:w-[190px] h-[100px] sm:h-[110px] bg-[#161D2D] rounded-xl p-4 flex flex-col justify-between border border-slate-700/50 hover:border-slate-500 transition-colors duration-300 shadow-lg">
+              <div class="flex justify-between items-start">
+                <span
+                  class="text-lg sm:text-xl font-bold text-white leading-none">04</span
+                >
+                <div
+                  class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center">
+                  <span><i class="fa-solid fa-clipboard-question"></i></span>
+                </div>
+              </div>
+              <div class="flex-grow flex items-end justify-center pb-1">
+                <span class="text-base sm:text-lg font-bold text-white">Agent Assist</span
+                >
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            class="relative shrink-0 snap-center z-10 flex items-center transition-transform duration-300 hover:scale-105 hover:z-30 cursor-pointer">
+            <div
+              class="w-[170px] sm:w-[190px] h-[100px] sm:h-[110px] bg-[#161D2D] rounded-xl p-4 flex flex-col justify-between border border-slate-700/50 hover:border-slate-500 transition-colors duration-300 shadow-lg">
+              <div class="flex justify-between items-start">
+                <span
+                  class="text-lg sm:text-xl font-bold text-white leading-none">05</span
+                >
+                <div
+                  class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center">
+                  <span><i class="fa-solid fa-chart-pie"></i></span>
+                </div>
+              </div>
+              <div class="flex-grow flex items-end justify-center pb-1">
+                <span class="text-base sm:text-lg font-bold text-white">Power BI</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20">
+      <div
+        class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+        
+        <div class="lg:col-span-5 space-y-5">
+          <div class="eyebrow">Control empresarial</div>
+          <h2
+            class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+            Tus datos. Tu IA.<span class="text-icqBlue"> Tus decisiones.</span>
+          </h2>
+          <p class="text-base text-slate-600 leading-relaxed">
+            El control no es el titular; es <strong style="color:#0f172a;font-weight:700">la condición para operar con
+            confianza</strong>. OmniVision se despliega donde tú decidas y mantiene la
+            infraestructura, las llaves, la retención y el consumo <strong style="color:#0f172a;font-weight:700">bajo tu
+            gobierno</strong>.
+          </p>
+        </div>
+
+        
+        <div class="lg:col-span-7 relative w-full">
+          <div
+            class="gov-carousel-window overflow-hidden w-full sm:overflow-visible py-2">
+            <div
+              id="govTrack"
+              class="gov-carousel-track flex sm:grid sm:grid-cols-2 gap-6 items-stretch">
+              <div
+                class="gov-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2">
+                <span class="text-icqBlue font-bold text-lg"><i class="fa-solid fa-circle-check"></i
+                ></span>
+                <h3 class="text-lg font-bold text-slate-900 mt-2">
+                  Infraestructura
+                </h3>
+                <p class="text-base text-slate-600 leading-relaxed">
+                  Despliegue sobre el entorno del cliente.
+                </p>
+              </div>
+
+              <div
+                class="gov-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2">
+                <span class="text-icqBlue font-bold text-lg"><i class="fa-solid fa-circle-check"></i
+                ></span>
+                <h3 class="text-lg font-bold text-slate-900 mt-2">Audio</h3>
+                <p class="text-base text-slate-600 leading-relaxed">
+                  Referenciado desde SFTP; no duplicado en la base.
+                </p>
+              </div>
+
+              <div
+                class="gov-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2">
+                <span class="text-icqBlue font-bold text-lg"><i class="fa-solid fa-circle-check"></i
+                ></span>
+                <h3 class="text-lg font-bold text-slate-900 mt-2">IA</h3>
+                <p class="text-base text-slate-600 leading-relaxed">
+                  Proveedor y modelo seleccionables con tus llaves.
+                </p>
+              </div>
+
+              <div
+                class="gov-card w-full flex-shrink-0 sm:flex-shrink five9-card-hover bg-slate-50 border border-slate-100 rounded-2xl p-6 space-y-2">
+                <span class="text-icqBlue font-bold text-lg"><i class="fa-solid fa-circle-check"></i
+                ></span>
+                <h3 class="text-lg font-bold text-slate-900 mt-2">BI</h3>
+                <p class="text-base text-slate-600 leading-relaxed">
+                  Acceso de solo lectura para tus tableros.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          
+          <div
+            id="govCarouselNav"
+            class="flex sm:hidden items-center justify-center gap-4 mt-6">
+            <button
+              type="button"
+              id="govPrevBtn"
+              class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+              aria-label="Elemento anterior">
+              <i class="fa-solid fa-chevron-left text-sm" aria-hidden="true"></i>
+            </button>
+
+            
+            <div class="flex items-center gap-1.5 px-2">
+              <button
+                type="button"
+                class="gov-dot h-2 rounded-full transition-all duration-300 w-6 bg-icqBlue cursor-pointer"
+                aria-label="Ir al elemento 1"></button>
+              <button
+                type="button"
+                class="gov-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al elemento 2"></button>
+              <button
+                type="button"
+                class="gov-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al elemento 3"></button>
+              <button
+                type="button"
+                class="gov-dot h-2 rounded-full transition-all duration-300 w-2 bg-slate-300 hover:bg-slate-400 cursor-pointer"
+                aria-label="Ir al elemento 4"></button>
+            </div>
+
+            <button
+              type="button"
+              id="govNextBtn"
+              class="w-11 h-11 rounded-full border border-slate-300 bg-white text-slate-700 hover:bg-icqBlue hover:text-white hover:border-icqBlue transition-all duration-300 flex items-center justify-center shadow-sm cursor-pointer"
+              aria-label="Elemento siguiente">
+              <i class="fa-solid fa-chevron-right text-sm" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="soluciones" class="bg-[#0B1120] text-white py-16 lg:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="max-w-3xl mx-auto text-center space-y-4 mb-16">
+          <div class="eyebrow justify-center text-white">Beneficios</div>
+          <h2 class="text-3xl sm:text-4xl font-black leading-tight">
+            <span class="text-icqBlue">Resultados que se miden:</span>
+            beneficios y ahorros al implementar OmniVision
+          </h2>
+        </div>
+
+        
+        <div class="relative w-full overflow-hidden py-4">
+          <div class="animate-marquee flex gap-8">
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-arrow-right-arrow-left"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Incremento en la satisfacción del cliente (CSAT/NPS) y lealtad
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Comprender y abordar proactivamente sus necesidades y
+                  frustraciones.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-money-bill-1"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Reducción de costos operativos
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Optimización del tiempo de agentes, menor necesidad de
+                  retrabajo, y resolución más eficiente de problemas.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-headset"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Mejora en la resolución en primer contacto (FCR)
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Al identificar las causas raíz de las rellamadas y optimizar
+                  los procesos de resolución.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-people-arrows"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Disminución de la rotación de agentes (attrition)
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Un coaching más efectivo y un enfoque en la mejora del
+                  desempeño contribuyen a un equipo más comprometido.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-layer-group"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Optimización del esfuerzo en auditorías y cumplimiento
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  El análisis automatizado facilita la verificación de la
+                  adherencia a protocolos y normativas.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i
+                      class="fa-solid fa-up-right-and-down-left-from-center"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Aumento de la eficiencia en la detección de oportunidades de venta o retención
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Identifica patrones y palabras clave que indican potencial de
+                  negocio.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-arrow-right-arrow-left"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Incremento en la satisfacción del cliente (CSAT/NPS) y lealtad
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Comprender y abordar proactivamente sus necesidades y
+                  frustraciones.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-money-bill-1"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Reducción de costos operativos
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Optimización del tiempo de agentes, menor necesidad de
+                  retrabajo, y resolución más eficiente de problemas.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-headset"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Mejora en la resolución en primer contacto (FCR)
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Al identificar las causas raíz de las rellamadas y optimizar
+                  los procesos de resolución.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-people-arrows"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Disminución de la rotación de agentes (attrition)
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Un coaching más efectivo y un enfoque en la mejora del
+                  desempeño contribuyen a un equipo más comprometido.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i class="fa-solid fa-layer-group"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Optimización del esfuerzo en auditorías y cumplimiento
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  El análisis automatizado facilita la verificación de la
+                  adherencia a protocolos y normativas.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+
+            
+            <article
+              class="border-slate-700/50 five9-card-hover bg-[#161D2D] p-8 rounded-2xl flex flex-col justify-between h-[360px] w-[290px] sm:w-[340px] flex-shrink-0 whitespace-normal">
+              <div class="space-y-4 flex-grow">
+                <div class="flex items-center justify-between">
+                  <span
+                    class="text-lg font-black text-icqBlue bg-[#dfebf9] w-9 h-9 rounded-xl flex items-center justify-center"><i
+                      class="fa-solid fa-up-right-and-down-left-from-center"></i
+                  ></span>
+                </div>
+                <h3 class="text-lg font-bold text-white">
+                  Aumento de la eficiencia en la detección de oportunidades de venta o retención
+                </h3>
+                <p class="text-sm text-slate-400 leading-relaxed">
+                  Identifica patrones y palabras clave que indican potencial de
+                  negocio.
+                </p>
+              </div>
+              <div class="pt-4 mt-auto">
+                <a
+                  href="https://www.icq24.com/contactus"
+                  class="text-icqBlue font-bold hover:text-slate-300 transition-colors inline-flex items-center gap-1.5 text-sm group">
+                  Optimiza y mejora tu operación
+                  <i
+                    class="fa-solid fa-arrow-right text-[10px] group-hover:translate-x-0.5 transition-transform"></i>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="faqs-section border-b border-slate-200">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
+        
+        <details class="group">
+          <summary
+            class="text-center space-y-4 flex flex-col items-center cursor-pointer list-none select-none focus:outline-none">
+            <span class="eyebrow"> Respuestas directas </span>
+            <h2 class="text-3xl sm:text-4xl font-black text-slate-900">
+              Preguntas frecuentes sobre <span class="text-icqBlue">OmniVision</span>
+            </h2>
+            <div class="pt-2">
+              <span
+                class="w-10 h-10 rounded-full bg-white border border-slate-200 shadow-sm flex items-center justify-center text-icqBlue group-open:rotate-180 transition-transform duration-300 hover:border-icqBlue hover:shadow-md">
+                <i
+                  class="fa-solid fa-chevron-down text-base"
+                  aria-hidden="true"></i>
+              </span>
+            </div>
+          </summary>
+
+          <div class="faq-main-content">
+            <div class="faq-main-content-inner space-y-4 pt-8">
+              
+              <details
+                name="omnivision-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Qué es OmniVision?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    OmniVision es la solución de inteligencia de resultados
+                    conversacionales de ICQ24 para operaciones Five9. Conecta el
+                    contenido de voz, chat y correo con métricas operativas y
+                    resultados de negocio, y convierte los patrones en evidencia
+                    y acciones.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="omnivision-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿OmniVision reemplaza Five9?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    No. Five9 continúa siendo la plataforma operativa del
+                    contact center. OmniVision trabaja alrededor de los datos y
+                    flujos que Five9 ya produce para responder preguntas
+                    específicas de calidad, ventas, retención, cobranzas,
+                    clientes y agentes de voz IA.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="omnivision-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Necesito encuestas para estimar satisfacción?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    No. OmniVision puede estimar CSAT de 1 a 5 a partir de lo
+                    ocurrido en cada conversación analizada. Esto complementa las
+                    encuestas con una señal consistente sobre una cobertura
+                    mucho mayor.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="omnivision-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Dónde quedan mis datos y grabaciones?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    OmniVision se despliega sobre la infraestructura definida con
+                    el cliente. Las grabaciones pueden referenciarse desde SFTP
+                    sin duplicar el audio en la base de datos, y el cliente
+                    conserva el control de accesos, retención y llaves de IA.
+                  </div>
+                </div>
+              </details>
+
+              
+              <details
+                name="omnivision-faq"
+                class="faq-item bg-white border border-slate-200 rounded-2xl p-6 group/item focus-within:ring-2 focus-within:ring-icqBlue">
+                <summary
+                  class="font-bold text-slate-900 text-base sm:text-lg cursor-pointer flex justify-between items-center gap-4 list-none">
+                  <span>¿Funciona en español e inglés?</span>
+                  <span
+                    class="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-600 group-open/item:rotate-180 transition-transform">
+                    <i
+                      class="fa-solid fa-chevron-down text-sm"
+                      aria-hidden="true"></i>
+                  </span>
+                </summary>
+                <div class="faq-item-content">
+                  <div
+                    class="faq-item-content-inner mt-4 text-sm text-slate-600 leading-relaxed border-t border-slate-100 pt-4">
+                    Sí. La transcripción, el análisis y la interfaz están
+                    diseñados para operaciones bilingües en América Latina,
+                    Puerto Rico y Estados Unidos.
+                  </div>
+                </div>
+              </details>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    
+    <section
+      class="mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-20 bg-[#0B1120] text-white">
+      <div
+        class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+        
+        <div class="w-full">
+          <img
+            src="https://www.icq24.com/web/image/37733-a464ef8e/Footer_Omnivision.webp"
+            alt="Análisis de conversaciones Five9"
+            width="800"
+            height="600"
+            class="w-full h-auto rounded-xl object-cover" />
+        </div>
+        
+        <div class="space-y-6 text-left">
+          <div class="eyebrow text-white">Empieza con evidencia</div>
+
+          <h2
+            class="text-3xl sm:text-4xl font-black tracking-tight text-white">
+            Descubre qué está
+            <span class="text-icqBlue">moviendo tus resultados.</span>
+          </h2>
+
+          <p class="text-base sm:text-lg leading-relaxed text-slate-300">
+            Analicemos <strong style="color:#ffffff;font-weight:700">una muestra de conversaciones Five9</strong> y conviértela en tu
+            <strong style="color:#ffffff;font-weight:700">primera sesión de inteligencia operacional</strong>. Identificaremos
+            oportunidades para optimizar calidad, experiencia del cliente y
+            desempeño mediante <strong style="color:#ffffff;font-weight:700">inteligencia conversacional</strong>.
+          </p>
+
+          <div class="pt-2">
+            <a
+              class="btn-primary inline-flex items-center gap-2"
+              href="https://www.icq24.com/contactus"
+              target="_blank"
+              rel="noreferrer">
+              Solicita un análisis de tus conversaciones Five9.
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <script><![CDATA[
+      (function () {
+        // -------------------------------------------------------------
+        // FACTORÍA DE CARRUSELES MÓVILES (1 COLUMNA CENTRADA, ODOO FRIENDLY)
+        // -------------------------------------------------------------
+        function initMobileCarousel({
+          trackId,
+          prevBtnId,
+          nextBtnId,
+          dotsSelector,
+          cardsSelector,
+          windowSelector,
+          breakpoint = 768,
+          activeDotClass = "bg-icqBlue",
+          inactiveDotClass = "bg-slate-300",
+        }) {
+          const track = document.getElementById(trackId);
+          const cards = document.querySelectorAll(cardsSelector);
+          if (!track || cards.length === 0) return;
+
+          const prevBtn = document.getElementById(prevBtnId);
+          const nextBtn = document.getElementById(nextBtnId);
+          const dots = document.querySelectorAll(dotsSelector);
+          const total = cards.length;
+          let currentIndex = 0;
+
+          function update() {
+            if (window.innerWidth < breakpoint) {
+              track.style.transform = `translateX(-${currentIndex * 100}%)`;
+            } else {
+              track.style.transform = "none";
+            }
+
+            dots.forEach((dot, idx) => {
+              if (idx === currentIndex) {
+                dot.classList.remove("w-2", inactiveDotClass);
+                dot.classList.add("w-6", activeDotClass);
+              } else {
+                dot.classList.remove("w-6", activeDotClass);
+                dot.classList.add("w-2", inactiveDotClass);
+              }
+            });
+          }
+
+          if (nextBtn) {
+            nextBtn.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = (currentIndex + 1) % total;
+              update();
+            });
+          }
+
+          if (prevBtn) {
+            prevBtn.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = (currentIndex - 1 + total) % total;
+              update();
+            });
+          }
+
+          dots.forEach((dot, idx) => {
+            dot.addEventListener("click", function (e) {
+              e.preventDefault();
+              currentIndex = idx;
+              update();
+            });
+          });
+
+          // Soporte Swipe táctil para móvil
+          const carouselWindow = document.querySelector(windowSelector);
+          if (carouselWindow) {
+            let startX = 0;
+            let endX = 0;
+            carouselWindow.addEventListener(
+              "touchstart",
+              function (e) {
+                if (window.innerWidth >= breakpoint) return;
+                startX = e.touches[0].clientX;
+                endX = startX;
+              },
+              { passive: true }
+            );
+
+            carouselWindow.addEventListener(
+              "touchmove",
+              function (e) {
+                if (window.innerWidth >= breakpoint) return;
+                endX = e.touches[0].clientX;
+              },
+              { passive: true }
+            );
+
+            carouselWindow.addEventListener(
+              "touchend",
+              function () {
+                if (window.innerWidth >= breakpoint) return;
+                const diff = startX - endX;
+                if (Math.abs(diff) > 40) {
+                  if (diff > 0) {
+                    currentIndex = (currentIndex + 1) % total;
+                  } else {
+                    currentIndex = (currentIndex - 1 + total) % total;
+                  }
+                  update();
+                }
+              },
+              { passive: true }
+            );
+          }
+
+          window.addEventListener("resize", function () {
+            if (window.innerWidth >= breakpoint) {
+              track.style.transform = "none";
+            } else {
+              update();
+            }
+          });
+
+          update();
+        }
+
+        function initQuickValueCarousel() {
+          const qvTrack = document.getElementById("qvTrack");
+          const qvSlides = document.querySelectorAll(".qv-slide");
+          const qvWindow = document.getElementById("qvCarouselWindow");
+          if (!qvTrack || qvSlides.length === 0) return;
+
+          let qvCurrentIndex = 0;
+          let qvTimer = null;
+          const qvTotal = qvSlides.length;
+          const intervalTime = 4000; // 4 segundos para leer con tranquilidad
+
+          function updateQv() {
+            if (window.innerWidth < 768) {
+              qvTrack.style.transform = `translateX(-${qvCurrentIndex * 100}%)`;
+            } else {
+              qvTrack.style.transform = "none";
+            }
+          }
+
+          function nextQv() {
+            if (window.innerWidth >= 768) return;
+            qvCurrentIndex = (qvCurrentIndex + 1) % qvTotal;
+            updateQv();
+          }
+
+          function startQv() {
+            if (qvTimer) clearInterval(qvTimer);
+            qvTimer = setInterval(nextQv, intervalTime);
+          }
+
+          function stopQv() {
+            if (qvTimer) {
+              clearInterval(qvTimer);
+              qvTimer = null;
+            }
+          }
+
+          // Pausar si el usuario toca o pasa el cursor
+          if (qvWindow) {
+            qvWindow.addEventListener("mouseenter", stopQv);
+            qvWindow.addEventListener("mouseleave", () => {
+              if (window.innerWidth < 768) startQv();
+            });
+            qvWindow.addEventListener("touchstart", stopQv, { passive: true });
+            qvWindow.addEventListener("touchend", () => {
+              if (window.innerWidth < 768) startQv();
+            }, { passive: true });
+          }
+
+          window.addEventListener("resize", function () {
+            if (window.innerWidth >= 768) {
+              stopQv();
+              qvCurrentIndex = 0;
+              updateQv();
+            } else {
+              if (!qvTimer) startQv();
+              updateQv();
+            }
+          });
+
+          updateQv();
+          startQv();
+        }
+
+        function initInteractions() {
+          // 1. Mobile menu toggle
+          const btn = document.getElementById("mobile-menu-btn");
+          const dropdown = document.getElementById("mobile-dropdown");
+          if (btn && dropdown) {
+            btn.addEventListener("click", () => {
+              dropdown.classList.toggle("hidden");
+            });
+          }
+
+          // 2. Acordeón exclusivo de preguntas frecuentes (como en AVI)
+          const faqDetails = document.querySelectorAll("details.faq-item");
+          faqDetails.forEach((targetDetail) => {
+            targetDetail.addEventListener("toggle", () => {
+              if (targetDetail.open) {
+                faqDetails.forEach((detail) => {
+                  if (detail !== targetDetail && detail.open) {
+                    detail.open = false;
+                  }
+                });
+              }
+            });
+          });
+
+          // 3. Carruseles Móviles
+          // 3.1 Un ciclo de decisión (< 768px carrusel, >= 768px grid 3 cols)
+          initMobileCarousel({
+            trackId: "cicloTrack",
+            prevBtnId: "cicloPrevBtn",
+            nextBtnId: "cicloNextBtn",
+            dotsSelector: ".ciclo-dot",
+            cardsSelector: ".ciclo-card",
+            windowSelector: ".ciclo-carousel-window",
+            breakpoint: 768,
+          });
+
+          // 3.2 Voice Spotlight (< 640px carrusel, >= 640px grid 2 cols)
+          initMobileCarousel({
+            trackId: "voiceTrack",
+            prevBtnId: "voicePrevBtn",
+            nextBtnId: "voiceNextBtn",
+            dotsSelector: ".voice-dot",
+            cardsSelector: ".voice-card",
+            windowSelector: ".voice-carousel-window",
+            breakpoint: 640,
+          });
+
+          // 3.3 Governance (< 640px carrusel, >= 640px grid 2 cols)
+          initMobileCarousel({
+            trackId: "govTrack",
+            prevBtnId: "govPrevBtn",
+            nextBtnId: "govNextBtn",
+            dotsSelector: ".gov-dot",
+            cardsSelector: ".gov-card",
+            windowSelector: ".gov-carousel-window",
+            breakpoint: 640,
+          });
+
+          // 3.4 Quick Value / Proof Strip (< 768px carrusel automático sin marcadores ni flechas)
+          initQuickValueCarousel();
+        }
+
+        if (document.readyState === "loading") {
+          document.addEventListener("DOMContentLoaded", initInteractions);
+        } else {
+          initInteractions();
+        }
+      })();
+    ]]></script>
+  </div>
+    </div>
+  </t>
+</t>
